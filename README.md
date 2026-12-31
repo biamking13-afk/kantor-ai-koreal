@@ -225,7 +225,7 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 - **Tindakan suntik:** dilihat seorang dokter sebelum tayang.
 - **Anggaran iklan:** selama `config/batas.json` masih 0, iklan tidak bisa diaktifkan.
 - **Rahasia:** token hanya ada di laptop. Jangan kirim token lewat chat dan jangan mengunggah berkas `.env`.
-- **Biarkan repositori ini privat.** Isinya strategi dan data usaha Koreal.
+- **Repositori ini publik** atas keputusan pemilik (1 Jan 2027). Jangan pernah memasukkan token, isi `.env`, harga grosir, atau data pelanggan.
 
 ## Isi folder
 
