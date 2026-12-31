@@ -1,0 +1,58 @@
+{
+  "ukuran": "feed",
+  "sasaran": "klinik",
+  "tema": "biru",
+  "halaman": [
+    {
+      "tata": "sampul",
+      "kecil": "Untuk klinik",
+      "judul": "Pasien nanya skin booster, *stoknya siap?*",
+      "produk": [
+        "curenex-kotak",
+        "curenex-vial",
+        "kiara-reju-kotak"
+      ]
+    },
+    {
+      "tata": "sampul",
+      "judul": "Kurang sedikit? *Beli ecer*",
+      "sub": "Untuk menambah stok yang hampir habis.",
+      "produk": "curenex-vial"
+    },
+    {
+      "tata": "sampul",
+      "judul": "Kebutuhan rutin? *Ambil grosir*",
+      "sub": "Satu pesanan untuk stok beberapa minggu.",
+      "produk": [
+        "gouri-kotak",
+        "curenex-kotak",
+        "ami-eyes-kotak"
+      ]
+    },
+    {
+      "tata": "poin",
+      "judul": "Cara *pesan*",
+      "poin": [
+        [
+          "Chat tim Koreal",
+          "Lewat WhatsApp"
+        ],
+        [
+          "Sebut produk dan jumlahnya",
+          "Ecer atau grosir"
+        ],
+        [
+          "Terima harga dan ongkirnya",
+          "Kirim ke seluruh Indonesia"
+        ]
+      ]
+    },
+    {
+      "tata": "penutup",
+      "judul": "Mau cek stok *sekarang?*",
+      "sub": "0821 8723 754",
+      "ajakan": "Chat WhatsApp",
+      "produk": "asce-plus-vial-dua"
+    }
+  ]
+}

@@ -8,10 +8,17 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 3. Cek produk di `produk.json`. `tolak` tidak pernah masuk iklan. `tahan` menunggu izin edar dan persetujuan pemilik. Per 31 Des 2026, `izin_edar` semua produk masih kosong.
 4. Gabungkan semua pertanyaan dalam satu pesan. Yang sudah disebut pemilik tidak ditanyakan lagi.
 
+## Video manusia AI
+- **Contoh:** "video skin booster pakai orang asli", atau pemilik memilih 1 di pertanyaan gaya.
+- **Siapkan:** sisa jatah (`node alat/jatah.mjs`), klip yang ada (`node alat/klip.mjs`), naskah 5 sampai 6 kalimat, caption.
+- **Tanya:** pakai wajah yang ada atau buat baru.
+- **Waktu:** sekitar 1 menit render bila wajahnya sudah ada.
+- **Ingatkan:** cerita jarum hanya organik dan dilihat satu dokter dulu.
+
 ## Video edukasi atau animasi 3D
 - **Contoh:** "buatkan video edukasi HA", "animasi kolagen".
 - **Siapkan:** susunan adegan dari bank, naskah narasi, label, gambar contoh, caption.
-- **Tanya:** maskot (1 Dokter Koreal, 2 Maskot tetesan, 3 Keduanya, 4 Tanpa maskot), dan topik bila belum jelas.
+- **Tanya:** gaya (1 Manusia AI, 2 Animasi). Bila animasi: maskot (1 Dokter Koreal, 2 Maskot tetesan, 3 Keduanya, 4 Tanpa maskot). Topik bila belum jelas.
 - **Kirim:** gambar contoh dulu, lalu video dan caption.
 - **Waktu:** 2 sampai 3 menit bila semua adegan ada di bank, termasuk suara dan maskot. Adegan baru bisa sekitar 2 jam, jadi katakan di awal.
 
@@ -30,9 +37,10 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 - **Tawarkan langsung:** apa yang terjadi di dalam kulit. Kondisi kulit tokohnya sama dari awal sampai akhir.
 
 ## Gambar, carousel, story
-- **Tanya:** maskot, dengan pilihan yang sama seperti video.
+- **Tanya:** gaya, lalu maskot bila animasi. Sama seperti video.
 - **Siapkan:** teks yang sudah lolos `alat/klaim.mjs`, warna latar sesuai kategori di `brand.md`, satu ajakan ke WhatsApp. Maskot dipasang lewat isian `maskot` dan `sikap` di JSON gambar.
-- **Batas:** template yang ada baru satu, ukuran 1080x1350. Logo masih pengganti teks sampai pemilik mengirim PNG transparan.
+- **Alat:** `alat/desain.mjs` untuk carousel, feed (1080x1350), dan story (1080x1920), gayanya di `gaya-desain.md`. `alat/render.mjs` hanya untuk gambar iklan.
+- **Batas:** logo masih pengganti teks sampai pemilik mengirim PNG transparan.
 
 ## Naskah atau caption
 - **Siapkan:** satu ide untuk satu caption. Pastikan pembacanya: umum atau klinik (`instagram/hook.json`). Cek `pustaka-naskah.md` dan caption lama supaya tidak berulang.

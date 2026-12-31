@@ -1,0 +1,46 @@
+/* Gaya desain Koreal, dikunci 31 Des 2026. Bersih, produk jadi pusat, judul serif, banyak ruang kosong.
+   Warna diisi alat/desain.mjs dari pengetahuan/palet.json: --latar --kartu --tinta --redup --aksen. Jangan menulis warna baru di sini. */
+* { box-sizing: border-box; margin: 0; padding: 0 }
+body { --garis: #1e2c4c26; --serif: "Baskerville", "Libre Baskerville", Georgia, serif; width: 1080px; font: 400 36px/1.45 "Avenir Next", "Nunito Sans", "Helvetica Neue", Arial, sans-serif; color: var(--tinta); -webkit-font-smoothing: antialiased }
+section { position: relative; width: 1080px; height: var(--t); padding: 64px 84px 56px; display: flex; flex-direction: column; align-items: center; text-align: center; overflow: hidden; background: linear-gradient(180deg, #fff 0%, var(--latar) 58%, var(--kartu) 100%) }
+.story section { padding: 270px 84px 350px } /* bebas dari tombol dan kolom balas Instagram */
+.logo { font: 700 52px/1 Georgia, "Libre Baskerville", serif; letter-spacing: -1.5px; background: linear-gradient(90deg, #1c4a9e, #a3203a); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 4px 6px }
+main { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; align-items: center }
+.kecil { margin-top: 52px; font-size: 24px; font-weight: 500; letter-spacing: 7px; text-indent: 7px; text-transform: uppercase; color: var(--redup) }
+h1 { font: 400 88px/1.06 var(--serif); letter-spacing: -1.5px; margin-top: 44px; max-width: 900px; text-wrap: balance } .kecil + h1 { margin-top: 22px }
+h1 em, h2 em { color: var(--aksen) } h2 { font: 400 46px/1.15 var(--serif) }
+.sub { margin-top: 22px; color: var(--redup); max-width: 760px; text-wrap: balance }
+footer { position: relative; width: 100%; display: flex; justify-content: space-between; font-size: 25px; color: var(--redup) }
+
+/* produk berdiri di lantai pucat, bayangan lembut di bawahnya */
+.lantai { position: absolute; left: 0; right: 0; bottom: 0; height: 24%; background: linear-gradient(180deg, #ffffff8f, #ffffff1f) } .story .lantai { height: 34% }
+.barang { position: relative; flex: 1; min-height: 0; width: 100%; margin: 40px 0 34px; display: flex; justify-content: center; align-items: flex-end; gap: 34px }
+.barang div { position: relative; height: 100%; min-width: 0; display: flex; align-items: flex-end; justify-content: center } .barang img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 14px 18px #1e2c4c24) }
+.barang div::before { content: ""; position: absolute; left: -4%; right: -12%; bottom: -16px; height: 46px; border-radius: 50%; background: radial-gradient(closest-side, #1e2c4c52, #1e2c4c00) }
+.barang .pendek { height: 62% } .barang .rebah { height: 52% }
+
+/* foto: sampul memakai foto wajah atau suasana, judul di bagian atas yang terang */
+.foto { position: relative; background-size: cover; background-position: center; border-radius: 36px }
+.berfoto { background: #fff } .berfoto > .penuh { position: absolute; inset: 0; background-size: cover; background-position: center } .berfoto > .penuh::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #fffffff2 0%, #ffffffd9 26%, #ffffff00 52%) } .berfoto > :not(.penuh) { position: relative }
+.berfoto footer { background: #ffffffc9; border-radius: 99px; padding: 14px 30px } .berfoto .sub { color: var(--tinta) }
+.gambar .foto { flex: 1; min-height: 0; width: 100%; margin: 44px 0 36px }
+.foto svg { position: absolute; inset: 0 } .tanda { position: absolute; font-style: normal; font-weight: 500; font-size: 32px; line-height: 1; padding: 16px 26px; border-radius: 99px; background: #fffffff0; white-space: nowrap }
+
+/* produk dengan keterangan di kiri dan kanan */
+.keterangan { flex: 1; min-height: 0; width: calc(100% + 60px); display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 26px; align-items: stretch; margin: 20px 0 } .keterangan .barang { margin: 30px 0 }
+.keterangan ul { list-style: none; display: flex; flex-direction: column; justify-content: space-evenly; text-align: right } .keterangan ul:last-child { text-align: left }
+.keterangan li { font-size: 29px; line-height: 1.35; color: var(--redup); padding-top: 18px; border-top: 2px solid var(--garis) } .keterangan b { display: block; font: 400 42px/1.12 var(--serif); color: var(--tinta); margin-bottom: 6px }
+
+.keterangan.lebar { display: flex; flex-direction: column; align-items: center; gap: 0 } .keterangan.lebar .barang { width: 82%; margin: 30px 0 60px } .keterangan.lebar ul, .keterangan.lebar ul:last-child { flex: none; width: 100%; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 26px; text-align: center } .keterangan.lebar li { font-size: 27px; padding: 22px 6px 0 }
+
+/* daftar bernomor */
+.poin main { justify-content: center } .poin main h1 { margin-top: 0 } .poin ol { list-style: none; width: 100%; margin: 40px 0 30px; text-align: left } .poin li { display: grid; grid-template-columns: 120px 1fr; align-items: center; background: #ffffffb8; border-radius: 32px; padding: 34px 44px 34px 20px; margin-top: 22px } .poin li i { font: italic 400 76px/1 var(--serif); color: var(--aksen); text-align: center } .poin li b { display: block; font: 400 44px/1.2 var(--serif) } .poin li span { display: block; margin-top: 6px; font-size: 32px; color: var(--redup) }
+
+/* dua pilihan berdampingan */
+.dua { flex: 1; min-height: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr; margin: 30px 0 24px } .dua > div { min-height: 0; padding: 0 40px; display: flex; flex-direction: column; align-items: center } .dua > div + div { border-left: 2px solid var(--garis) }
+.dua .barang { margin: 10px 0 40px } .dua .foto { flex: 1; min-height: 0; width: 100%; margin: 10px 0 34px } .dua ul { list-style: none; width: 100%; margin-top: 18px } .dua li { padding: 16px 0; border-top: 2px solid var(--garis); font-size: 32px; line-height: 1.3; color: var(--redup) }
+
+.angka main, .kutipan main { justify-content: center } .angka .besar { font: 400 300px/1 var(--serif); letter-spacing: -10px; color: var(--aksen); white-space: nowrap } .angka h1 { margin-top: 20px; font-size: 72px }
+.kutipan .petik { font: 400 220px/.7 var(--serif); height: 100px; color: var(--aksen) } .kutipan h1 { font-size: 72px; line-height: 1.2 }
+.ajakan { margin-top: 40px; background: var(--aksen); color: #fff; border-radius: 99px; padding: 24px 54px; font-size: 38px; font-weight: 500 }
+.maskot { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; object-position: bottom; margin: 30px 0 24px; filter: drop-shadow(0 18px 26px #1e2c4c30) }

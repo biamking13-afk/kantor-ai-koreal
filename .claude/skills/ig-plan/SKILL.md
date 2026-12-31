@@ -15,6 +15,7 @@ description: >-
 - Skrip Python di skill ini disusun untuk bahasa Inggris. Untuk teks Indonesia, skornya hanya petunjuk, bukan syarat lolos.
 
 ## Cara menyusun rencana Koreal (wajib, menggantikan tabel porsi di bawah)
+0. Kumpulkan ide dari tiga sumber, berurutan. **Instagram Koreal:** `postingan-koreal.md`, `postingan-koreal.tsv`, `data-konten.tsv`; apa yang sudah tayang dan apa yang berhasil. **Tren:** `ig-viral` atau pencarian web, paling lama 3 hari sebelum dipakai, sebutkan sumbernya. **Rekomendasi sendiri:** ide yang belum ada di keduanya, dengan alasan satu kalimat. Isi `"sumber"` di tiap konten: `instagram`, `tren`, atau `claude`. Riset di Pinterest dan Instagram harus pelan; aturannya di `pengetahuan/gaya-desain.md`.
 1. Setiap ada permintaan rencana, ide, atau kalender konten, langsung jalankan `node alat/pilar.mjs --jumlah <jumlah konten feed>`. Jangan bertanya dulu soal pilar.
 2. Pakai jumlah slot dari alat itu. Delapan pilar dan contohnya ada di `pengetahuan/instagram/pilar.json`. Pilar yang sama tidak boleh berurutan di feed.
 3. Tiap konten wajib punya: pilar, tujuan, format, judul, pembuka, isi, ajakan, dan bahan. Bacaan pendukung: `profil.md`, `voice.md`, `plan.md` terakhir, serta `log.md` dan `swipe.md` bila ada, supaya ide tidak terulang.
@@ -23,7 +24,7 @@ description: >-
 6. Beri satu saran utama dan alasannya dari data, bukan daftar pilihan panjang.
 7. Judul memakai pola dari `pengetahuan/instagram/hook.json`. Ikuti `aturan` dan `ganti_kata` di berkas itu. Hook gaya "lu" hanya untuk organik, tidak untuk iklan. Topiknya semua hal soal kulit wajah dan kecantikan; judul soal Korea paling banyak 1 dari 5.
 8. Tulis rencananya di `pengetahuan/instagram/plan.json` (ikuti susunan yang ada, `disetujui` diisi null). Jalankan `node alat/plan.mjs --cek`, lalu `node alat/plan.mjs hasil/AAAA-BB-HH-plan`. Kirim `kalender.png` paling dulu supaya jadwalnya langsung terlihat di chat, lalu `rencana.pdf` dan `detail.pdf`. Halaman PNG lain tidak perlu dikirim. Gayanya minimalis Koreal, diminta pemilik; jangan diganti tabel biasa.
-9. Setelah pemilik bilang "ya": isi `disetujui` dengan tanggalnya, lalu `node alat/plan.mjs --pasang`. Perubahan status konten juga dilakukan di `plan.json`, lalu gambarnya dibuat ulang.
+9. Setelah pemilik bilang "ya": isi `disetujui` dengan tanggalnya, lalu `node alat/plan.mjs --pasang`. Baru setelah itu tanya gayanya (1 Manusia AI, 2 Animasi) untuk konten yang akan dibuat, dan isi `"gaya": "manusia"` atau `"animasi"`. Perubahan status konten juga dilakukan di `plan.json`, lalu gambarnya dibuat ulang.
 10. Hari ke-7 setelah tayang, minta angkanya ke pemilik (atau baca lewat konektor), lalu tambah satu baris di `data-konten.tsv`, termasuk kolom `hook` (id polanya). `node alat/pilar.mjs` lalu menunjukkan pola hook mana yang berhasil. Kolom `iklan` diisi `ya` bila kontennya diiklankan.
 
 # ig-plan

@@ -6,7 +6,9 @@ description: Panduan gaya dan langkah membuat reels animasi Koreal (lapisan kuli
 # Gaya video Koreal
 
 ## Pilih gaya
-- **3D (utama):** `alat/video3d.mjs`. Dipakai kecuali pemilik minta pixel. Jadi dalam 2 sampai 3 menit karena adegannya sudah dirender.
+- **Manusia AI:** `alat/video3d.mjs` dengan adegan wajah dari klip Google Flow. Lihat "Gaya manusia AI". Render sekitar 1 menit.
+- **Animasi 3D:** `alat/video3d.mjs`. Jadi dalam 2 sampai 3 menit karena adegannya sudah dirender.
+- Pemilik memilih salah satu lebih dulu (lihat `CLAUDE.md`).
 - **Pixel:** `alat/animasi-kulit.mjs`, hanya bila diminta.
 
 ## Video 3D
@@ -52,6 +54,37 @@ description: Panduan gaya dan langkah membuat reels animasi Koreal (lapisan kuli
 Contoh cerita siap pakai: `kulit-3d.json` (HA), `3d-kolagen.json`, `3d-pori.json`, `3d-pigmen.json`, `3d-injeksi.json`, `3d-serum.json`. Adegan `tetes`, `resap`, `ikat` dipakai berurutan karena gambarnya bersambung. Adegan `injeksi` hanya untuk materi edukasi tenaga medis, bukan ajakan ke pasien, dan wajib dicek dokter partner.
 
 Kalau alat menulis BATAL atau GAGAL, perbaiki yang disebut lalu ulangi. Jangan mengirim berkas yang belum diberi tanda ✓. Adegan di luar tabel belum ada: katakan terus terang, jangan berjanji.
+
+## Gaya manusia AI
+Contoh: `skenario/manusia-skin-booster.json` (suntik) dan `skenario/manusia-otot-dahi.json` (otot). Isi `"maskot": "tanpa"`, dan `"sasaran": "umum"` bila untuk pembaca umum.
+
+| pakai | isi | tanda |
+|---|---|---|
+| jarum | wajah, jarum menyentuh pipi (hanya di awal) | |
+| muka | wajah, kamera maju ke pipi (hanya di awal, untuk topik tanpa suntikan) | |
+| suntik | jarum di dermis, cairan dilepas | JARUM, CAIRAN |
+| molekul | hyaluronic acid mengikat air | HA |
+| serat | serat kolagen tumbuh | SERAT |
+| otot-dahi, otot-mata | otot menyala saat alis naik dan mata berkedip | DAHI, MATA |
+| klip | potongan klip Flow lain, dengan `"klip": "nama"` dan `"potong": [0, 3]` | |
+| akhir | kembali ke wajah, nama Koreal (hanya di akhir) | |
+
+- **Foto produk asli:** adegan `produk` dengan `"produk": "curenex-vial"` atau 2 sampai 3 nama dalam `[ ]`, di gaya manusia maupun animasi. Lihat namanya: `node alat/produk.mjs KATA`. Wajib `"sasaran": "klinik"`; foto bermerek ditolak untuk umum dan iklan. Contoh: `skenario/produk-skin-booster.json`.
+- Adegan animasi (`lapisan`, `epidermis`, `dermis`, `pori`, `pigmen`, dan lainnya) boleh dicampur di tengah; perpindahannya otomatis cepat.
+- Urutan yang disukai: wajah 2 detik, 3 sampai 4 adegan di dalam kulit, wajah penutup. Total 15 sampai 21 detik.
+- Wajah dipilih lewat `"klip": "nama"` di `jarum`, `muka`, dan `akhir`. Pakai wajah yang sama di awal dan akhir.
+- Tulisan "Hanya oleh tenaga medis terlatih" muncul sendiri di cerita jarum. Jangan dihapus.
+
+### Membuat wajah baru
+Tombol buat di Flow ditekan pemilik. Google menolak bila ditekan otomatis, dan itu tidak boleh diakali.
+1. Kirim ke pemilik: buka Google Flow, pilih **Video**, **Veo 3.1 - Lite**, **9:16**, **x1**, dan pastikan tertulis 10 kredit. Lalu kirim prompt ini di pesan terpisah supaya mudah disalin:
+   `One continuous shot, static camera. Front-facing close portrait of an adult Korean woman in her late twenties, hair tied back, bare clean skin, plain white top, bright modern clinic behind her, softly blurred. She looks calmly into the camera and barely moves. Photorealistic, soft daylight. No hands, no objects, no text, no speech, no music.`
+   Untuk ekspresi lain, ganti kalimat ketiga. **Satu klip satu gerakan**; dua gerakan pernah memunculkan tangan dan bentuk aneh.
+2. Pemilik mengunduh 720p dan mengirim videonya ke Telegram.
+3. `node alat/klip.mjs lihat VIDEO hasil/draf/lihat.jpg`, lalu buka gambarnya. Tolak bila ada tangan, wajah berubah, atau tulisan. Baca letak tengah pipi dari kotak garisnya (tiap kotak 0.1, dihitung dari kiri atas).
+4. `node alat/klip.mjs tambah VIDEO nama --pipi 0.35,0.50`. Klip gerakan lain: `--bebas`.
+5. `node alat/jatah.mjs pakai veo 1`. Bila angka di Flow berbeda: `node alat/jatah.mjs atur 30 20.44`.
+6. Uji: `node alat/video3d.mjs skenario/NAMA.json hasil/draf/cek.jpg 0,1,2`. Jarum harus berhenti di pipi, bukan di hidung atau rambut.
 
 ## Aturan tetap
 - 1080x1920, 24 atau 30 fps, 20 sampai 30 detik, boleh lebih bila ceritanya perlu. Teks utama di sepertiga atas, kosongkan bagian bawah untuk caption Instagram.

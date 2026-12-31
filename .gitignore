@@ -10,3 +10,6 @@ hasil/draf/
 hasil/**/*.mp4
 __pycache__/
 .DS_Store
+# foto asli dari Drive tetap di laptop
+aset/produk/asli/
+aset/feed/

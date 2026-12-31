@@ -1,0 +1,30 @@
+{
+  "maskot": "tanpa",
+  "sasaran": "klinik",
+  "tema": "biru",
+  "adegan": [
+    {
+      "pakai": "produk",
+      "produk": [
+        "curenex-kotak",
+        "curenex-vial",
+        "kiara-reju-kotak"
+      ],
+      "ucap": "Dok, stok skin booster di klinik masih aman?"
+    },
+    {
+      "pakai": "suntik",
+      "ucap": "Skin booster dilepas tipis di dermis."
+    },
+    {
+      "pakai": "molekul",
+      "ucap": "Hyaluronic acid-nya mengikat air di sana."
+    },
+    {
+      "pakai": "produk",
+      "produk": "curenex-vial",
+      "judul": "Ecer dan grosir",
+      "ucap": "Butuh stok? Chat tim Koreal."
+    }
+  ]
+}

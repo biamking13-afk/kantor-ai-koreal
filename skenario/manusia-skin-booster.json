@@ -1,0 +1,12 @@
+{
+  "sasaran": "umum",
+  "maskot": "tanpa",
+  "adegan": [
+    { "pakai": "jarum", "klip": "korea-1", "ucap": "Skin booster itu disuntik ke mana sih?" },
+    { "pakai": "lapisan", "ucap": "Ke dermis, lapisan tempat kolagen dan air.", "tanda": { "EPIDERMIS": "", "FOLIKEL": "" } },
+    { "pakai": "suntik", "ucap": "Jarumnya masuk miring, lalu cairannya dilepas pelan-pelan." },
+    { "pakai": "molekul", "ucap": "Isinya hyaluronic acid. Molekul ini yang mengikat air." },
+    { "pakai": "serat", "ucap": "Di sekitarnya, ada serat kolagen yang menyangga kulit." },
+    { "pakai": "akhir", "ucap": "Lu tim berani, atau tim takut jarum?" }
+  ]
+}

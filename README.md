@@ -13,10 +13,11 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | Rencana konten | Kalender satu gambar, ringkasan PDF, dan detail tiap konten |
 | Naskah dan caption | Judul, isi, deskripsi, hashtag, dan ajakan |
 | Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
-| Gambar dan carousel | Ukuran 1080x1350 dari template Koreal |
+| Video manusia AI | Klip wajah dari Google Flow digabung dengan adegan 3D dan foto produk |
+| Desain carousel dan story | Bersih, foto produk asli jadi pusat, warna palet Instagram Koreal |
 | Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
 
-**Belum bisa:** posting otomatis ke Instagram, laporan terjadwal, serta foto, video, dan lagu dari AI generatif.
+**Belum bisa:** posting otomatis ke Instagram dan laporan terjadwal. Gambar dari Canva, Gemini, dan ChatGPT serta klip Google Flow dibuat Anda, lalu dikirim ke bot; bot menyiapkan prompt dan kata kuncinya.
 
 ![Contoh video 3D dengan maskot](template/readme/video.jpg)
 
@@ -31,6 +32,12 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 2. Kirim perintah ke bot Telegram dengan bahasa biasa.
 3. Periksa hasilnya, lalu balas "ya" atau tulis revisinya. Tidak ada yang tayang tanpa persetujuan Anda.
 
+### Alur konten
+1. **Rencana.** Idenya dari Instagram Koreal, tren, dan usulan Claude. Anda setujui dulu.
+2. **Gaya.** Bot bertanya: manusia AI atau animasi. Untuk animasi, bot juga bertanya soal maskot. Untuk manusia AI, bot menampilkan sisa jatah harian Google Flow.
+3. **Naskah.** Anda setujui sebelum video dibuat.
+4. **Render, periksa, kirim.**
+
 ### Contoh perintah
 
 | Yang Anda tulis di Telegram | Yang terjadi |
@@ -38,7 +45,9 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | "buatkan rencana konten Februari" | Dikirim `kalender.png`, `rencana.pdf`, dan `detail.pdf` |
 | "buat video beda botox, filler, skin booster" | Bot bertanya soal maskot, mengirim naskah, lalu merender setelah Anda setuju |
 | "revisi baris 2, suaranya lebih cepat" | Hanya bagian itu yang diubah |
-| "buat carousel 3 pertanyaan sebelum perawatan suntik" | Gambar dan caption |
+| "buat desain untuk konten 9 Januari" | Carousel sesuai isi rencana, dengan foto produknya |
+| "produk rejuran ada foto apa saja?" | Lembar foto Rejuran yang tersimpan |
+| "sisa jatah flow berapa?" | Sisa kredit dan jumlah klip yang masih bisa dibuat |
 | "hasil iklan minggu ini gimana?" | Biaya, jumlah chat, dan biaya per chat |
 | "berapa lama lagi?" | Jam selesai dan bagian yang tersisa |
 
@@ -121,6 +130,8 @@ brew upgrade node ffmpeg bun
 | Kata yang ditolak | `config/kata-terlarang.json` |
 | Batas anggaran iklan | `config/batas.json` |
 | Tampilan rencana | `template/plan.css` |
+| Warna desain | `pengetahuan/palet.json` |
+| Aturan gaya desain | `pengetahuan/gaya-desain.md` |
 
 Paling mudah lewat Telegram: "mulai sekarang judulnya jangan lebih dari 8 kata". Setelah mengubah berkas sendiri, jalankan ujinya:
 
@@ -164,7 +175,12 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Saran porsi jenis konten | `node alat/pilar.mjs` |
 | Buat video | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/NAMA.mp4` |
 | Lihat beberapa detik dulu | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/cek.jpg 1,5,9` |
-| Buat gambar | `node alat/render.mjs data.json hasil/draf/NAMA.png` |
+| Buat desain | `node alat/desain.mjs skenario/NAMA.json hasil/draf/NAMA` |
+| Cari foto produk | `node alat/produk.mjs KATA` |
+| Tambah foto produk | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"` |
+| Lihat klip Google Flow | `node alat/klip.mjs` |
+| Lihat sisa jatah Flow | `node alat/jatah.mjs` |
+| Buat gambar iklan | `node alat/render.mjs data.json hasil/draf/NAMA.png` |
 | Periksa kalimat iklan | `node alat/klaim.mjs --iklan "kalimatnya"` |
 | Periksa kalimat untuk pembaca umum | `node alat/klaim.mjs --umum "kalimatnya"` |
 
@@ -184,6 +200,7 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 
 - **Persetujuan:** naskah disetujui sebelum video dibuat, dan setiap materi disetujui sebelum tayang.
 - **Botox:** boleh di konten edukasi organik, tanpa merek dan tanpa ajakan membeli. Tidak pernah di iklan, termasuk dengan ejaan samaran.
+- **Foto bermerek:** hanya untuk materi klinik. Alatnya menolak di konten umum dan iklan.
 - **Klaim:** tanpa sebelum/sesudah, tanpa janji hasil, dan tanpa testimoni buatan.
 - **Tindakan suntik:** dilihat seorang dokter sebelum tayang.
 - **Anggaran iklan:** selama `config/batas.json` masih 0, iklan tidak bisa diaktifkan.
@@ -197,6 +214,8 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | `pengetahuan/` | Selera pemilik, produk, aturan, isi Instagram dan Drive, rencana |
 | `alat/` | Pembuat video, gambar, rencana, suara, dan pemeriksa klaim |
 | `skenario/` | Resep tiap video dan gambar |
+| `aset/` | Foto produk berlatar bening untuk desain dan video |
+| `klip/` | Klip wajah dari Google Flow |
 | `template/` | Tampilan rencana, gambar iklan, dan maskot |
 | `hasil/` | Hasil jadi. Berkas video hanya ada di laptop |
 | `dashboard/` | Gedung kantor di http://localhost:4173 |

@@ -40,6 +40,9 @@ Template menghasilkan teks dan tata letak yang sama. Kalimat dari Claude serta g
 | Bank adegan 3D (`alat/adegan3d`) | Video 3D kulit | **Terpasang.** Tidak perlu Blender. Wajah dasar: Human Base Meshes, Blender Studio (CC0) |
 | Suara AI Supertonic 3 (`alat/suara`) | Narasi dan suara maskot | **Terpasang** lewat `./pasang.sh`, jalan di laptop tanpa internet dan tanpa biaya. Modelnya (400 MB) tidak ikut ZIP dan diunduh sekali per laptop. Lisensi: `alat/suara/LISENSI-MODEL.txt` |
 | Maskot Koreal (`alat/maskot`) | Dokter dan tetesan yang berbicara | **Terpasang.** Gambar berlatar bening ada di `template/maskot/` |
+| Foto produk (`aset/produk`) | Bahan desain dan video | **Terpasang.** Foto asli ukuran penuh ada di `aset/produk/asli`, hanya di laptop dan ikut ZIP, tidak ikut GitHub |
+| Google Flow | Klip wajah untuk video manusia AI | Dibuat Anda di situsnya, 50 kredit gratis per hari. Klipnya dikirim ke bot |
+| Canva, Gemini, ChatGPT | Foto wajah dan suasana | Belum tersambung langsung. Bot memberi prompt atau kata kunci, Anda mengirim gambarnya |
 | Blender | Membuat adegan 3D baru | Tidak wajib. Hanya untuk menambah adegan ke bank, lihat `alat/adegan3d/sumber/BACA.md` |
 | Three.js | Adegan 3D lebih cepat | Sudah diuji: mendekati Blender, belum dipakai. Perbandingan di `hasil/uji-threejs/` |
 

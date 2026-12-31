@@ -8,7 +8,8 @@ Baca sebelum membuat konten apa pun. Kalau berkas lain berbeda soal gaya, durasi
 - **Benar lebih penting daripada hemat.** Kata pemilik: "boros token gapapa asal bener dan tidak ada error". Periksa hasil sendiri sebelum mengirim.
 - **Sebut perkiraan selesai di balasan pertama**, lalu kabari kalau mundur. Pemilik berkali-kali harus bertanya "berapa lama lagi?".
 - **Pakai yang sudah ada dulu** (bank adegan, template, naskah lama). Adegan baru yang disetujui masuk ke bank, supaya permintaan berikutnya cepat.
-- **Kirim contoh gambar dulu**, render penuh setelah pemilik setuju.
+- **Naskah disetujui dulu**, baru render penuh.
+- **Langsung ke inti.** Kata pemilik 31 Des 2026: "harusnya langsung aja ke scene yg mau di bahas, tidak bertele tele". Topiknya terlihat di gambar pertama.
 - **Hasil jadi dikirim dua bentuk:** tampilan yang langsung terlihat di chat, dan file asli.
 
 ## Gambar
@@ -19,7 +20,20 @@ Baca sebelum membuat konten apa pun. Kalau berkas lain berbeda soal gaya, durasi
 - Urutan kepentingan: aset, sudut kamera, transisi, gerakan, gerak lambat. Setelah itu cahaya, warna, dan bloom.
 - Blender untuk manusia, kulit, dan gerakan mengoleskan. Three.js untuk proses produk: cairan, molekul, kamera.
 
-## Alur video proses produk atau injeksi
+## Desain gambar
+Bersih seperti contoh Pinterest, foto produk asli jadi pusat, warna palet Instagram, tidak kontras. **Tampilannya dikunci 31 Des 2026**; aturannya di `gaya-desain.md`.
+
+## Dua gaya video
+| | Manusia AI | Animasi |
+|---|---|---|
+| Wajah | Klip Google Flow, tampak nyata | Model 3D |
+| Dalam kulit | Aset 3D sendiri | Aset 3D sendiri |
+| Tempo | 15 sampai 21 detik. Wajah sekitar 2 detik di awal dan 3 detik di akhir, perpindahan 0,3 detik | 20 sampai 30 detik, kamera pelan |
+| Maskot | Tidak dipakai | Ditanyakan dulu |
+
+Gaya manusia harus banyak adegan. Versi yang isinya hanya klip wajah ditolak: "scene nya dikit bgt". Gabungkan dengan jarum, lapisan kulit, dan efek produk. Jangan memakai pembuka kedip atau kulit yang berubah perlahan.
+
+## Alur video proses produk atau injeksi (gaya animasi)
 Satu gerakan kamera, **tanpa transisi potong**:
 1. Model terlihat, lalu zoom ke titik kulit yang dituju.
 2. Terlihat bagian mana yang disuntik dan bagaimana obatnya masuk.
@@ -49,7 +63,7 @@ Pemilik mau judul yang menarik orang yang ingin perawatan. Topiknya semua hal so
 Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 - Pilihan: 1 Dokter Koreal, 2 Maskot tetesan, 3 Keduanya, 4 Tanpa maskot.
 - Dokternya lucu dan menerangkan berbarengan dengan animasi kulit, bukan bergantian.
-- Tanya sekali untuk setiap permintaan membuat konten, termasuk gambar dan carousel. Jangan tanya bila permintaannya sudah menyebut pakai atau tanpa maskot.
+- Ditanyakan sekali, hanya setelah pemilik memilih gaya animasi (31 Des 2026). Jangan tanya bila permintaannya sudah menyebut pakai atau tanpa maskot.
 - Bila keduanya dipakai: dokter menerangkan, tetesan bicara di bagian cairan dan air, lalu keduanya pamit bersama.
 
 ## Penutup
@@ -67,7 +81,9 @@ Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 | Three.js terlihat pucat | "belum implementasi" color grading, pantulan, detail bentuk, cahaya ruangan | Cek keempatnya sebelum mengirim contoh |
 | Injeksi di bantalan silikon | "buatkan versi kulit wajah" | Selalu kulit wajah |
 | Jarum masih ada di akhir | "hilangkan jarum suntik di 1 detik terakhir" | Penutup bersih dari alat |
-| Pindah adegan memakai transisi | "bukan malah transisi" | Satu gerakan kamera |
+| Pindah adegan memakai transisi | "bukan malah transisi" | Satu gerakan kamera (gaya animasi) |
+| Video isi klip wajah saja | "scene nya dikit bgt" | Wajah digabung jarum, lapisan kulit, dan efek produk |
+| Wajah 19 detik sebelum ke topik | "terlalu lama, bertele tele" | Wajah 2 detik, langsung ke topik |
 
 ## Acuan dari pemilik
 Tiru format dan kualitasnya. Jangan meniru tokoh, kalimat, atau musiknya.

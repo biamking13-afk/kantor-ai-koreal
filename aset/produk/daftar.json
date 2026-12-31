@@ -1,0 +1,704 @@
+{
+ "ami-eyes-isi": {
+  "produk": "AMI Eyes",
+  "bentuk": "tegak",
+  "lebar": 332,
+  "tinggi": 901
+ },
+ "ami-eyes-kotak": {
+  "produk": "AMI Eyes",
+  "bentuk": "tegak",
+  "lebar": 292,
+  "tinggi": 774
+ },
+ "asce-plus-kotak": {
+  "produk": "ASCE Plus",
+  "bentuk": "rebah",
+  "lebar": 564,
+  "tinggi": 452
+ },
+ "asce-plus-vial-dua": {
+  "produk": "ASCE Plus",
+  "bentuk": "vial",
+  "lebar": 845,
+  "tinggi": 771
+ },
+ "cindela-set-ampul": {
+  "produk": "Cindela Set",
+  "bentuk": "vial",
+  "lebar": 116,
+  "tinggi": 533
+ },
+ "cindela-set-ampul-baris": {
+  "produk": "Cindela Set",
+  "bentuk": "rebah",
+  "lebar": 623,
+  "tinggi": 253
+ },
+ "cindela-set-kotak": {
+  "produk": "Cindela Set",
+  "bentuk": "rebah",
+  "lebar": 603,
+  "tinggi": 339
+ },
+ "cindela-set-set": {
+  "produk": "Cindela Set",
+  "bentuk": "rebah",
+  "lebar": 878,
+  "tinggi": 694
+ },
+ "curenex-isi": {
+  "produk": "Curenex",
+  "bentuk": "rebah",
+  "lebar": 1200,
+  "tinggi": 811
+ },
+ "curenex-kotak": {
+  "produk": "Curenex",
+  "bentuk": "tegak",
+  "lebar": 435,
+  "tinggi": 1158
+ },
+ "curenex-vial": {
+  "produk": "Curenex",
+  "bentuk": "vial",
+  "lebar": 591,
+  "tinggi": 1200
+ },
+ "dermalax-biru-blister": {
+  "produk": "Dermalax (biru)",
+  "bentuk": "tegak",
+  "lebar": 433,
+  "tinggi": 1200
+ },
+ "dermalax-biru-isi": {
+  "produk": "Dermalax (biru)",
+  "bentuk": "tegak",
+  "lebar": 445,
+  "tinggi": 1200
+ },
+ "dermalax-biru-kotak": {
+  "produk": "Dermalax (biru)",
+  "bentuk": "tegak",
+  "lebar": 370,
+  "tinggi": 962
+ },
+ "dermalax-oren-blister": {
+  "produk": "Dermalax (oren)",
+  "bentuk": "tegak",
+  "lebar": 247,
+  "tinggi": 682
+ },
+ "dermalax-oren-isi": {
+  "produk": "Dermalax (oren)",
+  "bentuk": "tegak",
+  "lebar": 440,
+  "tinggi": 1200
+ },
+ "dermalax-oren-kotak": {
+  "produk": "Dermalax (oren)",
+  "bentuk": "tegak",
+  "lebar": 364,
+  "tinggi": 935
+ },
+ "dermalax-ungu-blister": {
+  "produk": "Dermalax (ungu)",
+  "bentuk": "tegak",
+  "lebar": 464,
+  "tinggi": 641
+ },
+ "dermalax-ungu-isi": {
+  "produk": "Dermalax (ungu)",
+  "bentuk": "tegak",
+  "lebar": 873,
+  "tinggi": 1200
+ },
+ "dermalax-ungu-kotak": {
+  "produk": "Dermalax (ungu)",
+  "bentuk": "tegak",
+  "lebar": 402,
+  "tinggi": 956
+ },
+ "elasty-d-isi": {
+  "produk": "Elasty D",
+  "bentuk": "tegak",
+  "lebar": 620,
+  "tinggi": 715
+ },
+ "elasty-d-kotak": {
+  "produk": "Elasty D",
+  "bentuk": "tegak",
+  "lebar": 266,
+  "tinggi": 615
+ },
+ "elasty-f-isi": {
+  "produk": "Elasty F",
+  "bentuk": "tegak",
+  "lebar": 620,
+  "tinggi": 747
+ },
+ "elasty-f-kotak": {
+  "produk": "Elasty F",
+  "bentuk": "tegak",
+  "lebar": 268,
+  "tinggi": 614
+ },
+ "elasty-g-isi": {
+  "produk": "Elasty G",
+  "bentuk": "tegak",
+  "lebar": 636,
+  "tinggi": 737
+ },
+ "elasty-g-kotak": {
+  "produk": "Elasty G",
+  "bentuk": "tegak",
+  "lebar": 264,
+  "tinggi": 617
+ },
+ "gouri-isi": {
+  "produk": "Gouri",
+  "bentuk": "tegak",
+  "lebar": 320,
+  "tinggi": 873
+ },
+ "gouri-kotak": {
+  "produk": "Gouri",
+  "bentuk": "tegak",
+  "lebar": 287,
+  "tinggi": 765
+ },
+ "guthione-vial": {
+  "produk": "Guthione",
+  "bentuk": "vial",
+  "lebar": 218,
+  "tinggi": 616
+ },
+ "hyaron-isi": {
+  "produk": "Hyaron",
+  "bentuk": "tegak",
+  "lebar": 905,
+  "tinggi": 1133
+ },
+ "hyaron-kotak": {
+  "produk": "Hyaron",
+  "bentuk": "rebah",
+  "lebar": 838,
+  "tinggi": 540
+ },
+ "hyaron-kotak-miring": {
+  "produk": "Hyaron",
+  "bentuk": "rebah",
+  "lebar": 931,
+  "tinggi": 501
+ },
+ "hyaron-syringe": {
+  "produk": "Hyaron",
+  "bentuk": "tegak",
+  "lebar": 768,
+  "tinggi": 733
+ },
+ "innotox-kotak": {
+  "produk": "Innotox",
+  "bentuk": "tegak",
+  "lebar": 402,
+  "tinggi": 580
+ },
+ "innotox-set": {
+  "produk": "Innotox",
+  "bentuk": "tegak",
+  "lebar": 278,
+  "tinggi": 284
+ },
+ "innotox-vial": {
+  "produk": "Innotox",
+  "bentuk": "vial",
+  "lebar": 306,
+  "tinggi": 622
+ },
+ "juvelook-kotak": {
+  "produk": "Juvelook",
+  "bentuk": "tegak",
+  "lebar": 373,
+  "tinggi": 637
+ },
+ "juvelook-vial": {
+  "produk": "Juvelook",
+  "bentuk": "vial",
+  "lebar": 434,
+  "tinggi": 965
+ },
+ "kabelline-kotak": {
+  "produk": "Kabelline",
+  "bentuk": "rebah",
+  "lebar": 1200,
+  "tinggi": 600
+ },
+ "kabelline-vial": {
+  "produk": "Kabelline",
+  "bentuk": "vial",
+  "lebar": 242,
+  "tinggi": 548
+ },
+ "kabelline-vial-tiga": {
+  "produk": "Kabelline",
+  "bentuk": "rebah",
+  "lebar": 459,
+  "tinggi": 348
+ },
+ "kiara-reju-isi": {
+  "produk": "Kiara Reju",
+  "bentuk": "tegak",
+  "lebar": 1200,
+  "tinggi": 1053
+ },
+ "kiara-reju-kotak": {
+  "produk": "Kiara Reju",
+  "bentuk": "tegak",
+  "lebar": 470,
+  "tinggi": 1000
+ },
+ "linetox-kotak": {
+  "produk": "Linetox",
+  "bentuk": "tegak",
+  "lebar": 385,
+  "tinggi": 559
+ },
+ "linetox-vial": {
+  "produk": "Linetox",
+  "bentuk": "vial",
+  "lebar": 299,
+  "tinggi": 669
+ },
+ "lipolab-body-kotak": {
+  "produk": "Lipolab Body",
+  "bentuk": "rebah",
+  "lebar": 755,
+  "tinggi": 442
+ },
+ "lipolab-body-set": {
+  "produk": "Lipolab Body",
+  "bentuk": "rebah",
+  "lebar": 1173,
+  "tinggi": 644
+ },
+ "lipolab-body-vial": {
+  "produk": "Lipolab Body",
+  "bentuk": "vial",
+  "lebar": 122,
+  "tinggi": 323
+ },
+ "lipolab-v-line-isi": {
+  "produk": "Lipolab V Line",
+  "bentuk": "tegak",
+  "lebar": 1115,
+  "tinggi": 1065
+ },
+ "lipolab-v-line-kotak": {
+  "produk": "Lipolab V Line",
+  "bentuk": "rebah",
+  "lebar": 690,
+  "tinggi": 409
+ },
+ "lipolab-v-line-set": {
+  "produk": "Lipolab V Line",
+  "bentuk": "rebah",
+  "lebar": 447,
+  "tinggi": 266
+ },
+ "lipolab-v-line-vial": {
+  "produk": "Lipolab V Line",
+  "bentuk": "vial",
+  "lebar": 300,
+  "tinggi": 800
+ },
+ "liporah-s-isi": {
+  "produk": "Liporah S",
+  "bentuk": "rebah",
+  "lebar": 1200,
+  "tinggi": 752
+ },
+ "liporah-s-vial": {
+  "produk": "Liporah S",
+  "bentuk": "vial",
+  "lebar": 213,
+  "tinggi": 555
+ },
+ "liporah-v-di-tangan": {
+  "produk": "Liporah V",
+  "bentuk": "tegak",
+  "lebar": 326,
+  "tinggi": 400
+ },
+ "liporah-v-isi": {
+  "produk": "Liporah V",
+  "bentuk": "tegak",
+  "lebar": 600,
+  "tinggi": 928
+ },
+ "liporah-v-vial": {
+  "produk": "Liporah V",
+  "bentuk": "vial",
+  "lebar": 196,
+  "tinggi": 678
+ },
+ "liporase-kotak": {
+  "produk": "Liporase",
+  "bentuk": "rebah",
+  "lebar": 1200,
+  "tinggi": 731
+ },
+ "liporase-vial": {
+  "produk": "Liporase",
+  "bentuk": "vial",
+  "lebar": 221,
+  "tinggi": 538
+ },
+ "lipovela-kotak": {
+  "produk": "Lipovela",
+  "bentuk": "rebah",
+  "lebar": 652,
+  "tinggi": 312
+ },
+ "lipovela-vial": {
+  "produk": "Lipovela",
+  "bentuk": "vial",
+  "lebar": 146,
+  "tinggi": 389
+ },
+ "lipstar-isi": {
+  "produk": "Lipstar",
+  "bentuk": "tegak",
+  "lebar": 442,
+  "tinggi": 1200
+ },
+ "lipstar-kotak": {
+  "produk": "Lipstar",
+  "bentuk": "tegak",
+  "lebar": 242,
+  "tinggi": 652
+ },
+ "lipstar-pita": {
+  "produk": "Lipstar",
+  "bentuk": "rebah",
+  "lebar": 636,
+  "tinggi": 443
+ },
+ "lipstar-set": {
+  "produk": "Lipstar",
+  "bentuk": "tegak",
+  "lebar": 460,
+  "tinggi": 530
+ },
+ "liztox-kotak-100": {
+  "produk": "Liztox",
+  "bentuk": "tegak",
+  "lebar": 516,
+  "tinggi": 759
+ },
+ "liztox-kotak-200": {
+  "produk": "Liztox",
+  "bentuk": "tegak",
+  "lebar": 516,
+  "tinggi": 750
+ },
+ "liztox-set-100": {
+  "produk": "Liztox",
+  "bentuk": "tegak",
+  "lebar": 507,
+  "tinggi": 530
+ },
+ "liztox-vial-100": {
+  "produk": "Liztox",
+  "bentuk": "vial",
+  "lebar": 420,
+  "tinggi": 951
+ },
+ "liztox-vial-200": {
+  "produk": "Liztox",
+  "bentuk": "vial",
+  "lebar": 414,
+  "tinggi": 918
+ },
+ "nabota-kotak-100": {
+  "produk": "Nabota",
+  "bentuk": "tegak",
+  "lebar": 428,
+  "tinggi": 655
+ },
+ "nabota-kotak-150": {
+  "produk": "Nabota",
+  "bentuk": "tegak",
+  "lebar": 346,
+  "tinggi": 525
+ },
+ "nabota-kotak-200": {
+  "produk": "Nabota",
+  "bentuk": "tegak",
+  "lebar": 428,
+  "tinggi": 662
+ },
+ "nabota-vial-100": {
+  "produk": "Nabota",
+  "bentuk": "vial",
+  "lebar": 336,
+  "tinggi": 690
+ },
+ "nabota-vial-150": {
+  "produk": "Nabota",
+  "bentuk": "vial",
+  "lebar": 249,
+  "tinggi": 522
+ },
+ "nabota-vial-200": {
+  "produk": "Nabota",
+  "bentuk": "vial",
+  "lebar": 313,
+  "tinggi": 643
+ },
+ "neuramis-deep-isi": {
+  "produk": "Neuramis Deep",
+  "bentuk": "tegak",
+  "lebar": 337,
+  "tinggi": 840
+ },
+ "neuramis-deep-kotak": {
+  "produk": "Neuramis Deep",
+  "bentuk": "tegak",
+  "lebar": 350,
+  "tinggi": 817
+ },
+ "neuramis-lidocaine-isi": {
+  "produk": "Neuramis Lidocaine",
+  "bentuk": "tegak",
+  "lebar": 353,
+  "tinggi": 842
+ },
+ "neuramis-lidocaine-kotak": {
+  "produk": "Neuramis Lidocaine",
+  "bentuk": "tegak",
+  "lebar": 343,
+  "tinggi": 836
+ },
+ "neuramis-volume-isi": {
+  "produk": "Neuramis Volume",
+  "bentuk": "tegak",
+  "lebar": 355,
+  "tinggi": 852
+ },
+ "neuramis-volume-kotak": {
+  "produk": "Neuramis Volume",
+  "bentuk": "tegak",
+  "lebar": 338,
+  "tinggi": 833
+ },
+ "onetox-kotak": {
+  "produk": "OneTox",
+  "bentuk": "tegak",
+  "lebar": 272,
+  "tinggi": 380
+ },
+ "onetox-vial": {
+  "produk": "OneTox",
+  "bentuk": "vial",
+  "lebar": 441,
+  "tinggi": 939
+ },
+ "pine-bottle-set": {
+  "produk": "Pine Bottle",
+  "bentuk": "tegak",
+  "lebar": 713,
+  "tinggi": 634
+ },
+ "power-coltra-kotak": {
+  "produk": "Power Coltra",
+  "bentuk": "tegak",
+  "lebar": 323,
+  "tinggi": 587
+ },
+ "power-coltra-vial": {
+  "produk": "Power Coltra",
+  "bentuk": "vial",
+  "lebar": 250,
+  "tinggi": 539
+ },
+ "re-n-tox-kotak-100": {
+  "produk": "Re N Tox",
+  "bentuk": "tegak",
+  "lebar": 537,
+  "tinggi": 749
+ },
+ "re-n-tox-kotak-200": {
+  "produk": "Re N Tox",
+  "bentuk": "tegak",
+  "lebar": 514,
+  "tinggi": 728
+ },
+ "re-n-tox-set-200": {
+  "produk": "Re N Tox",
+  "bentuk": "tegak",
+  "lebar": 370,
+  "tinggi": 382
+ },
+ "re-n-tox-vial-100": {
+  "produk": "Re N Tox",
+  "bentuk": "vial",
+  "lebar": 358,
+  "tinggi": 794
+ },
+ "re-n-tox-vial-200": {
+  "produk": "Re N Tox",
+  "bentuk": "vial",
+  "lebar": 185,
+  "tinggi": 410
+ },
+ "rejuran-hb-plus-blister": {
+  "produk": "Rejuran HB+",
+  "bentuk": "tegak",
+  "lebar": 420,
+  "tinggi": 1200
+ },
+ "rejuran-hb-plus-isi": {
+  "produk": "Rejuran HB+",
+  "bentuk": "tegak",
+  "lebar": 423,
+  "tinggi": 1200
+ },
+ "rejuran-hb-plus-kotak": {
+  "produk": "Rejuran HB+",
+  "bentuk": "rebah",
+  "lebar": 971,
+  "tinggi": 470
+ },
+ "rejuran-healer-blister": {
+  "produk": "Rejuran Healer",
+  "bentuk": "tegak",
+  "lebar": 462,
+  "tinggi": 688
+ },
+ "rejuran-healer-isi": {
+  "produk": "Rejuran Healer",
+  "bentuk": "tegak",
+  "lebar": 441,
+  "tinggi": 657
+ },
+ "rejuran-healer-kotak": {
+  "produk": "Rejuran Healer",
+  "bentuk": "rebah",
+  "lebar": 1141,
+  "tinggi": 555
+ },
+ "rejuran-healer-kotak-terbuka": {
+  "produk": "Rejuran Healer",
+  "bentuk": "tegak",
+  "lebar": 1200,
+  "tinggi": 1114
+ },
+ "rejuran-healer-syringe": {
+  "produk": "Rejuran Healer",
+  "bentuk": "tegak",
+  "lebar": 655,
+  "tinggi": 768
+ },
+ "rejuran-i-blister": {
+  "produk": "Rejuran i",
+  "bentuk": "tegak",
+  "lebar": 234,
+  "tinggi": 679
+ },
+ "rejuran-i-isi": {
+  "produk": "Rejuran i",
+  "bentuk": "tegak",
+  "lebar": 486,
+  "tinggi": 1200
+ },
+ "rejuran-i-kotak": {
+  "produk": "Rejuran i",
+  "bentuk": "rebah",
+  "lebar": 991,
+  "tinggi": 443
+ },
+ "rejuran-s-blister": {
+  "produk": "Rejuran S",
+  "bentuk": "tegak",
+  "lebar": 229,
+  "tinggi": 655
+ },
+ "rejuran-s-isi": {
+  "produk": "Rejuran S",
+  "bentuk": "tegak",
+  "lebar": 500,
+  "tinggi": 1200
+ },
+ "rejuran-s-kotak": {
+  "produk": "Rejuran S",
+  "bentuk": "rebah",
+  "lebar": 989,
+  "tinggi": 455
+ },
+ "rosetox-set": {
+  "produk": "Rosetox",
+  "bentuk": "tegak",
+  "lebar": 192,
+  "tinggi": 206
+ },
+ "super-v-line-kotak": {
+  "produk": "Super V Line",
+  "bentuk": "tegak",
+  "lebar": 384,
+  "tinggi": 818
+ },
+ "super-v-line-set": {
+  "produk": "Super V Line",
+  "bentuk": "rebah",
+  "lebar": 718,
+  "tinggi": 423
+ },
+ "super-v-line-vial": {
+  "produk": "Super V Line",
+  "bentuk": "vial",
+  "lebar": 158,
+  "tinggi": 421
+ },
+ "vitamin-c-kotak": {
+  "produk": "Vitamin C Injection (Daehan Nupharm)",
+  "bentuk": "rebah",
+  "lebar": 489,
+  "tinggi": 272
+ },
+ "vitamin-c-vial": {
+  "produk": "Vitamin C Injection (Daehan Nupharm)",
+  "bentuk": "vial",
+  "lebar": 210,
+  "tinggi": 446
+ },
+ "wondertox-set-100": {
+  "produk": "Wondertox",
+  "bentuk": "tegak",
+  "lebar": 520,
+  "tinggi": 579
+ },
+ "wondertox-set-200": {
+  "produk": "Wondertox",
+  "bentuk": "rebah",
+  "lebar": 500,
+  "tinggi": 424
+ },
+ "yellow-shot-kotak": {
+  "produk": "Yellow Shot",
+  "bentuk": "tegak",
+  "lebar": 192,
+  "tinggi": 329
+ },
+ "yellow-shot-set": {
+  "produk": "Yellow Shot",
+  "bentuk": "tegak",
+  "lebar": 771,
+  "tinggi": 743
+ },
+ "yellow-shot-vial": {
+  "produk": "Yellow Shot",
+  "bentuk": "vial",
+  "lebar": 105,
+  "tinggi": 272
+ }
+}
