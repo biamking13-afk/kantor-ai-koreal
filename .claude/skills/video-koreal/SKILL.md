@@ -88,7 +88,7 @@ Tombol buat di Flow ditekan pemilik. Google menolak bila ditekan otomatis, dan i
 
 ## Aturan tetap
 - 1080x1920, 24 atau 30 fps, 20 sampai 30 detik, boleh lebih bila ceritanya perlu. Teks utama di sepertiga atas, kosongkan bagian bawah untuk caption Instagram.
-- Jangan menulis "Ilustrasi edukasi, bukan hasil pemakaian" di layar; pemilik memintanya dihapus untuk produksi (31 Des 2026). Tanda "Suara AI" tetap wajib karena lisensinya. Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
+- Jangan menulis "Ilustrasi edukasi, bukan hasil pemakaian" di layar; pemilik memintanya dihapus untuk produksi (31 Des 2026). Keterangan "*suara AI" tetap ada, kecil di kiri bawah (pemilik, 1 Jan 2027), karena lisensi suaranya mewajibkan; terpasang otomatis. Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
 - Tokoh, cerita, dan kalimat harus asli. Video referensi hanya ditiru formatnya.
 
 ## Format pixel
@@ -116,4 +116,5 @@ Tombol buat di Flow ditekan pemilik. Google menolak bila ditekan otomatis, dan i
 - 30 Des 2026: tokohnya perempuan Korea: rambut panjang belah tengah, wajah kecil, kulit cerah, bibir gradasi pink. Acuan hanya untuk gaya, jangan meniru wajah orang tertentu.
 - 30 Des 2026: orang, kulit, dan gerakan mengoleskan produk dibuat di Blender. Proses produknya (cairan, molekul, sudut kamera, peralihan, gerak lambat) dibuat di Three.js. Warna boleh diubah belakangan; yang utama aset, kamera, dan gerakannya.
 - 30 Des 2026: penutup cukup nama Koreal. Ajakan "kenali bahannya, cek komposisi dan izin edar" tidak dipakai lagi. Pesan keamanan (tenaga medis, konsultasi dokter) tetap ada pada cerita injeksi, pori, dan flek.
-- 30 Des 2026: semua video memakai watermark KOREAL @koreal02 (otomatis dari `video3d.mjs`).
+- 30 Des 2026: semua video memakai watermark Koreal @koreal02 (otomatis dari `video3d.mjs`).
+- 1 Jan 2027: watermark dan logo selalu di titik yang sama, kiri atas, di setiap video. Tulisan penting berada di dalam batas aman TikTok dan Reels (`pengetahuan/tata-letak.json`), termasuk "Hanya oleh tenaga medis terlatih".

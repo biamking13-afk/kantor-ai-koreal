@@ -189,6 +189,8 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Buat video | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/NAMA.mp4` |
 | Lihat beberapa detik dulu | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/cek.jpg 1,5,9` |
 | Buat desain | `node alat/desain.mjs skenario/NAMA.json hasil/draf/NAMA` |
+| Buat etalase produk, satu gambar atau carousel | `node alat/etalase.mjs skenario/NAMA.json hasil/draf/NAMA` |
+| Lihat titik tetap logo dan WhatsApp | `node alat/tata-letak.mjs` |
 | Cari foto produk | `node alat/produk.mjs KATA` |
 | Tambah foto produk | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"` |
 | Lihat klip Google Flow | `node alat/klip.mjs` |
@@ -200,6 +202,14 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Buat gambar iklan | `node alat/render.mjs data.json hasil/draf/NAMA.png` |
 | Periksa kalimat iklan | `node alat/klaim.mjs --iklan "kalimatnya"` |
 | Periksa kalimat untuk pembaca umum | `node alat/klaim.mjs --umum "kalimatnya"` |
+
+## Sistem desain
+
+- **Logo** selalu di kiri atas, **WhatsApp** di kiri bawah. Di carousel, WhatsApp hanya di halaman ajakan terakhir.
+- Ukurannya feed 1080x1350 dan TikTok atau Reels 1080x1920, dengan jarak dari tepi dan dari tombol aplikasi.
+- Semua angkanya ada di satu berkas, `pengetahuan/tata-letak.json`. Ubah di sana, semua desain dan video ikut berubah.
+- Logo asli: simpan sebagai `aset/logo/koreal.png` dengan latar bening. Sebelum ada, logonya ditulis dengan huruf.
+- Penempatan dan ilustrasi untuk tiap jenis konten ada di [gaya-desain.md](pengetahuan/gaya-desain.md).
 
 ## Kalau ada masalah
 
@@ -243,4 +253,4 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | `config/` | Batas anggaran dan kata terlarang |
 | `.claude/` | Anggota tim, skill, dan pengaman |
 
-Lisensi pihak ketiga: skill di [SUMBER.md](.claude/skills/SUMBER.md), model suara di [LISENSI-MODEL.txt](alat/suara/LISENSI-MODEL.txt), three.js dan font di `dashboard/`. Lisensi model suara mewajibkan tanda "Suara AI" di video.
+Lisensi pihak ketiga: skill di [SUMBER.md](.claude/skills/SUMBER.md), model suara di [LISENSI-MODEL.txt](alat/suara/LISENSI-MODEL.txt), three.js dan font di `dashboard/`. Lisensi model suara mewajibkan keterangan "*suara AI" di video, terpasang otomatis di kiri bawah.

@@ -1,0 +1,3 @@
+{ "latar": "latar-meja-klinik-2",
+  "produk": [["elasty-d-kotak", 84, 990, 440], ["elasty-f-kotak", 298, 1050, 440], ["elasty-g-kotak", 512, 1110, 440]],
+  "teks": [{ "isi": "Cari filler?", "gaya": "judul", "u": 124 }, { "isi": "Elasty D, F, dan G ada di Koreal.", "gaya": "ket", "x": 88, "y": 300, "u": 38 }] }

@@ -45,7 +45,7 @@ Durasi 20 sampai 30 detik. Boleh lebih, bahkan di atas 1 menit, kalau ceritanya 
 ## Suara dan teks
 - Wajib ada narasi yang menjelaskan prosesnya.
 - Teks dan label tidak boleh menutupi jarum, cairan, wajah, atau bagian yang sedang dijelaskan.
-- Suara AI sudah aktif lewat isian `ucap` di `alat/video3d.mjs`. Tanda "Suara AI" di layar terpasang sendiri dan tidak boleh dihapus.
+- Suara AI sudah aktif lewat isian `ucap` di `alat/video3d.mjs`. Keterangan "*suara AI" kecil di kiri bawah terpasang sendiri (bentuknya pilihan pemilik, 1 Jan 2027) dan tidak dihapus karena syarat lisensi suaranya.
 - Lajunya 25% lebih cepat dari video injeksi pertama. Kata pemilik 31 Des 2026: "cepatin lagi deh suaranya biar ga terlalu lambat". Bila pemilik minta lebih cepat atau lebih pelan, ubah isian `laju`.
 
 ## Naskah sebelum video
@@ -68,7 +68,7 @@ Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 
 ## Penutup
 - Cukup nama Koreal. Ajakan "cek komposisi dan izin edar" sudah dihapus pemilik.
-- Watermark KOREAL @koreal02 di semua video.
+- Watermark Koreal @koreal02 di semua video, selalu di kiri atas.
 - Tulisan "Ilustrasi edukasi, bukan hasil pemakaian" tidak dipasang lagi di video (31 Des 2026, masuk produksi).
 - Pesan keamanan tetap ada di cerita injeksi, pori, dan flek.
 

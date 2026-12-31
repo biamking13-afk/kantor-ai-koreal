@@ -5,8 +5,9 @@
 body { width: 1080px; color: var(--navy); font: 500 38px/1.35 Jakarta, "Plus Jakarta Sans", sans-serif; --serif: "Bodoni 72", "Bodoni Moda", "Libre Bodoni", Didot, serif }
 section { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--putih) }
 section::after { content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: .16; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E") }
-.sudut { position: absolute; z-index: 3; left: 72px; right: 72px; top: 64px; display: flex; justify-content: space-between; font-size: 32px; line-height: 1; letter-spacing: -.01em } .sudut b { font-weight: 700 }
-.kepala { position: absolute; z-index: 3; left: 66px; right: 66px; top: 146px } .bawah .kepala { top: auto; bottom: 78px }
+/* logo, WhatsApp, dan jarak tepi: titiknya dari pengetahuan/tata-letak.json lewat alat/tata-letak.mjs */
+.k-logo, .k-no, .k-kontak { color: inherit !important }
+.kepala { position: absolute; z-index: 3; left: 78px; right: 78px; top: 150px } .bawah .kepala { top: auto; bottom: 84px } .kontak.bawah .kepala, .kontak.angka .kepala { bottom: 170px }
 h1 { font: 400 168px/.92 var(--serif); letter-spacing: -.04em; white-space: pre-line; text-wrap: balance; padding-bottom: .08em } h1.satu { letter-spacing: -.05em } h1 em, h2 em { font-style: italic }
 .sub, .ajakan { margin: 26px 6px 0; max-width: 860px } .ajakan { font-weight: 700; font-size: 52px; letter-spacing: -.02em; line-height: 1.15 }
 .putih { color: #fff } .penuh, .tirai { position: absolute; inset: 0; background-size: cover; background-position: center }
@@ -17,13 +18,13 @@ h1 { font: 400 168px/.92 var(--serif); letter-spacing: -.04em; white-space: pre-
 .nampan h1 { max-width: 690px } .nampan .potongan { filter: drop-shadow(3px 5px 4px #0d162a80) drop-shadow(16px 22px 16px #0d162a73) }
 
 /* daftar bergaris tipis */
-ol, ul { list-style: none; position: absolute; z-index: 3; left: 72px; right: 72px; bottom: 84px } li { position: relative; border-top: 2px solid currentColor; padding: 30px 0 34px } li b { display: block; font-weight: 500; font-size: 46px; line-height: 1.2; letter-spacing: -.01em } li span { display: block; margin-top: 8px; font-size: 34px }
+ol, ul { list-style: none; position: absolute; z-index: 3; left: 84px; right: 84px; bottom: 84px } .kontak ol, .kontak ul { bottom: 160px } li { position: relative; border-top: 2px solid currentColor; padding: 30px 0 34px } li b { display: block; font-weight: 500; font-size: 46px; line-height: 1.2; letter-spacing: -.01em } li span { display: block; margin-top: 8px; font-size: 34px }
 ol { counter-reset: a } ol li { counter-increment: a; padding-left: 120px } ol li::before { content: counter(a); position: absolute; left: 0; top: 14px; font: italic 400 84px/1 var(--serif) }
-.produk ul { right: auto; width: 430px } .produk ul b { font-size: 40px; font-weight: 700 } .produk ul span { font-size: 32px } .produk ul.lebar { right: 72px; width: auto; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px }
+.produk ul { right: auto; width: 430px } .produk ul b { font-size: 40px; font-weight: 700 } .produk ul span { font-size: 32px } .produk ul.lebar { right: 84px; width: auto; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px }
 
 /* dua pilihan: dua foto berdampingan, keterangan di bawahnya */
 .dua { position: absolute; left: 0; right: 0; top: 470px; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px } .dua > div { position: relative } .dua .foto { position: absolute; left: 0; right: 0; top: 0; height: 440px; background-size: cover; background-position: center }
-.dua .isi { position: absolute; left: 66px; right: 30px; top: 474px } .dua > div + div .isi { left: 30px; right: 66px } h2 { font: 400 76px/1 var(--serif); letter-spacing: -.035em; margin-bottom: 18px } .dua p { font-size: 34px; line-height: 1.3; border-top: 2px solid currentColor; padding: 16px 0 } .banding .tempat { top: 470px; bottom: auto; height: 440px }
+.dua .isi { position: absolute; left: 80px; right: 24px; top: 474px } .dua > div + div .isi { left: 24px; right: 80px } h2 { font: 400 76px/1 var(--serif); letter-spacing: -.035em; margin-bottom: 18px } .dua p { font-size: 34px; line-height: 1.3; border-top: 2px solid currentColor; padding: 16px 0 } .banding .tempat { top: 470px; bottom: auto; height: 440px }
 
 .angka .besar { position: absolute; z-index: 3; left: 52px; top: 150px; font: 400 460px/.9 var(--serif); letter-spacing: -.06em; white-space: nowrap } .angka .kepala { top: auto; bottom: 84px }
 .kutipan h1 { line-height: 1 }

@@ -7,7 +7,7 @@ description: Panduan gaya dan langkah membuat reels animasi Koreal (lapisan kuli
 
 ## Aturan tetap
 - 1080x1920, 30 fps, 18 sampai 25 detik. Teks utama di sepertiga atas, kosongkan bagian bawah untuk caption Instagram.
-- Tulis di layar: "Ilustrasi edukasi, bukan hasil pemakaian". Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
+- Jangan menulis "Ilustrasi edukasi, bukan hasil pemakaian" di layar (dihapus pemilik). Keterangan "*suara AI" kecil di kiri bawah tetap ada. Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
 - Tokoh, cerita, dan kalimat harus asli. Video referensi hanya ditiru formatnya.
 
 ## Format yang dipakai

@@ -57,11 +57,11 @@ Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis
 | **ChatGPT** | **Desain carousel dan feed**, foto bahan, wajah, analisis, riset | `node alat/studio.mjs desain NAMA "isi" --acuan FOTO`, `gambar NAMA "permintaan"`, atau `analisis NAMA "pertanyaan" --web` |
 | **Gemini** | Klip pendukung 8 detik | `node alat/studio.mjs flow NAMA "prompt"`; pemilik menekan tombolnya di Google Flow dan mengirim klipnya, lalu `masuk NAMA BERKAS` |
 
-**Permintaan visual diarahkan otomatis.** Pemilik cukup memberi perintah ke Anda di Telegram, tanpa menyebut nama AI-nya. Anda yang memilih, menulis perintahnya, menerima hasilnya, merapikan, memeriksa, lalu mengirim. Hasil mentah AI lain tidak dikirim sebagai hasil jadi.
+**Permintaan visual diarahkan otomatis.** Pemilik cukup memberi perintah ke Anda di Telegram, tanpa menyebut nama AI-nya. Anda yang memilih, menulis perintahnya, menerima hasilnya, merapikan, memeriksa, lalu mengirim. Hasil mentah AI lain tidak dikirim sebagai hasil jadi, kecuali pemilik sudah memilihnya.
 
 | Pemilik minta | Yang mengerjakan |
 |---|---|
-| Feed, carousel, poster, desain produk | **ChatGPT mendesain**, Anda memberi perintah dan acuan Pinterest, lalu merapikannya dengan huruf asli dan foto produk asli |
+| Feed, carousel, poster, desain produk | **ChatGPT merancang susunannya** dari acuan Pinterest dan foto produk asli, Anda menyusun hasil jadinya dengan foto asli Koreal |
 | Foto wajah, kulit, tekstur, latar, ide tampilan | ChatGPT (`gambar`) |
 | Riset, analisis gambar, perbandingan | ChatGPT (`analisis`), kesimpulannya dari Anda |
 | Klip orang atau suasana yang bergerak | Gemini Flow (`flow`), pemilik menekan tombolnya |
@@ -71,7 +71,9 @@ Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "
 
 - Cari dulu dengan `node alat/studio.mjs daftar KATA`. Aset yang cocok tidak dibuat ulang. Wajah selalu baru di tiap konten.
 - Satu gambar sekitar 2 menit. Beri tahu pemilik, lalu kerjakan bagian lain sambil menunggu. Jalankan paling banyak dua sekaligus.
-- **Kemasan tidak pernah digambar AI**, karena huruf kecilnya salah. Produk selalu foto asli: `alat/desain.mjs` memasangnya otomatis lengkap dengan bayangan aslinya. Untuk foto komersial produk di meja batu atau kaca: `node alat/studio.mjs tempel`, caranya di `gaya-desain.md`.
+- **Kemasan tidak pernah digambar AI di hasil jadi**, karena terlihat buatan AI dan huruf kecilnya salah. Tanpa pengecualian, kecuali pemilik meminta gambar AI untuk konten itu.
+- **Setiap konten yang menampilkan produk: kirim foto aslinya ke ChatGPT** (diminta pemilik 1 Jan 2027). Tambahkan `--produk NAMA-FOTO ...` di perintah `desain` atau `gambar`, paling banyak 6; namanya dari `node alat/produk.mjs KATA`. Foto bernomor lot ditolak otomatis; pakai foto `set` atau `vial` produk itu. Bila vial atau isi kotak akan tampil, kirim juga fotonya, karena ChatGPT mengarang yang tidak dilihatnya. Hanya untuk materi klinik. Produk injeksi tidak ditaruh di suasana rumah.
+- Bila Anda yang memasang produk, selalu foto asli: `alat/desain.mjs` memasangnya otomatis lengkap dengan bayangan aslinya. Untuk foto komersial produk di meja batu atau kaca: `node alat/studio.mjs tempel`, caranya di `gaya-desain.md`.
 - Lihat setiap hasilnya sebelum dikirim. Penilaian ChatGPT adalah bahan, bukan keputusan.
 - Berkas berawalan `klinik-` memperlihatkan merek, jadi hanya untuk materi klinik.
 - Judul, logo, harga, dan klaim dipasang Anda, tidak pernah oleh AI gambar.
@@ -81,14 +83,43 @@ Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "
 ## Desain feed dan carousel
 Guideline-nya disetujui pemilik 31 Des 2026 dan dipakai sebagai inspirasi: warna, huruf judul, dan foto produk asli tetap, susunannya bebas mengikuti isi konten. Story tidak dibuat, kecuali pemilik meminta.
 
-1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
-   **Carousel baru: cari acuannya di Pinterest dulu** (pelan, paling banyak 5 halaman, berhenti bila ada peringatan). Kata kuncinya diambil dari isi konten itu, acuan lama tidak dipakai ulang. Yang diambil susunannya, bukan warnanya. Pilih sendiri arah terbaiknya, desain, lalu catat pelajarannya di `gaya-desain.md` (diminta pemilik 1 Jan 2027). Berlaku juga untuk feed dan gambar baru. Dilewati bila pemilik sudah memberi acuan atau hanya merevisi. Hindari foto penuh berjudul besar yang serba biru pucat di setiap halaman; itu ditolak pemilik 1 Jan 2027.
-2. Baca `pengetahuan/gaya-desain.md`: gaya foto, huruf, warna, jenis kotak, dan contoh perintah untuk ChatGPT.
-3. **ChatGPT yang mendesain, bebas berkreasi** (diminta pemilik 1 Jan 2027: "bebas berkreasi, melalui sumber dari pinterest yang claude kasih, jangan batasi"). Anda mencari inspirasinya di Pinterest, lalu mengirim **tautan pin, tangkapan layarnya, dan isi konten yang sudah disetujui**: `node alat/studio.mjs desain NAMA "nada dan tujuannya" --rencana TANGGAL --pin TAUTAN ... --acuan FOTO`. Isi kontennya diambil otomatis dari `plan.json`. Tangkapan layarnya wajib, karena ChatGPT tidak bisa membuka Pinterest. Tulis tujuannya, jangan mendikte susunan atau warnanya. Potong dulu nama akun dari tangkapan layarnya.
-4. **Anda merapikan, bukan mendesain ulang.** Pertahankan gagasan dan susunannya. Yang diganti: tulisan buatan AI menjadi huruf asli, produk menjadi foto asli, warna diselaraskan ke palet, ejaan dan klaim diperiksa. Fotonya diminta ulang tanpa tulisan: `gambar NAMA "foto yang sama tanpa tulisan" --acuan studio/aset-konten/konsep-NAMA.png`. Rancangan `konsep-` tidak pernah dikirim sebagai hasil jadi.
-5. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto kulit, wajah, dan bahan: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
-6. Bila susunannya cocok dengan tata yang ada, salin `skenario/desain-stok-skin-booster.json` dan jalankan `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`. Bila tidak, tulis HTML sendiri di folder hasilnya.
-7. Buka `semua.jpg`, perbaiki yang kurang, serahkan ke `pemeriksa`, lalu kirim `semua.jpg` dan PNG per halaman.
+**Hasil jadi selalu memakai foto asli Koreal** (pemilik, 1 Jan 2027: "masih kaya ai ya, coba deh pake gambar asli aja", lalu "oke save system pake foto asli yaa"). Produk, vial, kardus, meja, dan latarnya dari foto sungguhan di `aset/produk/asli/` atau Instagram Koreal, bukan gambar ChatGPT. ChatGPT hanya memberi ide susunan.
+
+**Rumus desain, dikunci pemilik 1 Jan 2027: ACUAN menentukan posisi, PRODUK tetap asli, AI hanya membantu di sekelilingnya.** Dipakai untuk setiap carousel, feed, dan gambar baru, dari chat maupun Telegram. Revisi kecil langsung ke langkah 5.
+
+1. **Isi.** Satu pesan jualan atau isi dari `pengetahuan/instagram/plan.json`. Pemilik boleh meminta konten di luar rencana. Baca `pengetahuan/gaya-desain.md`.
+2. **Satu acuan Pinterest.** Cari dengan kata kunci dari isi itu, filter "Lebih Sedikit AI", lalu pilih **satu** pin yang paling pas. Pelan, paling banyak 5 halaman untuk seluruh alur, berhenti bila ada peringatan. Simpan potongan gambarnya tanpa nama akun, dan catat tautannya.
+3. **Baca acuannya menjadi posisi:** letak judul, jumlah produk, tinggi produk terhadap halaman, arah cahaya, latar. Yang diambil hanya susunannya, bukan foto, warna, kalimat, atau mereknya.
+4. **ChatGPT merancang posisi**, dari acuan dan foto produk asli: `node alat/studio.mjs desain` (carousel) atau `gambar NAMA "TUGAS DESAIN. ..."` (satu halaman), dengan `--acuan FOTO --produk NAMA-FOTO ...`. Bandingkan dengan Pinterest, minta perbaikan sekali bila perlu. Hasilnya **peta posisi**, tidak dikirim sebagai hasil jadi. Bila acuannya butuh suasana (meja batu, cahaya jendela), ChatGPT membuat latar **kosong tanpa produk**.
+5. **Pasang produk asli, HD dan bersih:** `node alat/produk.mjs hd NAMA-FOTO-ASLI hasil/FOLDER/foto/NAMA.jpg`. Fotonya dibersihkan dan diperbesar tanpa AI, jadi label dan warnanya tetap; nomor lot ditutup dengan `--tutup`. Tempel fotonya utuh dengan bayangan aslinya (`mix-blend-mode: multiply`) di latar putih kebiruan yang sama. Produk berdiri di satu permukaan, tidak melayang, dan perbandingan ukurannya masuk akal. Alatnya `alat/etalase.mjs` atau `alat/trio.mjs`.
+6. **Secukupnya.** Satu judul, satu baris keterangan, satu ajakan. Tanpa hiasan, kilau, efek, atau ikon yang tidak punya alasan.
+7. **Bandingkan hasilnya dengan acuan, lalu periksa:** produk cukup besar, terbaca di ponsel, ejaan, klaim (`alat/klaim.mjs`), nama produk, warna label dengan foto asli, nomor lot, dan tidak ada label alamat pembeli. Kirim ke pemilik.
+8. Catat acuan dan tanggapan pemilik di tabel `gaya-desain.md`. **Tidak diunggah ke GitHub atau ke mana pun sebelum pemilik mengizinkan.**
+
+**Susunan mengikuti isi, bukan satu cetakan** (pemilik, 1 Jan 2027: "ga harus tetap ... lebih ke kamu bisa learning design yang pas"; "proporsional tidak saling menutupi ataupun memenuhi layar"; "ada space untuk bisa diisi dengan sentuhan kecil sempurna"). Yang tetap hanya prinsipnya:
+- **Satu inti**, terbaca dalam dua detik. Tentukan dulu intinya, baru susunannya.
+- **Produk utuh dan berjarak**, tidak saling menutupi. Semua produk mengisi sekitar 20 sampai 35% halaman.
+- **Ruang kosong disengaja**, terutama di sekitar judul. Isinya paling banyak satu atau dua sentuhan kecil yang punya alasan: bayangan daun, garis dan nomor halaman, papan catatan dan pena.
+- **Berdiri di tempat yang masuk akal**, bayangan searah, ukuran antarproduk wajar.
+
+| Isi | Susunan yang pas |
+|---|---|
+| Banyak merek | Etalase undakan: yang rebah dan paling dikenal di atas, yang berdiri berjajar di bawah |
+| Satu seri, beberapa varian | Berdiri bertangga menyerong di meja klinik, jarak sama |
+| Dua atau tiga merek, pesan langsung | Berjajar sama tinggi di latar polos (`alat/trio.mjs`) |
+| Satu produk | Satu foto besar, judul di ruang kosongnya |
+
+Jenis konten lain (edukasi, tanya jawab, bukti, tren, hiburan) punya penempatan dan ilustrasinya sendiri: tabel "Susunan untuk tiap jenis konten" di `gaya-desain.md`.
+
+Untuk yang bersuasana: `node alat/etalase.mjs isi.json hasil/FOLDER NAMA`, satu gambar atau satu carousel. Alat ini menolak produk yang saling menutupi, terlalu penuh, atau tersentuh teks. Contoh isinya di `skenario/etalase-*.json`; bentuk untuk carousel tertulis di bagian atas `alat/etalase.mjs`. Latarnya gambar **kosong** berawalan `latar-` di `aset/latar` atau `studio/aset-konten`; minta yang baru ke ChatGPT bila perlu, dan jangan memakai latar yang sama terus. Tabel ini bertambah: setiap acuan bagus atau tanggapan pemilik, tulis susunannya dan **mengapa** pas.
+
+**Titik tetap di setiap konten** (diminta pemilik 1 Jan 2027). Logo selalu di kiri atas dan WhatsApp di kiri bawah, di titik yang sama, dengan jarak tepi yang lega. Gambar tunggal selalu memakai WhatsApp; **carousel hanya di halaman ajakan terakhir**. Angkanya di `pengetahuan/tata-letak.json` dan dipasang otomatis oleh semua alat, untuk feed (1080x1350) maupun TikTok dan Reels (`"ukuran": "tegak"`, 1080x1920). HTML yang ditulis sendiri mengambilnya dari `node alat/tata-letak.mjs html N JUMLAH`.
+
+**Carousel harus terasa satu cerita, bukan tempelan foto.** Satu tempat, satu cahaya, dan ada yang berubah dari sampul ke halaman ajakan. Versi kotak-kotak dinilai jelek oleh pemilik (1 Jan 2027). Cari acuan Pinterest dengan kata kunci isi carousel itu sebelum menyusunnya, termasuk saat merombak carousel lama.
+
+**Urutan carousel jualan:** masalah pembeli, pilihan merek, pilihan ukuran, bukti stok dan cara beli, ajakan WhatsApp.
+
+Produk bermerek hanya untuk materi klinik. Untuk konten umum, ChatGPT mendesain tanpa foto produk.
 
 ## Rencana konten
 Idenya dari tiga sumber, berurutan: (1) Instagram Koreal yang sudah tayang, (2) tren yang sedang ramai, (3) rekomendasi Anda sendiri. Tulis asalnya di tiap konten (`sumber`: `instagram`, `tren`, atau `claude`).

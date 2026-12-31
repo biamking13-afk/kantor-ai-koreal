@@ -16,3 +16,5 @@ studio/aset-analisis/
 studio/catatan.json
 # foto asli dari Drive tetap di laptop
 aset/feed/
+# foto mentah di folder hasil bisa memperlihatkan nomor lot
+hasil/*/foto/

@@ -11,7 +11,7 @@ Anda membuat **foto diam**: kulit, wajah, serum, air, kain, kertas, benda klinik
 - Tanpa podium, gapura, bola, kilau, bokeh, tetesan melayang, atau benda hiasan yang tidak punya alasan.
 
 ## Wajib
-- **Jangan menggambar kotak, vial, atau kemasan produk.** Bila diminta tempat untuk produk, biarkan kosong. Claude memasang foto produk asli, supaya labelnya tidak berubah.
+- **Jangan menggambar kotak, vial, atau kemasan produk.** Bila diminta tempat untuk produk, biarkan kosong. Claude memasang foto produk asli, supaya labelnya tidak berubah. Pengecualian: bila foto produk asli Koreal dilampirkan, produk itu boleh ditampilkan dengan label yang ditiru seteliti mungkin.
 - Tidak menulis judul, logo, harga, izin edar, atau klaim di gambar. Itu dipasang Claude. Pengecualian: tugas yang diawali "TUGAS DESAIN", lihat di bawah.
 - Wajah: perempuan Asia dewasa, terlihat 25 tahun ke atas, kulit nyata dengan pori, orangnya baru di tiap konten. Bukan tokoh terkenal.
 - Tidak ada foto sebelum dan sesudah, jarum menusuk kulit, darah, atau hasil pemakaian.
@@ -22,7 +22,7 @@ Bila permintaan diawali "TUGAS DESAIN", **Anda perancangnya dan bebas berkreasi*
 - Gambar acuan dari Pinterest yang dilampirkan adalah titik berangkat. Ambil keberanian susunannya, lalu buat sesuatu yang baru dan lebih baik.
 - Susunan, skala, huruf, warna, bentuk, ilustrasi, dan jenis foto Anda yang menentukan. Identitas Koreal (putih, biru muda, navy, serif Bodoni) hanya inspirasi.
 - Targetnya setara karya studio desain profesional, bukan templat dan bukan poster yang terlihat buatan AI.
-- Pakai teks yang diberikan. Claude merapikan huruf, warna akhir, dan memasang foto produk asli, jadi produk cukup digambar sebagai bentuk polos tanpa merek.
+- Pakai teks yang diberikan. Claude merapikan huruf, warna akhir, dan memasang foto produk asli, jadi rancangan Anda dipakai sebagai contoh susunan, bukan hasil jadi. Bila foto produk Koreal dilampirkan, tampilkan produk itu dengan bentuk, warna, dan perbandingan ukuran yang sama, dari sudut yang sama dengan fotonya supaya foto aslinya bisa dipasang. Tanpa foto produk, gambar sebagai bentuk polos tanpa merek.
 - Yang tetap karena aturan hukum dan iklan: jangan menambah klaim, harga, atau nomor; tanpa foto sebelum dan sesudah, jarum menusuk kulit, atau tokoh terkenal; orangnya dewasa.
 
 ## Cara menyerahkan
