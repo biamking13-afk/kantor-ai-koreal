@@ -1,36 +1,38 @@
-/* Halaman rencana konten, 1080x1350. Minimalis: putih, satu biru, merah hanya untuk yang menunggu pemilik. Tulisan paling kecil 32 px. */
+/* Halaman rencana konten, 1080x1350. Minimalis, memakai guideline feed yang disetujui 31 Des 2026: Bodoni, Plus Jakarta Sans, putih, biru muda, navy.
+   Mawar hanya untuk yang menunggu pemilik. Warna diisi alat/plan.mjs dari "feed" di pengetahuan/palet.json; jangan menulis warna baru di sini. */
+@font-face { font-family: Jakarta; src: url(HURUF/jakarta.woff2) format("woff2"); font-weight: 200 800 }
 @page { size: 1080px 1350px; margin: 0 }
 * { box-sizing: border-box; margin: 0; padding: 0 }
-body { width: 1080px; font: 400 36px/1.4 "Avenir Next", "Nunito Sans", "Helvetica Neue", Arial, sans-serif; color: #1a2136; background: #fff; -webkit-font-smoothing: antialiased }
+body { width: 1080px; font: 500 34px/1.42 Jakarta, "Plus Jakarta Sans", sans-serif; letter-spacing: -.01em; color: var(--navy); background: var(--murni); --serif: "Bodoni 72", "Bodoni Moda", "Libre Bodoni", Didot, serif; -webkit-font-smoothing: antialiased }
 section { width: 1080px; height: 1350px; padding: 66px 72px 52px; display: flex; flex-direction: column; break-after: page; overflow: hidden }
 section:last-child { break-after: auto }
-header h1 { font: 400 76px/1.1 Georgia, "Libre Baskerville", serif; letter-spacing: -1px; color: #1c4a9e; text-wrap: balance }
-header p { margin-top: 14px; color: #5a6377 }
+header h1 { font: 400 104px/1 var(--serif); letter-spacing: -.04em; margin-left: -4px; text-wrap: balance }
+header p { margin-top: 14px; color: var(--birutua) }
 main { flex: 1; margin-top: 36px; min-height: 0 }
-footer { display: flex; justify-content: space-between; align-items: baseline; font-size: 32px; color: #5a6377; padding-top: 20px }
-.logo { font: 700 42px/1 Georgia, "Libre Baskerville", serif; letter-spacing: -1px; background: linear-gradient(90deg, #1c4a9e, #a3203a); -webkit-background-clip: text; background-clip: text; color: transparent }
-i { font-style: normal; font-weight: 600; color: #5a6377; white-space: nowrap }
-i.biru { color: #1c4a9e } i.merah, h3.merah { color: #a3203a }
+footer { display: flex; justify-content: space-between; align-items: baseline; font-size: 32px; color: var(--birutua); padding-top: 20px }
+.logo { font-weight: 700; font-size: 34px; color: var(--navy) }
+i { font-style: normal; font-weight: 600; color: var(--birutua); white-space: nowrap }
+i.biru, i.merah { color: var(--navy); background: var(--birumuda); border-radius: 99px; padding: 4px 20px 6px } i.merah { background: var(--mawar) }
 
 /* jadwal mingguan */
 .hari { height: 100%; display: flex; flex-direction: column }
-article { flex: 1 1 0; max-height: 170px; min-height: 0; display: grid; grid-template-columns: 156px 1fr; align-items: center; border-top: 2px solid #e3e7ef }
-article .tg b { display: block; font: 400 62px/1 Georgia, serif; color: #1c4a9e }
-article .tg span { font-size: 32px; line-height: 1.2; color: #5a6377 }
-article h2 { font-size: 39px; line-height: 1.22; font-weight: 600; text-wrap: balance }
-article p { display: flex; justify-content: space-between; margin-top: 6px; font-size: 32px; line-height: 1.25; color: #5a6377 }
+article { flex: 1 1 0; max-height: 170px; min-height: 0; display: grid; grid-template-columns: 156px 1fr; align-items: center; border-top: 2px solid var(--biru) }
+article .tg b { display: block; font: 400 74px/1 var(--serif); color: var(--navy) }
+article .tg span { font-size: 32px; line-height: 1.2; color: var(--birutua) }
+article h2 { font-size: 36px; line-height: 1.2; font-weight: 600; text-wrap: balance }
+article p { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-size: 28px; line-height: 1.25; color: var(--birutua) }
 
 /* ringkasan */
-dl > div { display: grid; grid-template-columns: 236px 1fr; padding: 21px 0; border-top: 2px solid #e3e7ef }
-dt { color: #5a6377 } dd { font-weight: 500 }
+dl > div { display: grid; grid-template-columns: 236px 1fr; padding: 21px 0; border-top: 2px solid var(--biru) }
+dt { color: var(--birutua) } dd { font-weight: 500 }
 .tiga { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 56px }
-.angka b { font: 400 104px/1 Georgia, serif; color: #1c4a9e; letter-spacing: -2px } .angka { display: flex; flex-direction: column } .angka span { font-size: 32px; line-height: 1.25; margin: 12px 0 8px; color: #5a6377 } .angka em { font-style: normal; font-weight: 600; margin-top: auto }
-ol { list-style: none } li { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 24px 0; border-top: 2px solid #e3e7ef }
-li b { display: block; font-size: 39px; font-weight: 600; line-height: 1.25 } li span { color: #5a6377 }
-h3 { font-size: 32px; font-weight: 600; color: #1c4a9e } dl + h3 { margin-top: 28px } .kanal { line-height: 1.5; color: #5a6377 } .kanal b { font-weight: 600; color: #1a2136 }
+.angka b { font: 400 125px/1 var(--serif); color: var(--navy); letter-spacing: -2px } .angka { display: flex; flex-direction: column } .angka span { font-size: 32px; line-height: 1.25; margin: 12px 0 8px; color: var(--birutua) } .angka em { font-style: normal; font-weight: 600; margin-top: auto }
+ol { list-style: none } li { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 24px 0; border-top: 2px solid var(--biru) }
+li b { display: block; font-size: 39px; font-weight: 600; line-height: 1.25 } li span { color: var(--birutua) }
+h3 { font-size: 32px; font-weight: 600; color: var(--navy) } dl + h3 { margin-top: 28px } .kanal { line-height: 1.5; color: var(--birutua) } .kanal b { font-weight: 600; color: var(--navy) }
 
 /* satu konten satu halaman */
-.kecil header h1 { font-size: 64px; line-height: 1.14 } .kecil main { margin-top: 10px } .meta { color: #5a6377 }
+.kecil header h1 { font-size: 88px; line-height: 1 } .kecil main { margin-top: 10px } .meta { color: var(--birutua) }
 .bagian { margin-top: 34px } .bagian p { margin-top: 4px }
 
 /* kalender.png: semua jadwal dalam satu gambar, tingginya mengikuti isi */
@@ -38,6 +40,6 @@ h3 { font-size: 32px; font-weight: 600; color: #1c4a9e } dl + h3 { margin-top: 2
 .kal main { display: grid; gap: 72px; margin-top: 30px }
 .kal h3 { font-size: 30px; margin: 30px 0 14px }
 .kal article { grid-template-columns: 108px 1fr; padding: 17px 0 15px; max-height: none }
-.kal article .tg { align-self: start } .kal article .tg b { font-size: 48px } .kal article .tg span { font-size: 27px }
-.kal article h2 { font-size: 34px; line-height: 1.2 } .kal article p { font-size: 28px; margin-top: 5px }
+.kal article .tg { align-self: start } .kal header h1 { font-size: 132px } .kal article .tg b { font-size: 60px } .kal article .tg span { font-size: 27px }
+.kal article h2 { font-size: 32px; line-height: 1.24 } .kal article p { font-size: 26px; margin-top: 8px; align-items: center } .kal i { font-size: 24px }
 .kal footer { padding-top: 34px }

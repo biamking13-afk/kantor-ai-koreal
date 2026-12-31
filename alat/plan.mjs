@@ -35,7 +35,7 @@ export function cekRencana({ plan, pilar, hook, data }) {
   return { salah, ingat, h, feed }
 }
 
-// ---- halaman: satu ukuran, satu warna aksen, merah hanya untuk yang menunggu pemilik
+// ---- halaman: satu ukuran, warna guideline feed, mawar hanya untuk yang menunggu pemilik
 const e = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), baris = s => e(s).replace(/\n{2,}/g, '\n').replace(/\n/g, '<br>'), potong = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n))
 const namaPilar = pilar => Object.fromEntries(pilar.pilar.map(p => [p.id, p.nama.replace(' dan kepercayaan', '')])), senin = s => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7); return d.toISOString().slice(0, 10) }
 const rentang = (x, y) => tgl(x).bulan === tgl(y).bulan ? `${tgl(x).n} sampai ${tgl(y).n} ${tgl(y).bulan}` : `${tgl(x).n} ${tgl(x).bulan} sampai ${tgl(y).n} ${tgl(y).bulan}`
@@ -68,7 +68,7 @@ export function kalender({ plan, pilar }) {
 }
 const rinci = (k, nama, bagian) => { const t = tgl(k.tanggal), R = [['Isi', k.isi, 1], ['Perlu disiapkan', k.bahan, 1, 'merah'], ['Deskripsi', k.deskripsi, 2], ['Hashtag', k.tagar?.map(x => '#' + x).join(' '), 2]].filter(r => r[1] && (!bagian || r[2] === bagian))
   return { kecil: 1, judul: k.judul, sub: `${t.hari}, ${t.n} ${t.bulan}${bagian ? ` · halaman ${bagian} dari 2` : ''}`, isi: `<p class="meta">${JENIS[k.jenis]} · ${nama[k.pilar]} · ${k.gaya === 'manusia' ? GAYA.manusia : MASKOT[k.maskot]} · ${STATUS[k.status][0]}${k.sumber ? '<br>' + SUMBER[k.sumber] : ''}</p>${R.map(([l, x, , w]) => `<div class="bagian"><h3 class="${w ?? ''}">${l}</h3><p>${baris(x)}</p></div>`).join('')}` } }
-const lembar = (isi, gaya = '') => `<!doctype html><html lang="id"><meta charset="utf-8"><style>${readFileSync(join(AKAR, 'template/plan.css'), 'utf8')}${gaya}</style><body>${isi}</body></html>`
+const lembar = (isi, gaya = '') => `<!doctype html><html lang="id"><meta charset="utf-8"><style>:root{${Object.entries(isiJson(join(AKAR, 'pengetahuan/palet.json')).feed).filter(([, v]) => /^#/.test(v)).map(([k, v]) => `--${k}:${v}`).join(';')}}${readFileSync(join(AKAR, 'template/plan.css'), 'utf8').replace('HURUF', pathToFileURL(join(AKAR, 'template/huruf')).href)}${gaya}</style><body>${isi}</body></html>`
 const dokumen = H => lembar(H.map((h, i) => `<section class="${h.kecil ? 'kecil' : ''}"><header><h1>${e(h.judul)}</h1><p>${e(h.sub)}</p></header><main>${h.isi}</main><footer><span class="logo">koreal</span><span>${i + 1} dari ${H.length}</span></footer></section>`).join(''))
 
 // halaman -> PNG dan PDF lewat Chrome; yang tidak muat dianggap gagal (atau dipecah), bukan dibiarkan terpotong

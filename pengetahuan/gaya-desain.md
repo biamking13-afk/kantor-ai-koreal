@@ -1,6 +1,6 @@
 # Gaya desain Koreal
 
-**Disetujui pemilik 31 Des 2026** (guideline draf 3, `pengetahuan/guideline-feed-koreal.pdf`). Jangan diganti tanpa permintaan pemilik. Dipakai untuk feed dan carousel; story tidak dibuat. Alatnya `alat/desain.mjs`, contohnya `skenario/desain-stok-skin-booster.json`.
+**Disetujui pemilik 31 Des 2026** (guideline draf 3, `pengetahuan/guideline-feed-koreal.pdf`). Dipakai sebagai inspirasi: warnanya tetap, susunannya bebas. Dipakai untuk feed dan carousel; story tidak dibuat. Alatnya `alat/desain.mjs`, contohnya `skenario/desain-stok-skin-booster.json`.
 
 Produk Koreal difoto seperti majalah kecantikan: dekat, terang, dan nyata.
 
@@ -23,9 +23,11 @@ Produk Koreal difoto seperti majalah kecantikan: dekat, terang, dan nyata.
 Ukuran dipilih otomatis. Bila judul ditolak karena terlalu panjang, pendekkan kalimatnya (satu sampai lima kata). Rata kiri, jarak tepi 72 px. Di sudut kiri "koreal", di kanan topiknya (`topik`).
 
 ## Warna
-Putih `#f9fbfe` selalu paling banyak, lalu biru muda `#dfe8f3`, biru `#b4c3dc`, biru tua `#3a507e`, navy `#1e2c4c` untuk semua teks, dan mawar `#ecd3cc`. Warna lain hanya boleh datang dari kemasan produknya. Tersimpan di `palet.json` bagian `feed`; bagian `tema` di berkas itu untuk video.
+Putih selalu paling banyak: putih murni `#ffffff` (ditambahkan pemilik 1 Jan 2027, pakai `"putih": "murni"` di berkas desain) atau putih kebiruan `#f9fbfe`. Putih murni cocok untuk kemasan berwarna; produk serba putih lebih jelas di atas foto atau biru muda. Lalu biru muda `#dfe8f3`, biru `#b4c3dc`, biru tua `#3a507e`, navy `#1e2c4c` untuk semua teks, dan mawar `#ecd3cc`. Warna lain hanya boleh datang dari kemasan produknya. Tersimpan di `palet.json` bagian `feed`; bagian `tema` di berkas itu untuk video.
 
 ## Memilih kotak
+Susunan siap pakai. Untuk susunan lain, tulis HTML sendiri di folder hasilnya dengan warna dari `palet.json` bagian `feed`.
+
 | Tata | Isi |
 |---|---|
 | `sampul` | Nama produk atau judul, dengan 1 sampai 3 foto produk, atau satu foto |
@@ -89,16 +91,16 @@ Sapaan "Anda", suara penjual produk untuk dokter dan klinik. Tanpa "lu" atau "gu
 Diminta pemilik 1 Jan 2027: "looping learning setiap saya mau kamu buat sebuah carousel atau feed image atau gambar baru ... tidak hanya belajar dari data lama, namun masuk ke pinterest". Berlaku untuk semua carousel, feed, dan gambar baru. Revisi kecil pada desain yang sama tidak perlu riset ulang.
 
 1. **Cari** dengan kata kunci dari isi konten itu, bukan kata umum seperti "skincare carousel". Acuan dari konten sebelumnya tidak dipakai ulang.
-2. **Pelajari** susunan, warna, cara foto dipotong, dan cara teksnya dibaca. Tiru caranya, jangan foto, kalimat, atau desainnya.
+2. **Pelajari** susunan, cara foto dipotong, dan cara teksnya dibaca. Tiru caranya, jangan foto, kalimat, atau desainnya.
 3. **Pilih sendiri** satu arah yang paling cocok dengan isinya. Pemilik tidak diminta memilih acuan.
 4. **Desain**, lalu kirim hasilnya dengan satu kalimat alasan memilih arah itu.
 5. **Catat** di tabel di bawah: konten, kata kunci, yang dipelajari, dan tanggapan pemilik. Baca tabel ini sebelum riset berikutnya.
 
-Bila acuan baru berbeda dari warna dan susunan di atas, ikuti acuan yang cocok dengan isinya. Yang tetap: produk selalu foto asli, sapaan "Anda", teks terbaca di ponsel, dan aturan klaim.
+**Guideline ini inspirasi, bukan cetakan** (pemilik, 1 Jan 2027: "guidliness itu hanya inspirasi"). Susunan, ukuran judul, dan cara memotong foto boleh berbeda di tiap konten, mengikuti isi dan acuannya. Yang menjaga semuanya tetap terlihat Koreal: warna dari palet, putih paling banyak, judul Bodoni, produk foto asli, sapaan "Anda", teks terbaca di ponsel, dan aturan klaim. Versi krem dan marun pernah ditolak ("design nya ga sesuai guidliness"), jadi warna Pinterest tidak ikut diambil. Warna tambahan boleh bila lembut dan tidak terlalu kontras.
 
 | Tanggal | Konten | Kata kunci | Yang dipelajari | Tanggapan pemilik |
 |---|---|---|---|---|
-| 1 Jan 2027 | 3 pertanyaan sebelum suntik | questions to ask before botox filler; medical aesthetics question answer | Tanya jawab: foto kulit sangat dekat dan hangat, pertanyaan di gelembung, jawaban di satu kartu putih. Halaman foto diselingi halaman polos. Daftar penuh ikon dalam satu halaman terlihat ramai | Menunggu |
+| 1 Jan 2027 | 3 pertanyaan sebelum suntik | questions to ask before botox filler; medical aesthetics question answer | Tanya jawab: foto kulit sangat dekat dan hangat, pertanyaan di gelembung, jawaban di satu kartu putih. Halaman foto diselingi halaman polos. Daftar penuh ikon dalam satu halaman terlihat ramai | Versi krem dan marun ditolak: tidak sesuai guideline. Versi 3 memakai warna guideline, menunggu |
 
 ### Riset harus pelan
 Permintaan pemilik 31 Des 2026: "jangan terlalu cepat karena bisa di deteksi bot".

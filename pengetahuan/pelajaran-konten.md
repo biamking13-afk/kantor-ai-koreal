@@ -104,3 +104,8 @@ Menggantikan angka Ads Manager di atas sebagai patokan terbaru.
 - Kata pemilik: "kamu ga nanya dulu ke pinterest design yg bagus buat content yg saya inginkan ... ini jelek banget".
 - Yang ditolak: foto satu halaman penuh dengan judul besar di atasnya, serba biru pucat, isi tiap halaman hampir sama.
 - Tindakan: cari acuan Pinterest dulu (pelan, paling banyak 5 halaman), baru mendesain.
+
+## 1 Jan 2027: carousel 16 Januari versi 2 tidak sesuai guideline
+- Kata pemilik: "design nya ga sesuai guidliness".
+- Yang salah: latar krem, gelembung marun, foto kekuningan, dan judul 88 px. Semuanya terbawa dari acuan Pinterest.
+- Tindakan: versi 3 berlatar putih, teks navy, gelembung biru muda, judul 146 px ke atas, dan foto dinetralkan. Acuan Pinterest hanya untuk susunan, bukan warna dan huruf.
