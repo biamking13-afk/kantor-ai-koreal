@@ -1,0 +1,691 @@
+{
+ "bulan": "2027-01",
+ "disetujui": "2027-01-01",
+ "kampanye": {
+  "nama": "Kenal Perawatan Wajah",
+  "pengelola": "Anda dan Kantor AI",
+  "mulai": "2027-01-04",
+  "selesai": "2027-01-30",
+  "ringkasan": [
+   [
+    "Tujuan",
+    "Dikenal orang yang ingin perawatan wajah, lalu dilirik klinik yang melayani mereka."
+   ],
+   [
+    "Sasaran",
+    "Nilai tengah tayangan reel naik dari 36 menjadi 72."
+   ],
+   [
+    "Pesan utama",
+    "Paham dulu perawatannya, baru pilih bersama dokter."
+   ],
+   [
+    "Ukuran",
+    "Tayangan, komentar, dan chat dari klinik."
+   ],
+   [
+    "Mulai tayang",
+    "4 Januari 2027"
+   ]
+  ],
+  "audiens": [
+   [
+    "Penonton",
+    "Orang yang penasaran dengan perawatan wajah: skin booster, botox, filler, dan perawatan harian."
+   ],
+   [
+    "Pembeli",
+    "Dokter, pemilik klinik, dan bagian pengadaan."
+   ],
+   [
+    "Kebutuhan",
+    "Penonton: bingung bedanya dan takut salah pilih. Klinik: stok harus siap saat pasien bertanya."
+   ],
+   [
+    "Penawaran",
+    "Ecer dan grosir, kirim ke seluruh Indonesia, katalog lewat WhatsApp."
+   ]
+  ],
+  "kanal": [
+   {
+    "ikon": "instagram",
+    "nama": "Feed",
+    "tujuan": "Dikenal orang baru",
+    "format": "Reel, carousel, gambar",
+    "pemilik": "Kantor AI",
+    "status": "draf",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "story",
+    "nama": "Story",
+    "tujuan": "Mengajak menjawab",
+    "format": "Polling, kuis",
+    "pemilik": "Kantor AI",
+    "status": "draf",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "whatsapp",
+    "nama": "WhatsApp",
+    "tujuan": "Klinik memesan",
+    "format": "Katalog, balas chat",
+    "pemilik": "Tim Anda",
+    "status": "jalan",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "iklan",
+    "nama": "Meta Ads",
+    "tujuan": "Chat dari klinik",
+    "format": "Khusus konten klinik",
+    "pemilik": "Anda",
+    "status": "tunggu",
+    "anggaran": "Belum ada"
+   }
+  ],
+  "garis_waktu": [
+   {
+    "nama": "Riset dan hook",
+    "mulai": "2026-12-30",
+    "selesai": "2026-12-31",
+    "pemilik": "Kantor AI",
+    "status": "selesai"
+   },
+   {
+    "nama": "Revisi naskah minggu 1",
+    "mulai": "2026-12-31",
+    "selesai": "2027-01-03",
+    "pemilik": "Anda",
+    "status": "tunggu"
+   },
+   {
+    "nama": "Tayang minggu 1 dan 2",
+    "mulai": "2027-01-04",
+    "selesai": "2027-01-16",
+    "pemilik": "Anda",
+    "status": "nanti"
+   },
+   {
+    "nama": "Baca hasil, ubah hook",
+    "mulai": "2027-01-17",
+    "selesai": "2027-01-18",
+    "pemilik": "Kantor AI",
+    "status": "nanti"
+   },
+   {
+    "nama": "Tayang minggu 3 dan 4",
+    "mulai": "2027-01-18",
+    "selesai": "2027-01-30",
+    "pemilik": "Anda",
+    "status": "nanti"
+   }
+  ],
+  "bahan": [
+   {
+    "nama": "Maskot dan suara AI",
+    "ket": "Dua tokoh, empat pilihan",
+    "pemilik": "Kantor AI",
+    "batas": "2026-12-31",
+    "persen": 100
+   },
+   {
+    "nama": "Revisi naskah video",
+    "ket": "Untuk reel 4 dan 8 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-02",
+    "persen": 0
+   },
+   {
+    "nama": "Rekaman packing",
+    "ket": "Untuk reel 6 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-04",
+    "persen": 0
+   },
+   {
+    "nama": "Dokter mengecek naskah botox",
+    "ket": "Untuk reel 7 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-05",
+    "persen": 0
+   },
+   {
+    "nama": "Alur pemesanan",
+    "ket": "Untuk carousel 9 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-08",
+    "persen": 0
+   },
+   {
+    "nama": "Dokter mengecek dua reel",
+    "ket": "Glass skin 11 Januari dan injeksi 13 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-10",
+    "persen": 0
+   },
+   {
+    "nama": "Pilih satu ulasan toko",
+    "ket": "Tujuh gambarnya sudah ada di folder FEED",
+    "pemilik": "Anda",
+    "batas": "2027-01-13",
+    "persen": 0
+   },
+   {
+    "nama": "Dokter mengecek botox, filler, skin booster",
+    "ket": "Untuk 19, 21, 22, dan 26 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-18",
+    "persen": 0
+   },
+   {
+    "nama": "Izin edar tiap kategori",
+    "ket": "Untuk carousel 23 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-20",
+    "persen": 0
+   },
+   {
+    "nama": "Rekaman tim",
+    "ket": "Untuk reel 27 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-24",
+    "persen": 0
+   }
+  ],
+  "anggaran": {
+   "bulan_ini": null,
+   "acuan": {
+    "nama": "Kampanye Desember",
+    "total": 1000000,
+    "terpakai": 884908,
+    "chat": 41,
+    "per": "2026-12-30"
+   }
+  },
+  "kpi": [
+   {
+    "nama": "Nilai tengah tayangan",
+    "sekarang": "median",
+    "target": 72
+   },
+   {
+    "nama": "Reel berhasil",
+    "sekarang": "berhasil",
+    "target": 40,
+    "satuan": "%"
+   },
+   {
+    "nama": "Komentar per reel tanya jawab",
+    "sekarang": 0,
+    "target": 3
+   }
+  ]
+ },
+ "konten": [
+  {
+   "tanggal": "2027-01-04",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "entertainment",
+   "hook": "mimpi",
+   "judul": "Mimpi punya kulit orang Korea? Bangun dulu",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "draf",
+   "cta": "Tag teman Anda",
+   "isi": "Dokter bertanya soal mimpi penonton. Maskot tetesan memotong: \"Woi, bangun dulu! Pelembapnya aja belum dipakai.\" Kamera masuk ke kulit dan tetesan menunjukkan caranya menahan air. 17 detik.",
+   "deskripsi": "Bangun tidur langsung kinclong itu cuma ada di mimpi.\n\nYang nyata mulainya sederhana: cuci muka yang lembut, pelembap, lalu sunscreen tiap pagi.\n\nTag teman Anda yang masih mimpi.",
+   "tagar": [
+    "kulitkorea",
+    "pelembap",
+    "koreal"
+   ],
+   "berkas": "skenario/maskot-mimpi.json",
+   "bahan": "Revisi naskah dari Anda"
+  },
+  {
+   "tanggal": "2027-01-05",
+   "platform": "instagram",
+   "jenis": "story",
+   "pilar": "engagement",
+   "hook": "pilih",
+   "judul": "Perawatan wajah: pernah, pengen, atau masih takut?",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "draf",
+   "cta": "Jawab polling",
+   "isi": "Layar 1: polling pernah, pengen, atau masih takut.\nLayar 2: kotak pertanyaan, \"Apa yang bikin Anda penasaran soal botox, filler, atau skin booster?\"\nLayar 3: \"Pertanyaan terbanyak kami jadikan video.\"",
+   "deskripsi": "",
+   "tagar": [],
+   "bahan": "Pertanyaan terbanyak dipakai untuk reel 25 Januari"
+  },
+  {
+   "tanggal": "2027-01-06",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "awareness",
+   "hook": "bukti",
+   "judul": "Sebelum sampai ke klinik langganan Anda, begini jalannya",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "bahan",
+   "cta": "Ikuti @koreal02",
+   "isi": "Rekaman asli: kotak diambil dari rak, dicocokkan dengan catatan, dibungkus, diberi alamat, lalu diserahkan ke kurir. 24 detik.",
+   "deskripsi": "Produk di klinik tidak muncul sendiri di rak.\n\nAda yang mengambil, mencocokkan pesanan, membungkus, lalu mengirimnya. Itu pekerjaan kami tiap hari.\n\nIkuti @koreal02 untuk melihat keseharian kami.",
+   "tagar": [
+    "supplierklinik",
+    "packingorder",
+    "koreal"
+   ],
+   "bahan": "Rekaman packing dari Anda, paling lambat 4 Januari. Merek produk jangan terlihat"
+  },
+  {
+   "tanggal": "2027-01-07",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "engagement",
+   "hook": "tanya",
+   "judul": "Dok, habis botox boleh langsung rebahan ga?",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "cek",
+   "cta": "Tulis pertanyaan Anda",
+   "isi": "Komentar penonton muncul di layar. Tetesan sudah pakai piyama dan bawa bantal. Dokter: \"Eh, duduk dulu!\" Kamera masuk ke otot dahi, lalu tiga hal muncul satu per satu: tetap tegak 3 sampai 4 jam, jangan digosok, tunda olahraga berat. Tetesan tertidur sambil berdiri. 22 detik.",
+   "deskripsi": "Jangan dulu. Umumnya diminta tetap tegak 3 sampai 4 jam, tidak menggosok area suntikan, dan menunda olahraga berat sampai besok.\n\nArahan dokter yang menangani Anda selalu didahulukan.\n\nPunya pertanyaan lain soal perawatan? Tulis di komentar.",
+   "tagar": [
+    "botox",
+    "perawatanwajah",
+    "koreal"
+   ],
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 5 Januari"
+  },
+  {
+   "tanggal": "2027-01-08",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "produk",
+   "hook": "masalah",
+   "judul": "Udah rajin skincare, kok masih kusam?",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "draf",
+   "cta": "Simpan video ini",
+   "isi": "Dokter menunjukkan sel kulit mati yang menumpuk, sehingga cahaya tidak memantul rata. Lalu tetesan memperkenalkan diri sebagai hyaluronic acid yang menahan air. 22 detik.",
+   "deskripsi": "Kusam sering berawal dari permukaan: sel kulit mati menumpuk, jadi cahaya tidak memantul rata.\n\nEksfoliasi cukup satu sampai dua kali seminggu, lalu kembalikan airnya dengan pelembap. Kulit sensitif? Tanya dokter dulu.\n\nSimpan video ini.",
+   "tagar": [
+    "kulitkusam",
+    "hyaluronicacid",
+    "koreal"
+   ],
+   "berkas": "skenario/maskot-kusam.json",
+   "bahan": "Revisi naskah dari Anda"
+  },
+  {
+   "tanggal": "2027-01-09",
+   "platform": "instagram",
+   "jenis": "carousel",
+   "pilar": "sales",
+   "hook": "klinik",
+   "judul": "Dok, kalau besok pasien nanya skin booster, stoknya siap?",
+   "sasaran": "klinik",
+   "maskot": "dokter",
+   "status": "draf",
+   "cta": "Chat WhatsApp",
+   "isi": "1. Judul.\n2. Ecer, untuk menambah stok yang kurang.\n3. Grosir, untuk kebutuhan rutin.\n4. Cara pesan: chat, sebut produk dan jumlahnya, tim kami balas dengan harga dan ongkir.\n5. Nomor WhatsApp.",
+   "deskripsi": "Ecer bisa. Grosir juga bisa. Kami kirim ke seluruh Indonesia.\n\nMinta katalog lewat WhatsApp 0821-8723-754.",
+   "tagar": [
+    "supplierklinik",
+    "klinikkecantikan",
+    "koreal"
+   ],
+   "bahan": "Anda mengecek alur pemesanan di gambar ke-4, paling lambat 8 Januari"
+  },
+  {
+   "tanggal": "2027-01-11",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "trend",
+   "hook": "rahasia",
+   "judul": "Glass skin ternyata ga cuma soal skincare",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "cek",
+   "cta": "Kirim ke teman Anda",
+   "isi": "Wajah dokter dari dekat, lalu kamera masuk pelan ke kulit. Lapisan atas: tempat pelembap dan sunscreen bekerja. Lapisan dermis: tempat dokter menaruh skin booster. Penutup: \"Yang di rumah tetap jalan dulu. Yang di klinik, dokter yang menentukan.\" Format videonya dicari 9 Januari supaya mengikuti yang sedang ramai.",
+   "deskripsi": "Skincare di rumah bekerja di permukaan: membersihkan, melembapkan, melindungi dari matahari.\n\nSkin booster dikerjakan dokter, di lapisan yang lebih dalam, untuk kelembapan dan kualitas kulit. Tidak semua orang membutuhkannya.\n\nKirim ke teman Anda yang lagi ngejar glass skin.",
+   "tagar": [
+    "glassskin",
+    "skinbooster",
+    "koreal"
+   ],
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 10 Januari. Tren dicek ulang 9 Januari"
+  },
+  {
+   "tanggal": "2027-01-12",
+   "platform": "instagram",
+   "jenis": "story",
+   "pilar": "engagement",
+   "hook": "pilih",
+   "judul": "Anda takut jarum, atau biasa aja? Jujur",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "draf",
+   "cta": "Jawab polling",
+   "isi": "Layar 1: polling \"Takut banget\" atau \"Biasa aja\".\nLayar 2: kuis, \"Perawatan suntik boleh dikerjakan siapa?\" Teman yang jago, salon, atau dokter. Kunci: dokter.\nLayar 3: \"Besok kita lihat cairannya pergi ke mana.\"",
+   "deskripsi": "",
+   "tagar": []
+  },
+  {
+   "tanggal": "2027-01-13",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "edukasi",
+   "hook": "kenapa",
+   "judul": "Disuntik di klinik, cairannya pergi ke mana?",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "cek",
+   "cta": "Simpan video ini",
+   "isi": "Video injeksi yang sudah Anda setujui: dari permukaan kulit, jarum masuk ke dermis, cairan menyebar, lalu tetesan menjelaskan tugasnya menahan air. 48 detik.",
+   "deskripsi": "Sebagian orang memilih ke klinik. Salah satu tindakannya suntikan intradermal: cairan ditempatkan di lapisan dermis.\n\nPerlu atau tidaknya, dokter yang menentukan setelah memeriksa.\n\nIlustrasi edukasi. Tindakan ini hanya oleh tenaga medis terlatih.",
+   "tagar": [
+    "klinikkecantikan",
+    "anatomikulit",
+    "koreal"
+   ],
+   "bahan": "Satu dokter melihat videonya, paling lambat 10 Januari",
+   "berkas": "hasil/2027-01-13-injeksi-maskot/injeksi-maskot.mp4"
+  },
+  {
+   "tanggal": "2027-01-14",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "entertainment",
+   "hook": "bicara",
+   "judul": "Kalau dahi Anda bisa ngomong, dia bakal minta istirahat",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "draf",
+   "cta": "Kirim ke teman Anda",
+   "isi": "Tetesan jadi suara dahi: \"Dari pagi aku diajak mikir terus.\" Dokter: \"Terus?\" Tetesan: \"Baca chat mantan, aku dikernyitin lagi.\" Kamera masuk ke otot dahi yang menarik kulit berulang kali sampai garisnya tinggal. Dokter: \"Namanya garis ekspresi. Wajar kok.\" 20 detik.",
+   "deskripsi": "Dahi bergerak tiap Anda kaget, mikir, atau baca chat yang bikin emosi. Gerakan yang diulang terus lama-lama meninggalkan garis.\n\nItu wajar, namanya garis ekspresi. Mulai dari sunscreen dan pelembap. Mau tahu pilihan lain? Tanya dokter.\n\nKirim ke teman Anda yang dahinya paling sibuk.",
+   "tagar": [
+    "garisekspresi",
+    "perawatanwajah",
+    "koreal"
+   ]
+  },
+  {
+   "tanggal": "2027-01-15",
+   "platform": "instagram",
+   "jenis": "gambar",
+   "pilar": "bukti",
+   "hook": "bukti",
+   "judul": "Bukan kata kami. Ini kata pembeli",
+   "sasaran": "klinik",
+   "maskot": "tanpa",
+   "status": "draf",
+   "cta": "Chat WhatsApp",
+   "isi": "Satu ulasan asli dari toko dicetak besar. Nama pembeli disamarkan, kalimatnya tidak diubah.",
+   "deskripsi": "Ulasan asli dari toko Koreal. Nama pembeli kami samarkan.\n\nMau tanya dulu sebelum memesan? Chat WhatsApp 0821-8723-754.",
+   "tagar": [
+    "ulasanpembeli",
+    "supplierklinik",
+    "koreal"
+   ],
+   "bahan": "Pilih satu dari tujuh gambar ulasan asli di folder FEED Drive, paling lambat 13 Januari"
+  },
+  {
+   "tanggal": "2027-01-16",
+   "platform": "instagram",
+   "jenis": "carousel",
+   "pilar": "engagement",
+   "hook": "panduan",
+   "judul": "3 pertanyaan sebelum Anda perawatan suntik",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "draf",
+   "cta": "Tulis yang ke-4",
+   "isi": "1. Judul.\n2. \"Siapa yang menyuntik?\" Pastikan dokter, bukan teman, bukan salon.\n3. \"Produknya apa?\" Minta lihat kemasannya dan cek izinnya.\n4. \"Risikonya apa, dan kalau ada keluhan, hubungi siapa?\"\n5. \"Menurut Anda, yang ke-4 apa?\"",
+   "deskripsi": "Sebelum perawatan suntik apa pun, tanyakan tiga hal ini ke klinik. Klinik yang baik senang ditanya.\n\nSimpan, bawa waktu konsultasi.\n\nMenurut Anda, pertanyaan ke-4 apa? Tulis di komentar.",
+   "tagar": [
+    "perawatanwajah",
+    "klinikkecantikan",
+    "koreal"
+   ]
+  },
+  {
+   "tanggal": "2027-01-18",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "entertainment",
+   "hook": "naksir",
+   "judul": "Orang Korea bisa naksir kalau Anda rajin lakuin ini",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "draf",
+   "cta": "Tag teman Anda",
+   "isi": "Tetesan menebak: \"Belajar bahasa Korea?\" Dokter: \"Pakai sunscreen. Kalau bahasa Koreanya, silakan diurus sendiri.\" Gambarnya sel pigmen yang bekerja saat kena matahari.",
+   "deskripsi": "Soal naksir, kami tidak bisa janji.\n\nSoal sunscreen, kami serius: pakai tiap pagi, ulangi tiap dua jam kalau lagi di luar ruangan.\n\nTag teman Anda yang suka lupa.",
+   "tagar": [
+    "sunscreen",
+    "kulitkorea",
+    "koreal"
+   ]
+  },
+  {
+   "tanggal": "2027-01-19",
+   "platform": "instagram",
+   "jenis": "story",
+   "pilar": "engagement",
+   "hook": "tebak",
+   "judul": "Tebak gunanya: botox, filler, atau skin booster?",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "cek",
+   "cta": "Jawab kuis",
+   "isi": "Layar 1: \"Yang melemaskan otot sementara?\" Botox.\nLayar 2: \"Yang mengisi volume?\" Filler.\nLayar 3: \"Yang untuk kelembapan dan kualitas kulit?\" Skin booster.\nLayar 4: \"Bedanya kita bahas Jumat.\"",
+   "deskripsi": "",
+   "tagar": [],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
+  },
+  {
+   "tanggal": "2027-01-20",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "edukasi",
+   "hook": "kenapa",
+   "judul": "Kenapa kulit bisa kehilangan kenyalnya?",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "draf",
+   "cta": "Simpan video ini",
+   "isi": "Dokter membawa penonton ke lapisan dermis: sel fibroblas membuat serat kolagen yang menopang kulit. 14 detik.",
+   "deskripsi": "Kenyal itu urusan kolagen, serat yang dibuat sel fibroblas di lapisan dermis.\n\nJumlahnya berkurang seiring usia, dan paparan matahari mempercepatnya. Karena itu sunscreen selalu masuk rutinitas.\n\nSimpan video ini.",
+   "tagar": [
+    "kolagen",
+    "kulitkenyal",
+    "koreal"
+   ],
+   "berkas": "skenario/maskot-kolagen.json",
+   "bahan": "Revisi naskah dari Anda"
+  },
+  {
+   "tanggal": "2027-01-21",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "engagement",
+   "hook": "tebak",
+   "judul": "Ngaku paham perawatan? Tebak, skin booster masuk ke mana",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "cek",
+   "cta": "Tulis A, B, atau C",
+   "isi": "Potongan kulit dari dekat dan setetes cairan melayang. Dokter bertanya, \"Masuknya ke lapisan mana?\" Tiga lapisan menyala bergantian. Pilihan: A epidermis, B dermis, C lemak bawah kulit. Kunci: B. Adegan kulitnya memakai yang sudah ada.",
+   "deskripsi": "A. Epidermis\nB. Dermis\nC. Lemak bawah kulit\n\nTulis jawaban Anda di komentar. Kuncinya kami taruh besok pagi.",
+   "tagar": [
+    "tebakgambar",
+    "skinbooster",
+    "koreal"
+   ],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
+  },
+  {
+   "tanggal": "2027-01-22",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "produk",
+   "hook": "salah",
+   "judul": "Botox, filler, skin booster? Jangan ketuker",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "cek",
+   "cta": "Simpan video ini",
+   "isi": "Tiga pintu, tiga tugas. Botox: melemaskan otot untuk sementara. Filler: mengisi volume di area tertentu. Skin booster: kelembapan dan kualitas kulit. Tiap pintu masuk ke lapisan kulit yang berbeda. Penutup: \"Yang cocok yang mana, dokter yang menentukan.\" 28 detik.",
+   "deskripsi": "Sama-sama disuntik, tugasnya beda.\n\nBotox: melemaskan otot untuk sementara.\nFiller: mengisi volume di area tertentu.\nSkin booster: kelembapan dan kualitas kulit.\n\nPerlu atau tidaknya, dokter yang menentukan. Hanya oleh tenaga medis terlatih.",
+   "tagar": [
+    "botox",
+    "fillerwajah",
+    "skinbooster",
+    "koreal"
+   ],
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 18 Januari"
+  },
+  {
+   "tanggal": "2027-01-23",
+   "platform": "instagram",
+   "jenis": "carousel",
+   "pilar": "sales",
+   "hook": "klinik",
+   "judul": "Pasien nanya yang lagi ramai. Klinik Anda punya?",
+   "sasaran": "klinik",
+   "maskot": "dokter",
+   "status": "rencana",
+   "cta": "Minta katalog",
+   "isi": "1. Judul.\n2. PDRN.\n3. Exosome.\n4. Skin booster.\n5. Minta katalog lewat WhatsApp.\nHanya nama kategori, tanpa merek dan tanpa klaim.",
+   "deskripsi": "PDRN, exosome, dan skin booster lagi sering dibicarakan di dunia kecantikan.\n\nMinta katalog untuk klinik lewat WhatsApp 0821-8723-754. Khusus dokter dan klinik kecantikan.",
+   "tagar": [
+    "supplierklinik",
+    "pdrn",
+    "koreal"
+   ],
+   "bahan": "Anda memastikan izin edar tiap kategori, paling lambat 20 Januari"
+  },
+  {
+   "tanggal": "2027-01-25",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "trend",
+   "hook": "kenapa",
+   "judul": "PDRN lagi ramai di Korea. Itu apa, sih?",
+   "sasaran": "umum",
+   "maskot": "dokter",
+   "status": "rencana",
+   "cta": "Kirim ke teman Anda",
+   "isi": "Penjelasan singkat dengan gambar rantai molekul. Bila pertanyaan terbanyak dari story 5 Januari lebih menarik, topiknya mengikuti itu. Format dicari 23 Januari.",
+   "deskripsi": "PDRN singkatan dari polydeoxyribonucleotide, potongan DNA yang umumnya berasal dari salmon. Namanya sering muncul di tren kulit Korea.\n\nAda yang dioles, ada yang dikerjakan dokter. Jangan coba suntik sendiri.\n\nKirim ke teman Anda yang lagi penasaran.",
+   "tagar": [
+    "pdrn",
+    "kbeauty",
+    "koreal"
+   ],
+   "bahan": "Tren dicek ulang 23 Januari"
+  },
+  {
+   "tanggal": "2027-01-26",
+   "platform": "instagram",
+   "jenis": "story",
+   "pilar": "engagement",
+   "hook": "tebak",
+   "judul": "Mitos atau fakta? Tiga soal perawatan suntik",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "cek",
+   "cta": "Jawab kuis",
+   "isi": "Layar 1: \"Filler itu botox versi lain.\" Mitos. Filler mengisi volume, botox melemaskan otot.\nLayar 2: \"Sekali botox, hasilnya selamanya.\" Mitos. Umumnya 3 sampai 4 bulan.\nLayar 3: \"Asal produknya asli, boleh suntik sendiri.\" Mitos, dan berbahaya. Hanya oleh dokter.",
+   "deskripsi": "",
+   "tagar": [],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
+  },
+  {
+   "tanggal": "2027-01-27",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "awareness",
+   "hook": "bukti",
+   "judul": "Siapa yang nyiapin produk di klinik langganan Anda?",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "bahan",
+   "cta": "Ikuti @koreal02",
+   "isi": "Rekaman asli tim Koreal: membalas chat, menata rak, menyiapkan pesanan. Wajah boleh tidak terlihat. 20 detik.",
+   "deskripsi": "Sebelum produk dipakai di klinik, ada tim yang menyiapkannya.\n\nMembalas chat, mengecek stok, menata rak, mengirim pesanan. Ini kami, dari balik layar.\n\nIkuti @koreal02 untuk melihat keseharian kami.",
+   "tagar": [
+    "supplierklinik",
+    "dibaliklayar",
+    "koreal"
+   ],
+   "bahan": "Rekaman tim dari Anda, paling lambat 24 Januari"
+  },
+  {
+   "tanggal": "2027-01-28",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "entertainment",
+   "hook": "drama",
+   "judul": "Sabtu, 16.55. Stok klinik habis",
+   "sasaran": "klinik",
+   "maskot": "keduanya",
+   "status": "rencana",
+   "cta": "Kirim ke admin klinik",
+   "isi": "Naskah minggu 1 yang lama: dokter membuka lemari kosong, mencari sampai ke vas bunga, lalu sadar harus pesan sebelum habis. Butuh adegan baru: lemari, jam, meja. 22 detik.",
+   "deskripsi": "Lemari sudah dicek. Laci sudah. Vas bunga juga sudah.\n\nSiapa yang tugasnya cek stok di klinik Anda? Kirim video ini ke orangnya.",
+   "tagar": [
+    "klinikkecantikan",
+    "adminklinik",
+    "koreal"
+   ],
+   "berkas": "hasil/2027-01-04-minggu-1/naskah.md"
+  },
+  {
+   "tanggal": "2027-01-29",
+   "platform": "instagram",
+   "jenis": "gambar",
+   "pilar": "bukti",
+   "hook": "bukti",
+   "judul": "Paketnya sampai. Ini komentar pembelinya",
+   "sasaran": "klinik",
+   "maskot": "tanpa",
+   "status": "draf",
+   "cta": "Chat WhatsApp",
+   "isi": "Satu ulasan asli tentang pengiriman atau kemasan, dicetak besar. Nama disamarkan.",
+   "deskripsi": "Ulasan asli dari toko Koreal, nama pembeli kami samarkan.\n\nButuh stok untuk klinik? Chat WhatsApp 0821-8723-754.",
+   "tagar": [
+    "ulasanpembeli",
+    "supplierklinik",
+    "koreal"
+   ],
+   "bahan": "Pilih satu ulasan soal pengiriman di folder FEED Drive, paling lambat 27 Januari"
+  },
+  {
+   "tanggal": "2027-01-30",
+   "platform": "instagram",
+   "jenis": "carousel",
+   "pilar": "engagement",
+   "hook": "pilih",
+   "judul": "Tim skincare di rumah atau tim perawatan di klinik?",
+   "sasaran": "umum",
+   "maskot": "tetesan",
+   "status": "rencana",
+   "cta": "Tulis tim Anda",
+   "isi": "1. Judul.\n2. Tim Rumah: rak kamar mandi penuh botol.\n3. Tim Klinik: sudah hafal nama resepsionisnya.\n4. Faktanya: dua-duanya jalan bareng. Sebelum dan setelah perawatan, pelembap dan sunscreen tetap dipakai sesuai arahan dokter.\n5. \"Anda tim mana?\"",
+   "deskripsi": "Tidak perlu pilih salah satu. Yang di rumah menjaga tiap hari, yang di klinik ditentukan dokter kalau memang perlu.\n\nAnda tim mana? Tulis di komentar.",
+   "tagar": [
+    "skincarerutin",
+    "perawatanwajah",
+    "koreal"
+   ]
+  }
+ ]
+}

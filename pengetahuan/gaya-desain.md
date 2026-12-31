@@ -85,9 +85,23 @@ Sapaan "Anda", suara penjual produk untuk dokter dan klinik. Tanpa "lu" atau "gu
 - [ ] Sapaannya "Anda" dan klaimnya sudah diperiksa
 - [ ] Izin edar produknya sudah dipastikan pemilik
 
-## Riset Pinterest harus pelan
+## Belajar dari Pinterest di setiap desain baru
+Diminta pemilik 1 Jan 2027: "looping learning setiap saya mau kamu buat sebuah carousel atau feed image atau gambar baru ... tidak hanya belajar dari data lama, namun masuk ke pinterest". Berlaku untuk semua carousel, feed, dan gambar baru. Revisi kecil pada desain yang sama tidak perlu riset ulang.
+
+1. **Cari** dengan kata kunci dari isi konten itu, bukan kata umum seperti "skincare carousel". Acuan dari konten sebelumnya tidak dipakai ulang.
+2. **Pelajari** susunan, warna, cara foto dipotong, dan cara teksnya dibaca. Tiru caranya, jangan foto, kalimat, atau desainnya.
+3. **Pilih sendiri** satu arah yang paling cocok dengan isinya. Pemilik tidak diminta memilih acuan.
+4. **Desain**, lalu kirim hasilnya dengan satu kalimat alasan memilih arah itu.
+5. **Catat** di tabel di bawah: konten, kata kunci, yang dipelajari, dan tanggapan pemilik. Baca tabel ini sebelum riset berikutnya.
+
+Bila acuan baru berbeda dari warna dan susunan di atas, ikuti acuan yang cocok dengan isinya. Yang tetap: produk selalu foto asli, sapaan "Anda", teks terbaca di ponsel, dan aturan klaim.
+
+| Tanggal | Konten | Kata kunci | Yang dipelajari | Tanggapan pemilik |
+|---|---|---|---|---|
+| 1 Jan 2027 | 3 pertanyaan sebelum suntik | questions to ask before botox filler; medical aesthetics question answer | Tanya jawab: foto kulit sangat dekat dan hangat, pertanyaan di gelembung, jawaban di satu kartu putih. Halaman foto diselingi halaman polos. Daftar penuh ikon dalam satu halaman terlihat ramai | Menunggu |
+
+### Riset harus pelan
 Permintaan pemilik 31 Des 2026: "jangan terlalu cepat karena bisa di deteksi bot".
-- Pakai catatan di atas dulu. Riset baru hanya bila pemilik minta gaya baru.
 - Paling banyak 5 halaman per riset, satu tab, jeda belasan detik antar halaman. Hanya melihat; jangan menyimpan, menyukai, atau mengikuti.
 - Muncul peringatan, CAPTCHA, atau permintaan verifikasi: berhenti dan beri tahu pemilik. Jangan diakali.
 - Kalau sesi ini tidak punya browser yang bisa membuka Pinterest, minta pemilik mengirim tangkapan layar pin yang disukai, lalu catat polanya di sini.

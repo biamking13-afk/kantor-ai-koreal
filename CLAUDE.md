@@ -82,7 +82,7 @@ Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "
 Gayanya disetujui pemilik 31 Des 2026 dan tidak diganti-ganti. Story tidak dibuat, kecuali pemilik meminta.
 
 1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
-   **Carousel baru: cari acuannya di Pinterest dulu** (pelan, paling banyak 5 halaman, berhenti bila ada peringatan). Kirim tiga acuan bernomor dengan saran Anda, tunggu angkanya, baru mendesain. Dilewati bila pemilik sudah memberi acuan atau hanya merevisi. Hindari foto penuh berjudul besar yang serba biru pucat di setiap halaman; itu ditolak pemilik 1 Jan 2027.
+   **Carousel baru: cari acuannya di Pinterest dulu** (pelan, paling banyak 5 halaman, berhenti bila ada peringatan). Kata kuncinya diambil dari isi konten itu, acuan lama tidak dipakai ulang. Pilih sendiri arah terbaiknya, desain, lalu catat pelajarannya di `gaya-desain.md` (diminta pemilik 1 Jan 2027). Berlaku juga untuk feed dan gambar baru. Dilewati bila pemilik sudah memberi acuan atau hanya merevisi. Hindari foto penuh berjudul besar yang serba biru pucat di setiap halaman; itu ditolak pemilik 1 Jan 2027.
 2. Baca `pengetahuan/gaya-desain.md`: gaya foto, huruf, warna, jenis kotak, dan contoh perintah untuk ChatGPT.
 3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto kulit, wajah, dan bahan: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
 4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya, lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.
