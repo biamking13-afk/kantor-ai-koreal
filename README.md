@@ -1,0 +1,206 @@
+# Kantor AI Koreal
+
+Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), diperintah lewat Telegram. Berjalan di Mac Anda dengan Claude Code.
+
+![Dashboard kantor](template/readme/dashboard.jpg)
+
+**Daftar isi:** [Yang bisa dikerjakan](#yang-bisa-dikerjakan) · [Pakai sehari-hari](#pakai-sehari-hari) · [Pasang](#pasang-pertama-kali) · [Upgrade](#upgrade) · [Pindah laptop](#pindah-laptop) · [Video di GitHub](#membuat-video-di-github) · [Kalau ada masalah](#kalau-ada-masalah) · [Batas dan keamanan](#batas-dan-keamanan) · [Isi folder](#isi-folder)
+
+## Yang bisa dikerjakan
+
+| Pekerjaan | Hasil |
+|---|---|
+| Rencana konten | Kalender satu gambar, ringkasan PDF, dan detail tiap konten |
+| Naskah dan caption | Judul, isi, deskripsi, hashtag, dan ajakan |
+| Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
+| Gambar dan carousel | Ukuran 1080x1350 dari template Koreal |
+| Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
+
+**Belum bisa:** posting otomatis ke Instagram, laporan terjadwal, serta foto, video, dan lagu dari AI generatif.
+
+![Contoh video 3D dengan maskot](template/readme/video.jpg)
+
+## Pakai sehari-hari
+
+1. Buka Terminal di folder ini, lalu nyalakan kantornya. Biarkan jendelanya terbuka.
+
+   ```bash
+   ./mulai.sh
+   ```
+
+2. Kirim perintah ke bot Telegram dengan bahasa biasa.
+3. Periksa hasilnya, lalu balas "ya" atau tulis revisinya. Tidak ada yang tayang tanpa persetujuan Anda.
+
+### Contoh perintah
+
+| Yang Anda tulis di Telegram | Yang terjadi |
+|---|---|
+| "buatkan rencana konten Februari" | Dikirim `kalender.png`, `rencana.pdf`, dan `detail.pdf` |
+| "buat video beda botox, filler, skin booster" | Bot bertanya soal maskot, mengirim naskah, lalu merender setelah Anda setuju |
+| "revisi baris 2, suaranya lebih cepat" | Hanya bagian itu yang diubah |
+| "buat carousel 3 pertanyaan sebelum perawatan suntik" | Gambar dan caption |
+| "hasil iklan minggu ini gimana?" | Biaya, jumlah chat, dan biaya per chat |
+| "berapa lama lagi?" | Jam selesai dan bagian yang tersisa |
+
+Pilihan maskot: **1** Dokter Koreal, **2** Maskot tetesan, **3** Keduanya, **4** Tanpa maskot. Balas angkanya saja.
+
+![Contoh kalender konten](template/readme/kalender.jpg)
+
+## Pasang pertama kali
+
+Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, dan ruang kosong 15 GB.
+
+1. Ambil isinya dari GitHub. Repositori ini privat, jadi masuk dulu dengan akun yang punya akses.
+
+   ```bash
+   brew install gh
+   ```
+
+   ```bash
+   gh auth login
+   ```
+
+   ```bash
+   gh repo clone biamking13-afk/kantor-ai-koreal
+   ```
+
+2. Masuk ke foldernya, lihat apa yang kurang, lalu pasang.
+
+   ```bash
+   cd kantor-ai-koreal
+   ```
+
+   ```bash
+   ./pasang.sh --cek
+   ```
+
+   ```bash
+   ./pasang.sh
+   ```
+
+3. Sambungkan Claude, Telegram, dan Meta Ads. Langkahnya ada di [BACA-DULU.md](BACA-DULU.md) bagian 2. Dilakukan sekali untuk tiap laptop.
+
+## Upgrade
+
+### Mengambil versi terbaru
+1. Tutup kantor: ketik `/exit` di Terminal yang menjalankan bot.
+2. Ambil perubahan. Catatan yang belum disimpan di laptop ini tetap aman.
+
+   ```bash
+   git pull --rebase --autostash
+   ```
+
+3. Pasang tambahan bila ada, dan jalankan semua uji.
+
+   ```bash
+   ./pasang.sh
+   ```
+
+4. Nyalakan lagi dengan `./mulai.sh`.
+
+Bila muncul tulisan `CONFLICT`, berkas yang sama berubah di dua tempat. Jangan dihapus; minta Claude di folder ini menggabungkannya.
+
+### Memperbarui alat bantu
+
+```bash
+claude update
+```
+
+```bash
+brew upgrade node ffmpeg bun
+```
+
+### Mengubah kantornya sendiri
+
+| Yang ingin diubah | Berkasnya |
+|---|---|
+| Gaya, selera, dan revisi tetap | `pengetahuan/selera-pemilik.md` |
+| Pola judul dan fakta bersumber | `pengetahuan/instagram/hook.json` |
+| Porsi jenis konten | `pengetahuan/instagram/pilar.json` |
+| Daftar produk dan izin edar | `pengetahuan/produk.json` |
+| Kata yang ditolak | `config/kata-terlarang.json` |
+| Batas anggaran iklan | `config/batas.json` |
+| Tampilan rencana | `template/plan.css` |
+
+Paling mudah lewat Telegram: "mulai sekarang judulnya jangan lebih dari 8 kata". Setelah mengubah berkas sendiri, jalankan ujinya:
+
+```bash
+node alat/uji.mjs
+```
+
+### Kembali ke versi sebelumnya
+Lihat riwayatnya, lalu minta Claude mengembalikan versi yang Anda pilih.
+
+```bash
+git log --oneline
+```
+
+## Pindah laptop
+
+- **Lewat GitHub:** ikuti [Pasang pertama kali](#pasang-pertama-kali) di laptop baru.
+- **Lewat ZIP:** jalankan `./kemas.sh`, pindahkan ZIP-nya, lalu jalankan `./pasang.sh`. Pilih cara ini bila video di folder `hasil/` juga harus ikut.
+
+Token, login, dan riwayat chat tidak ikut pindah. Satu bot Telegram hanya untuk satu laptop pada satu waktu.
+
+## Membuat video di GitHub
+
+Berguna saat Mac sedang dipakai atau video yang diminta banyak.
+
+1. Buka tab **Actions**, pilih **Buat video**, lalu **Run workflow**.
+2. Isi nama berkas dari folder `skenario`, misalnya `maskot-kolagen.json`.
+3. Pilih `macos-15` untuk video bermaskot, atau `ubuntu-latest` untuk yang tanpa maskot.
+4. Unduh hasilnya di bagian **Artifacts** sebelum 3 hari.
+
+Jatah menit gratis untuk repositori privat terbatas, dan mesin Mac memakannya 10 kali lebih cepat. Pemakaian utama tetap di Mac Anda.
+
+## Perintah langsung
+
+Tidak wajib dihafal, karena bot menjalankannya sendiri.
+
+| Guna | Perintah |
+|---|---|
+| Periksa rencana | `node alat/plan.mjs --cek` |
+| Buat kalender dan PDF | `node alat/plan.mjs hasil/NAMA-FOLDER` |
+| Saran porsi jenis konten | `node alat/pilar.mjs` |
+| Buat video | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/NAMA.mp4` |
+| Lihat beberapa detik dulu | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/cek.jpg 1,5,9` |
+| Buat gambar | `node alat/render.mjs data.json hasil/draf/NAMA.png` |
+| Periksa kalimat iklan | `node alat/klaim.mjs --iklan "kalimatnya"` |
+| Periksa kalimat untuk pembaca umum | `node alat/klaim.mjs --umum "kalimatnya"` |
+
+## Kalau ada masalah
+
+| Masalah | Yang dilakukan |
+|---|---|
+| Bot tidak membalas | Di Terminal bot ketik `/mcp reconnect plugin:telegram:telegram` |
+| Bot memakai aturan lama | Ketik `/clear` di Terminal bot |
+| Dashboard tidak menyala | Jalankan `PORT=4180 ./mulai.sh` |
+| Meta Ads tidak terbaca | Ketik `/mcp`, pilih `meta-ads`, lalu login ulang |
+| Token Telegram diganti | Jalankan `./sambung-telegram.sh` |
+| Video tanpa suara AI | Jalankan `./pasang.sh` lagi |
+| Mac tidur saat bekerja | Colokkan charger dan biarkan layarnya terbuka |
+
+## Batas dan keamanan
+
+- **Persetujuan:** naskah disetujui sebelum video dibuat, dan setiap materi disetujui sebelum tayang.
+- **Botox:** boleh di konten edukasi organik, tanpa merek dan tanpa ajakan membeli. Tidak pernah di iklan, termasuk dengan ejaan samaran.
+- **Klaim:** tanpa sebelum/sesudah, tanpa janji hasil, dan tanpa testimoni buatan.
+- **Tindakan suntik:** dilihat seorang dokter sebelum tayang.
+- **Anggaran iklan:** selama `config/batas.json` masih 0, iklan tidak bisa diaktifkan.
+- **Rahasia:** token hanya ada di laptop. Jangan kirim token lewat chat dan jangan mengunggah berkas `.env`.
+- **Biarkan repositori ini privat.** Isinya strategi dan data usaha Koreal.
+
+## Isi folder
+
+| Folder | Isinya |
+|---|---|
+| `pengetahuan/` | Selera pemilik, produk, aturan, isi Instagram dan Drive, rencana |
+| `alat/` | Pembuat video, gambar, rencana, suara, dan pemeriksa klaim |
+| `skenario/` | Resep tiap video dan gambar |
+| `template/` | Tampilan rencana, gambar iklan, dan maskot |
+| `hasil/` | Hasil jadi. Berkas video hanya ada di laptop |
+| `dashboard/` | Gedung kantor di http://localhost:4173 |
+| `config/` | Batas anggaran dan kata terlarang |
+| `.claude/` | Anggota tim, skill, dan pengaman |
+
+Lisensi pihak ketiga: skill di [SUMBER.md](.claude/skills/SUMBER.md), model suara di [LISENSI-MODEL.txt](alat/suara/LISENSI-MODEL.txt), three.js dan font di `dashboard/`. Lisensi model suara mewajibkan tanda "Suara AI" di video.

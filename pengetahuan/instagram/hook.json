@@ -18,7 +18,8 @@
    "rumus": "Dok, [benda atau kebiasaan] boleh [dipakai di wajah] ga?",
    "contoh": [
     "Dok, odol boleh buat jerawat ga?",
-    "Dok, cuci muka lima kali sehari boleh ga?"
+    "Dok, cuci muka lima kali sehari boleh ga?",
+    "Dok, habis botox boleh langsung rebahan ga?"
    ],
    "isi": "Tampilkan pertanyaannya seperti komentar asli, jawab di 5 detik pertama, lalu tunjukkan alasannya di dalam kulit.",
    "bukti_instagram": "Paling kuat. Batu tawas 69x angka biasa akunnya, niacinamide 14x, mandi lebih dari dua kali 7x."
@@ -54,7 +55,8 @@
    "rumus": "[urutan atau takaran] biar ga bingung",
    "contoh": [
     "Urutan skincare malam biar ga bingung",
-    "Sunscreen segini baru cukup buat muka"
+    "Sunscreen segini baru cukup buat muka",
+    "3 pertanyaan sebelum lu perawatan suntik"
    ],
    "isi": "Satu gambar yang layak disimpan: urutan, takaran, atau pagi lawan malam.",
    "bukti_instagram": "Rutinitas pagi dan malam 4x, takaran 3x. Reel tersemat \"Rumus skincare\" 10 juta tayangan."
@@ -66,7 +68,8 @@
    "rumus": "[A] atau [B]? Jangan ketuker",
    "contoh": [
     "Skin booster atau filler? Jangan ketuker",
-    "Flek atau bekas jerawat? Beda cerita"
+    "Flek atau bekas jerawat? Beda cerita",
+    "Botox, filler, skin booster? Jangan ketuker"
    ],
    "isi": "Bandingkan bedanya lewat gambar potongan kulit, bukan mana yang lebih bagus.",
    "bukti_instagram": "Flek atau hiperpigmentasi memakai gambar lapisan kulit, 4,6x. Paling dekat dengan animasi 3D Koreal."
@@ -78,7 +81,8 @@
    "rumus": "Kalau [bagian wajah] lu bisa ngomong, dia bakal bilang ini",
    "contoh": [
     "Kalau kulit lu bisa ngomong, dia bakal bilang ini",
-    "Kalau bibir lu bisa ngomong, dia udah protes"
+    "Kalau bibir lu bisa ngomong, dia udah protes",
+    "Kalau dahi lu bisa ngomong, dia bakal minta istirahat"
    ],
    "isi": "Maskot menjadi suara kulitnya. Lucu dulu, satu pesan di akhir.",
    "bukti_instagram": "Bentuknya terlihat di hasil pencarian \"kulit wajah\"; tayangannya tidak terbaca, jadi masih dugaan."
@@ -145,7 +149,8 @@
    "sasaran": "umum",
    "rumus": "Ngaku [identitas]? Tebak, [pertanyaan]",
    "contoh": [
-    "Ngaku pecinta skincare? Tebak, ini bagian kulit mana"
+    "Ngaku pecinta skincare? Tebak, ini bagian kulit mana",
+    "Ngaku paham perawatan? Tebak, skin booster masuk ke mana"
    ],
    "isi": "Pilihan A, B, C. Kuncinya ditaruh di komentar besok pagi."
   },
@@ -195,7 +200,7 @@
   }
  ],
  "aturan": [
-  "Topiknya semua hal soal kulit wajah dan kecantikan. Gaya Korea hanya salah satu variasi: paling banyak 1 dari 5 judul.",
+  "Arah utamanya perawatan wajah, dengan contoh skin booster, botox, dan injeksi sesuai kategori produk Koreal. Perawatan kulit harian tetap boleh sebagai selingan. Gaya Korea hanya salah satu variasi: paling banyak 1 dari 5 judul.",
   "Tiru rumusnya, jangan kalimat, naskah, atau videonya. Klaim akun lain tidak dianggap benar; sebagian yang ramai justru keliru. Isi selalu dari sumber dermatologi.",
   "Riset diulang tiap bulan lewat skill ig-viral: baca beberapa akun, bandingkan dengan nilai tengah akunnya sendiri.",
   "Hook maksimal 62 huruf, langsung ke keinginan penonton, tanpa salam pembuka.",
@@ -203,7 +208,7 @@
   "Organik saja: hook yang menyebut kondisi kulit atau memakai \"lu\". Meta menolak iklan yang menyebut atau menyiratkan kondisi penontonnya, contohnya \"Ready to upgrade your skin to look younger?\".",
   "Hasil diganti kebiasaan atau pengetahuan: tidak ada janji kulit berubah, tidak ada batas waktu, tidak ada before/after.",
   "Tindakan suntik tidak pernah disebut keharusan. Kalimat aman: \"Ada yang memilih ke klinik. Perlu atau tidaknya, dokter yang menentukan.\"",
-  "Konten umum tidak menyebut merek produk suntik. Merek hanya untuk konten klinik yang izin edarnya sudah dicek.",
+  "Konten umum tidak menyebut merek produk suntik. Kata \"botox\" boleh untuk edukasi dan hanya organik: tanpa merek, tanpa ajakan membeli, tidak di-boost. Merek hanya untuk konten klinik yang izin edarnya sudah dicek.",
   "Dari 10 konten feed, minimal 2 berbicara ke klinik, karena klinik yang membeli."
  ],
  "ganti_kata": {
@@ -256,10 +261,54 @@
   {
    "fakta": "Kulit berminyak tetap butuh pelembap. Pilih yang bebas minyak dan tidak menyumbat pori.",
    "sumber": "aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  },
+  {
+   "fakta": "Botox melemaskan otot untuk sementara. Mulai terlihat 3 sampai 7 hari dan umumnya bertahan 3 sampai 4 bulan.",
+   "sumber": "aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs"
+  },
+  {
+   "fakta": "Setelah botox: tetap tegak 3 sampai 4 jam, jangan menggosok area suntikan 12 jam, dan tunda olahraga berat 24 jam. Arahan dokter yang menangani selalu didahulukan.",
+   "sumber": "my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections"
+  },
+  {
+   "fakta": "Filler berupa gel yang ditempatkan di bawah kulit untuk mengisi volume. Botox bukan filler.",
+   "sumber": "fda.gov, Dermal Filler Do's and Don'ts"
+  },
+  {
+   "fakta": "Filler hyaluronic acid umumnya bertahan 4 sampai 12 bulan.",
+   "sumber": "aad.org/public/cosmetic/wrinkles/fillers-faqs"
+  },
+  {
+   "fakta": "Skin booster: suntikan hyaluronic acid dalam jumlah kecil di lapisan kulit untuk kelembapan dan kualitas kulit, bukan menambah volume. Buktinya masih terbatas, jadi jangan menjanjikan hasil.",
+   "sumber": "PMC10082573, PMC11560330, PMC7458846"
+  },
+  {
+   "fakta": "Jangan menyuntik sendiri, membeli produknya sendiri di internet, atau disuntik di salon dan pesta.",
+   "sumber": "aad.org dan fda.gov"
+  },
+  {
+   "fakta": "Sebelum disuntik, tanyakan: siapa dokternya, produknya apa, risikonya apa, dan disuntik di mana.",
+   "sumber": "fda.gov, Dermal Filler Do's and Don'ts"
+  },
+  {
+   "fakta": "Ekspresi yang diulang terus, misalnya mengernyit, lama-lama meninggalkan garis di dahi.",
+   "sumber": "asds.net/frown-lines; Scientific Reports 2025, PMC11717934"
   }
  ],
  "kata_pemilik_lanjutan": "31 Des 2026: \"hook itu ga selalu harus kulit korea, kamu bisa pelajari dari instagram, intinya adalah hal hal yang mengenai kulit wajah dan kecantikan\"",
  "topik": [
+  "skin booster",
+  "botox (tanpa merek)",
+  "filler",
+  "injeksi: apa yang terjadi di kulit",
+  "sebelum dan setelah perawatan di klinik",
+  "mitos perawatan suntik",
+  "cara memilih klinik dan dokter",
+  "garis ekspresi",
+  "bibir",
+  "area mata",
+  "PDRN dan exosome",
+  "cara mengenali produk asli",
   "jerawat",
   "bekas jerawat",
   "komedo dan pori",
@@ -268,16 +317,14 @@
   "kulit kering",
   "kulit berminyak",
   "kulit sensitif",
-  "bibir",
-  "area mata",
   "sunscreen",
   "urutan dan takaran skincare",
   "tekstur dan kekenyalan",
-  "tindakan di klinik",
   "tren kecantikan, termasuk gaya Korea"
  ],
  "belum_ada_sumber": [
   "Pori-pori bisa ditutup atau dikecilkan",
   "Cara mengetes jenis kulit di rumah"
- ]
+ ],
+ "kata_pemilik_perawatan": "31 Des 2026: \"kontennya itu lebih ke perawatan wajah tapi contoh salah satunya skin booster, botox, atau injeksi sesuai dengan produk koreal\""
 }

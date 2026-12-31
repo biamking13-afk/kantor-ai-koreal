@@ -1,7 +1,7 @@
 {
   "tolak_iklan": [
     {"pola":"bo?t(o|u)?(x|ks|k s)|btx|botulin|toxin|toksin","alasan":"botulinum toxin atau plesetannya"},
-    {"pola":"rosetox|onetox|linetox|re ?n ?tox|rentox|nabota|liztox|innotox|wondertox|bienox|kamomis","alasan":"merek botulinum toxin"},
+    {"pola":"rosetox|onetox|linetox|re ?n ?tox|rentox|nabota|liztox|innotox|wondertox|bienox|toxta|kamomis","alasan":"merek botulinum toxin"},
     {"pola":"(suntik|injeksi) (anti ?)?(kerut|penuaan|aging)|yang biasa itu|you know what","alasan":"petunjuk terselubung ke botulinum toxin"},
     {"pola":"before ?(and|dan|n)? ?after|sebelum ?(dan|vs)? ?sesudah","alasan":"before/after"}
   ],

@@ -13,6 +13,9 @@ Berlaku untuk semua agen. Sumber dibaca 30 Des 2026; cek ulang tiap awal bulan.
 ## Boleh
 Mengiklankan **layanan Koreal sebagai supplier klinik**: katalog, pengiriman, ecer/grosir, konsultasi pengadaan, edukasi memilih produk secara legal. Halaman tujuan harus sesuai dengan isi iklan.
 
+## Botox di konten organik
+Kata "botox" boleh di edukasi untuk pembaca umum, dengan syarat: tanpa merek, kemasan, harga, atau ajakan membeli; tidak menyuruh orang disuntik; dilihat satu dokter; dan **tidak pernah di-boost**. Cek dengan `node alat/klaim.mjs --umum`. Iklan tetap memakai aturan di atas.
+
 ## Khusus Indonesia
 - Peraturan BPOM No. 7/2026 mengatur promosi dan iklan obat, termasuk larangan diskon berlebihan dan transaksi obat lewat fitur dua arah media sosial. Status tiap produk Koreal **belum dipastikan**; tanyakan ke BPOM/konsultan regulasi.
 - Produk tanpa `izin_edar` di `produk.json` tidak boleh masuk iklan.

@@ -55,7 +55,7 @@ Kalau alat menulis BATAL atau GAGAL, perbaiki yang disebut lalu ulangi. Jangan m
 
 ## Aturan tetap
 - 1080x1920, 24 atau 30 fps, 20 sampai 30 detik, boleh lebih bila ceritanya perlu. Teks utama di sepertiga atas, kosongkan bagian bawah untuk caption Instagram.
-- Tulis di layar: "Ilustrasi edukasi, bukan hasil pemakaian". Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
+- Jangan menulis "Ilustrasi edukasi, bukan hasil pemakaian" di layar; pemilik memintanya dihapus untuk produksi (31 Des 2026). Tanda "Suara AI" tetap wajib karena lisensinya. Jangan perlihatkan sebelum/sesudah, dan jangan sebut nama produk pada animasi kulit.
 - Tokoh, cerita, dan kalimat harus asli. Video referensi hanya ditiru formatnya.
 
 ## Format pixel

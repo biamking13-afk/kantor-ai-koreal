@@ -1,0 +1,226 @@
+{
+ "bulan": "2027-01",
+ "disetujui": null,
+ "kampanye": {
+  "nama": "Awal Tahun",
+  "pengelola": "Anda dan Kantor AI",
+  "mulai": "2027-01-01",
+  "selesai": "2027-01-03",
+  "ringkasan": [
+   [
+    "Tujuan",
+    "Mengisi 1 sampai 3 Januari sebelum rencana Januari mulai tayang 4 Januari."
+   ],
+   [
+    "Pesan utama",
+    "Satu kebiasaan kecil yang jalan lebih baik daripada banyak rencana."
+   ],
+   [
+    "Ukuran",
+    "Tayangan dan komentar."
+   ],
+   [
+    "Saran utama",
+    "Dahulukan reel 3 Januari. Pola pertanyaan penonton paling kuat di riset hook, tetapi belum diuji di akun Koreal."
+   ]
+  ],
+  "audiens": [
+   [
+    "Penonton",
+    "Orang yang ingin merawat kulit wajah dan suka topik kecantikan."
+   ],
+   [
+    "Pembeli",
+    "Dokter, pemilik klinik, dan bagian pengadaan."
+   ],
+   [
+    "Kebutuhan",
+    "Penonton: bingung mulai dari mana. Klinik: stok harus siap saat pasien bertanya."
+   ],
+   [
+    "Penawaran",
+    "Ecer dan grosir, kirim ke seluruh Indonesia, katalog lewat WhatsApp."
+   ]
+  ],
+  "kanal": [
+   {
+    "ikon": "instagram",
+    "nama": "Feed",
+    "tujuan": "Dikenal orang baru",
+    "format": "Reel, carousel, gambar",
+    "pemilik": "Kantor AI",
+    "status": "draf",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "story",
+    "nama": "Story",
+    "tujuan": "Mengajak menjawab",
+    "format": "Polling, kuis",
+    "pemilik": "Kantor AI",
+    "status": "draf",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "whatsapp",
+    "nama": "WhatsApp",
+    "tujuan": "Klinik memesan",
+    "format": "Katalog, balas chat",
+    "pemilik": "Tim Anda",
+    "status": "jalan",
+    "anggaran": "Rp0"
+   },
+   {
+    "ikon": "iklan",
+    "nama": "Meta Ads",
+    "tujuan": "Chat dari klinik",
+    "format": "Khusus konten klinik",
+    "pemilik": "Anda",
+    "status": "tunggu",
+    "anggaran": "Belum ada"
+   }
+  ],
+  "garis_waktu": [
+   {
+    "nama": "Setujui rencana dan naskah reel",
+    "mulai": "2026-12-31",
+    "selesai": "2027-01-01",
+    "pemilik": "Anda",
+    "status": "tunggu"
+   },
+   {
+    "nama": "Buat gambar dan carousel",
+    "mulai": "2026-12-31",
+    "selesai": "2027-01-01",
+    "pemilik": "Kantor AI",
+    "status": "nanti"
+   },
+   {
+    "nama": "Buat reel dan periksa",
+    "mulai": "2027-01-01",
+    "selesai": "2027-01-02",
+    "pemilik": "Kantor AI",
+    "status": "nanti"
+   },
+   {
+    "nama": "Tayang",
+    "mulai": "2027-01-01",
+    "selesai": "2027-01-03",
+    "pemilik": "Anda",
+    "status": "nanti"
+   }
+  ],
+  "bahan": [
+   {
+    "nama": "Setujui naskah reel",
+    "ket": "Untuk reel 3 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-01",
+    "persen": 0
+   }
+  ],
+  "anggaran": {
+   "bulan_ini": null,
+   "acuan": {
+    "nama": "Kampanye Desember",
+    "total": 1000000,
+    "terpakai": 884908,
+    "chat": 41,
+    "per": "2026-12-30"
+   }
+  },
+  "kpi": [
+   {
+    "nama": "Nilai tengah tayangan",
+    "sekarang": "median",
+    "target": 72
+   },
+   {
+    "nama": "Reel berhasil",
+    "sekarang": "berhasil",
+    "target": 40,
+    "satuan": "%"
+   },
+   {
+    "nama": "Komentar per reel tanya jawab",
+    "sekarang": 0,
+    "target": 3
+   }
+  ]
+ },
+ "konten": [
+  {
+   "tanggal": "2027-01-01",
+   "platform": "instagram",
+   "jenis": "gambar",
+   "pilar": "engagement",
+   "hook": "pilih",
+   "judul": "Resolusi 2027: tim rajin sunscreen atau tim hapus makeup?",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "rencana",
+   "cta": "Tulis: tim mana?",
+   "isi": "Satu gambar dibagi dua. Kiri: dokter memegang sunscreen, \"Tiap pagi, ga pakai alasan\". Kanan: tetesan memegang kapas, \"Semalas apa pun, dihapus dulu\". Momennya tahun baru.",
+   "deskripsi": "Resolusi kulit ga usah sepuluh. Mulai dari satu dulu, yang penting jalan.\n\nTim sunscreen: pakai tiap pagi, ulangi tiap dua jam kalau lagi di luar ruangan.\nTim hapus makeup: jangan dibawa tidur, karena bisa memperburuk jerawat.\n\nLu tim mana? Tulis di komentar.",
+   "tagar": [
+    "resolusi2027",
+    "sunscreen",
+    "koreal"
+   ]
+  },
+  {
+   "tanggal": "2027-01-02",
+   "platform": "instagram",
+   "jenis": "carousel",
+   "pilar": "entertainment",
+   "hook": "bicara",
+   "judul": "Kalau bibir lu bisa ngomong, dia udah protes",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "rencana",
+   "cta": "Kirim ke teman lu",
+   "isi": "1. Judul. Tetesan jadi suara bibir, tangannya di pinggang.\n2. Tetesan: \"Gue kering, lu jilat. Kering lagi, lu jilat lagi.\"\n3. Dokter: \"Air liurnya menguap, bibirnya makin kering.\"\n4. Tetesan: \"Jadi selama ini gue dikerjain?\"\n5. Dokter: \"Pakai pelembap bibir, bukan lidah.\"",
+   "deskripsi": "Bibir kering, dijilat, makin kering. Muter terus.\n\nAir liur cepat menguap, jadi bibirnya malah makin kering. Ganti kebiasaannya dengan pelembap bibir.\n\nKirim ke teman lu yang suka jilat bibir.",
+   "tagar": [
+    "bibirkering",
+    "pelembapbibir",
+    "koreal"
+   ]
+  },
+  {
+   "tanggal": "2027-01-02",
+   "platform": "instagram",
+   "jenis": "story",
+   "pilar": "engagement",
+   "hook": "pilih",
+   "judul": "Bibir lu hari ini: lembap, kering, atau baru dijilat?",
+   "sasaran": "umum",
+   "maskot": "tanpa",
+   "status": "rencana",
+   "cta": "Jawab polling",
+   "isi": "Layar 1: polling lembap, kering, atau baru dijilat.\nLayar 2: bagikan carousel hari ini, \"Yang baru dijilat, baca ini dulu\".",
+   "deskripsi": "",
+   "tagar": []
+  },
+  {
+   "tanggal": "2027-01-03",
+   "platform": "instagram",
+   "jenis": "reel",
+   "pilar": "edukasi",
+   "hook": "tanya",
+   "judul": "Dok, kulit berminyak masih perlu pelembap ga?",
+   "sasaran": "umum",
+   "maskot": "keduanya",
+   "status": "rencana",
+   "cta": "Tulis: pakai atau skip?",
+   "isi": "Dibuka wajah penuh dengan komentar penonton di layar. Tetesan membacakan: \"Dok, kulit berminyak masih perlu pelembap ga?\" Dokter: \"Perlu.\" Tetesan: \"Tapi kan udah licin, Dok!\" Kamera masuk ke kulit: minyak di permukaan, air di dalam lapisan kulit. Dokter: \"Minyak sama air itu beda. Cari yang bebas minyak dan tidak menyumbat pori.\" Sekitar 20 detik.",
+   "deskripsi": "Kulit berminyak tetap butuh pelembap. Minyak dan air di kulit itu dua hal yang beda.\n\nPilih yang bebas minyak dan tidak menyumbat pori. Di kemasan biasanya tertulis oil-free dan non-comedogenic.\n\nLu pakai atau skip? Jujur aja di komentar.",
+   "tagar": [
+    "kulitberminyak",
+    "pelembap",
+    "koreal"
+   ],
+   "bahan": "Naskah reel disetujui Anda, paling lambat 1 Januari"
+  }
+ ]
+}

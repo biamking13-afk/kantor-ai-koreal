@@ -37,6 +37,9 @@ Durasi 20 sampai 30 detik. Boleh lebih, bahkan di atas 1 menit, kalau ceritanya 
 ## Naskah sebelum video
 Jangan merender video sebelum naskahnya disetujui (31 Des 2026: "gausah render video ... naskah nya ada yg mau saya revisi").
 
+## Arah topik
+Lebih ke perawatan wajah. Kata pemilik 31 Des 2026: "kontennya itu lebih ke perawatan wajah tapi contoh salah satunya skin booster, botox, atau injeksi sesuai dengan produk koreal". Skincare harian cukup selingan. Fakta bersumber ada di `instagram/hook.json`.
+
 ## Judul dan hook
 Pemilik mau judul yang menarik orang yang ingin perawatan. Topiknya semua hal soal kulit wajah dan kecantikan, tidak harus kulit Korea. Contoh pemilik, polanya, dan kata penggantinya ada di `instagram/hook.json`.
 - Janji kulit jadi putih, kata yang merendahkan, dan "harus suntik" tidak dipakai. Gantinya sudah tersedia.
@@ -52,6 +55,7 @@ Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 ## Penutup
 - Cukup nama Koreal. Ajakan "cek komposisi dan izin edar" sudah dihapus pemilik.
 - Watermark KOREAL @koreal02 di semua video.
+- Tulisan "Ilustrasi edukasi, bukan hasil pemakaian" tidak dipasang lagi di video (31 Des 2026, masuk produksi).
 - Pesan keamanan tetap ada di cerita injeksi, pori, dan flek.
 
 ## Pernah ditolak atau direvisi

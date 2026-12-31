@@ -32,6 +32,6 @@ async function bingkai(L,p,cara,catatan,merek,Z){g.setTransform(1,0,0,1,0,0);g.g
   else{const e=H(0,1,p),s=1+.35*e,z=1.12-.12*e;g.drawImage(A,W/2*(1-s),T/2*(1-s),W*s,T*s);g.globalAlpha=e;g.drawImage(B,W/2*(1-z),T/2*(1-z),W*z,T*z);g.globalAlpha=1}}
  if(Z){const M=await Promise.all(Z.maskot.map(m=>muat(m.gambar,'png')));bayang(1230,T,0,.42);for(const q of L)tulisan(q,Z)
   M.forEach((m,i)=>{const s=Z.maskot[i].kecil?.7:1,x=Z.maskot[i].kecil?640:0,y=Z.maskot[i].kecil?690:1080;g.save();g.shadowColor='rgba(50,10,30,.45)';g.shadowBlur=34;g.shadowOffsetX=8;g.shadowOffsetY=10;g.drawImage(m,x,y,m.width*s,m.height*s);g.restore()})
-  if(merek)capAtas(merek);takarir(Z.t);pil(catatan+(Z.suara?' · Suara AI':''),W/2,316,25,.95,'#2a0c1e',.5);return c.toDataURL('image/jpeg',.96)}
- if(merek)cap(merek,L.at(-1).pakai==='orang');for(const q of L)tulisan(q);pil(catatan,W/2,1506,36,1,'#2a0c1e',.5);return c.toDataURL('image/jpeg',.96)}
+  if(merek)capAtas(merek);takarir(Z.t);{const t=[catatan,Z.suara&&'Suara AI'].filter(Boolean).join(' · ');if(t)pil(t,W/2,316,25,.95,'#2a0c1e',.5)}return c.toDataURL('image/jpeg',.96)}
+ if(merek)cap(merek,L.at(-1).pakai==='orang');for(const q of L)tulisan(q);if(catatan)pil(catatan,W/2,1506,36,1,'#2a0c1e',.5);return c.toDataURL('image/jpeg',.96)}
 </script>

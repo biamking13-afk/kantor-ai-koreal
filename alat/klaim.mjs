@@ -1,4 +1,4 @@
-// Pemeriksa klaim. Pakai: node alat/klaim.mjs --iklan "teks"   atau   node alat/klaim.mjs --organik --file caption.txt
+// Pemeriksa klaim. Pakai: node alat/klaim.mjs --iklan "teks"   atau   --umum (organik untuk pembaca umum)   atau   --organik --file caption.txt (untuk klinik)
 import { realpathSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
@@ -30,10 +30,19 @@ export function periksa(teks, { iklan }) {
   return { lolos: tolak.length === 0, tolak: [...new Set(tolak)], peringatan: [...new Set(peringatan)] }
 }
 
+// Konten organik untuk pembaca umum: seketat iklan, kecuali kata "botox" biasa boleh untuk edukasi. Merek, plesetan, jualan, dan suruhan suntik tetap ditolak.
+const BIASA = /(?<![a-z0-9])(botox|botulinum toxin)(?![a-z0-9])/gi, JUAL = /(^| )(whatsapp|wa|chat|dm|order|pesan sekarang|promo|diskon|harga|katalog|ready stock|rp ?[0-9]+|08[0-9]+)( |$)/, SURUH = /(?<!(tidak|ga|gak|nggak|bukan|belum) )(?<![a-z])(harus|wajib|buruan|yuk|ayo|pakai) (di ?)?(suntik|injeksi|botox|filler|skin ?booster)/
+export function periksaUmum(teks) {
+  const h = periksa(teks.replace(BIASA, ' perawatan '), { iklan: true }), n = normal(teks), botox = teks.search(BIASA) >= 0, tolak = [...h.tolak], peringatan = [...h.peringatan]
+  if (botox && JUAL.test(n)) tolak.push('botox digabung dengan ajakan membeli'); if (SURUH.test(n)) tolak.push('menyuruh pembaca disuntik')
+  if (botox) peringatan.push('menyebut botox: hanya organik, jangan di-boost atau dijadikan iklan')
+  return { lolos: !tolak.length, tolak, peringatan }
+}
+
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const a = process.argv.slice(2), i = a.indexOf('--file')
   const teks = i >= 0 ? readFileSync(a[i + 1], 'utf8') : a.filter(x => !x.startsWith('--')).join(' ')
-  if (!teks || (!a.includes('--iklan') && !a.includes('--organik'))) { console.error('Pakai: node alat/klaim.mjs --iklan|--organik "teks" | --file berkas'); process.exit(2) }
-  const h = periksa(teks, { iklan: a.includes('--iklan') })
+  if (!teks || !['--iklan', '--organik', '--umum'].some(x => a.includes(x))) { console.error('Pakai: node alat/klaim.mjs --iklan|--organik|--umum "teks" | --file berkas'); process.exit(2) }
+  const h = a.includes('--iklan') ? periksa(teks, { iklan: true }) : a.includes('--umum') ? periksaUmum(teks) : periksa(teks, { iklan: false })
   console.log(JSON.stringify(h, null, 2)); process.exit(h.lolos ? 0 : 1)
 }

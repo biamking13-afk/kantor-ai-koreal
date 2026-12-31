@@ -9,8 +9,9 @@ description: >-
 
 ## Aturan Koreal (mengalahkan isi di bawah)
 - Baca `pengetahuan/brand.md` dan `pengetahuan/aturan-iklan.md` dulu. Dua pembaca: umum (ingin merawat kulit) dan klinik (yang membeli); bedanya ada di `pengetahuan/instagram/hook.json`. Hasil dalam bahasa Indonesia.
-- Botulinum toxin tidak masuk iklan berbayar. Tanpa before/after, tanpa klaim hasil, tanpa angka atau testimoni karangan.
-- Jalankan `node alat/klaim.mjs --organik|--iklan --file <berkas>` pada teks jadi, lalu serahkan ke `pemeriksa`.
+- Arah topik dari pemilik (31 Des 2026): lebih ke perawatan wajah, dengan contoh skin booster, botox, dan injeksi sesuai produk Koreal. Cek `pengetahuan/instagram/postingan-koreal.tsv` supaya tidak mengulang postingan lama.
+- Botulinum toxin tidak masuk iklan berbayar. Di konten organik untuk umum, kata "botox" boleh untuk edukasi, tanpa merek dan tanpa jualan. Tanpa before/after, tanpa klaim hasil, tanpa angka atau testimoni karangan.
+- Jalankan `node alat/klaim.mjs --umum|--organik|--iklan --file <berkas>` pada teks jadi, lalu serahkan ke `pemeriksa`.
 - Skrip Python di skill ini disusun untuk bahasa Inggris. Untuk teks Indonesia, skornya hanya petunjuk, bukan syarat lolos.
 
 ## Cara menyusun rencana Koreal (wajib, menggantikan tabel porsi di bawah)
@@ -21,7 +22,7 @@ description: >-
 5. Slot Trend: cari format yang sedang ramai dengan `ig-viral` paling lama 3 hari sebelum tayang. Jangan menyebut sesuatu sedang tren tanpa mengeceknya.
 6. Beri satu saran utama dan alasannya dari data, bukan daftar pilihan panjang.
 7. Judul memakai pola dari `pengetahuan/instagram/hook.json`. Ikuti `aturan` dan `ganti_kata` di berkas itu. Hook gaya "lu" hanya untuk organik, tidak untuk iklan. Topiknya semua hal soal kulit wajah dan kecantikan; judul soal Korea paling banyak 1 dari 5.
-8. Tulis rencananya di `pengetahuan/instagram/plan.json` (ikuti susunan yang ada, `disetujui` diisi null). Jalankan `node alat/plan.mjs --cek`, lalu `node alat/plan.mjs hasil/AAAA-BB-HH-plan`. Kirim `rencana.pdf` dan `detail.pdf` sebagai berkas, bukan foto, supaya Telegram tidak mengecilkannya. Gayanya minimalis Koreal, diminta pemilik; jangan diganti tabel biasa.
+8. Tulis rencananya di `pengetahuan/instagram/plan.json` (ikuti susunan yang ada, `disetujui` diisi null). Jalankan `node alat/plan.mjs --cek`, lalu `node alat/plan.mjs hasil/AAAA-BB-HH-plan`. Kirim `kalender.png` paling dulu supaya jadwalnya langsung terlihat di chat, lalu `rencana.pdf` dan `detail.pdf`. Halaman PNG lain tidak perlu dikirim. Gayanya minimalis Koreal, diminta pemilik; jangan diganti tabel biasa.
 9. Setelah pemilik bilang "ya": isi `disetujui` dengan tanggalnya, lalu `node alat/plan.mjs --pasang`. Perubahan status konten juga dilakukan di `plan.json`, lalu gambarnya dibuat ulang.
 10. Hari ke-7 setelah tayang, minta angkanya ke pemilik (atau baca lewat konektor), lalu tambah satu baris di `data-konten.tsv`, termasuk kolom `hook` (id polanya). `node alat/pilar.mjs` lalu menunjukkan pola hook mana yang berhasil. Kolom `iklan` diisi `ya` bila kontennya diiklankan.
 

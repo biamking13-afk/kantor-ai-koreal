@@ -350,7 +350,7 @@ function bingkai(n) {
     if (s === 1 && G.tanda) { const [a, b] = G.tanda; if (a) tanda(a, CX + 22, alur(PEMBULUH[0], CX + 22), 176, 470, ss(.95, 1.35, u) * ss(2.35, 2.15, u)); if (b) tanda(b, 190, 716, 206, 440, ss(2.75, 3.1, u) * ss(3.8, 3.7, u)) }
     penggaris(s, u, G)
   }
-  const m = D.catatan.length, y = 496; tirai(y - 20, y + 8, 0, .5); tirai(y + 8, y + m * 19 - 4, .5, .5); tirai(y + m * 19 - 4, y + m * 19 + 26, .5, 0); D.catatan.forEach((c, i) => tengah(c, y + i * 19, 1, 0xffffff))
+  const m = D.catatan.length, y = 496; if (m) { tirai(y - 20, y + 8, 0, .5); tirai(y + 8, y + m * 19 - 4, .5, .5); tirai(y + m * 19 - 4, y + m * 19 + 26, .5, 0) } D.catatan.forEach((c, i) => tengah(c, y + i * 19, 1, 0xffffff))
 }
 const LTIRAI = LUT(0x5a0f3c, 0xa8284c, 0xff7a70, 0xffd8a8)
 

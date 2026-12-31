@@ -38,10 +38,10 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 - **Siapkan:** satu ide untuk satu caption. Pastikan pembacanya: umum atau klinik (`instagram/hook.json`). Cek `pustaka-naskah.md` dan caption lama supaya tidak berulang.
 
 ## Konten plan
-- **Siapkan:** ikuti bagian "Rencana konten" di `CLAUDE.md` (skill `ig-plan` dan `alat/pilar.mjs`). Pelajari dulu data @koreal02 di `profil.md` dan `data-konten.tsv`, lalu lanjutkan dari `plan.md` supaya topik tidak terulang.
+- **Siapkan:** ikuti bagian "Rencana konten" di `CLAUDE.md` (skill `ig-plan` dan `alat/pilar.mjs`). Pelajari dulu data @koreal02 di `profil.md` dan `data-konten.tsv`, lalu lanjutkan dari `plan.md` dan `postingan-koreal.tsv` supaya topik tidak terulang.
 - **Arah:** bawaannya seimbang delapan pilar. Bila pemilik menyebut arah untuk satu rencana, ikuti untuk rencana itu saja.
 - **Isi:** feed Senin, Rabu sampai Sabtu. Story hari Selasa, porsi pilarnya dihitung terpisah.
-- **Bentuk:** minimalis gaya Koreal, dibuat `node alat/plan.mjs hasil/FOLDER` dari `instagram/plan.json`: `rencana.pdf` dan `detail.pdf`.
+- **Bentuk:** minimalis gaya Koreal, dibuat `node alat/plan.mjs hasil/FOLDER` dari `instagram/plan.json`: `kalender.png`, `rencana.pdf`, dan `detail.pdf`. Ketiganya dikirim, kalender paling dulu.
 - **Setelah "ya":** isi `disetujui`, lalu `node alat/plan.mjs --pasang`. Kalender dashboard ikut diperbarui.
 
 ## Susunan jawaban konten (rencana, pencarian, rekomendasi, pembuatan)

@@ -32,3 +32,12 @@ h3 { font-size: 32px; font-weight: 600; color: #1c4a9e } dl + h3 { margin-top: 2
 /* satu konten satu halaman */
 .kecil header h1 { font-size: 64px; line-height: 1.14 } .kecil main { margin-top: 10px } .meta { color: #5a6377 }
 .bagian { margin-top: 34px } .bagian p { margin-top: 4px }
+
+/* kalender.png: semua jadwal dalam satu gambar, tingginya mengikuti isi */
+.kal { width: auto; height: auto; padding: 66px 72px 48px; overflow: visible }
+.kal main { display: grid; gap: 72px; margin-top: 30px }
+.kal h3 { font-size: 30px; margin: 30px 0 14px }
+.kal article { grid-template-columns: 108px 1fr; padding: 17px 0 15px; max-height: none }
+.kal article .tg { align-self: start } .kal article .tg b { font-size: 48px } .kal article .tg span { font-size: 27px }
+.kal article h2 { font-size: 34px; line-height: 1.2 } .kal article p { font-size: 28px; margin-top: 5px }
+.kal footer { padding-top: 34px }

@@ -1,15 +1,15 @@
 {
  "bulan": "2027-01",
- "disetujui": "2026-12-31",
+ "disetujui": null,
  "kampanye": {
-  "nama": "Kenal Kulit Sendiri",
+  "nama": "Kenal Perawatan Wajah",
   "pengelola": "Anda dan Kantor AI",
   "mulai": "2027-01-04",
   "selesai": "2027-01-30",
   "ringkasan": [
    [
     "Tujuan",
-    "Dikenal orang yang ingin merawat kulit wajah, lalu dilirik klinik yang melayani mereka."
+    "Dikenal orang yang ingin perawatan wajah, lalu dilirik klinik yang melayani mereka."
    ],
    [
     "Sasaran",
@@ -17,7 +17,7 @@
    ],
    [
     "Pesan utama",
-    "Kulit bagus itu kebiasaan, bukan mimpi semalam."
+    "Paham dulu perawatannya, baru pilih bersama dokter."
    ],
    [
     "Ukuran",
@@ -31,7 +31,7 @@
   "audiens": [
    [
     "Penonton",
-    "Orang yang ingin merawat kulit wajah dan suka topik kecantikan."
+    "Orang yang penasaran dengan perawatan wajah: skin booster, botox, filler, dan perawatan harian."
    ],
    [
     "Pembeli",
@@ -39,7 +39,7 @@
    ],
    [
     "Kebutuhan",
-    "Penonton: bingung mulai dari mana. Klinik: stok harus siap saat pasien bertanya."
+    "Penonton: bingung bedanya dan takut salah pilih. Klinik: stok harus siap saat pasien bertanya."
    ],
    [
     "Penawaran",
@@ -131,7 +131,7 @@
    },
    {
     "nama": "Revisi naskah video",
-    "ket": "Untuk reel 4, 7, dan 8 Januari",
+    "ket": "Untuk reel 4 dan 8 Januari",
     "pemilik": "Anda",
     "batas": "2027-01-02",
     "persen": 0
@@ -144,6 +144,13 @@
     "persen": 0
    },
    {
+    "nama": "Dokter mengecek naskah botox",
+    "ket": "Untuk reel 7 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-05",
+    "persen": 0
+   },
+   {
     "nama": "Alur pemesanan",
     "ket": "Untuk carousel 9 Januari",
     "pemilik": "Anda",
@@ -151,17 +158,38 @@
     "persen": 0
    },
    {
-    "nama": "Dokter melihat video injeksi",
-    "ket": "Untuk reel 13 Januari",
+    "nama": "Dokter mengecek dua reel",
+    "ket": "Glass skin 11 Januari dan injeksi 13 Januari",
     "pemilik": "Anda",
-    "batas": "2027-01-11",
+    "batas": "2027-01-10",
     "persen": 0
    },
    {
-    "nama": "Satu ulasan toko",
-    "ket": "Untuk gambar 15 Januari",
+    "nama": "Pilih satu ulasan toko",
+    "ket": "Tujuh gambarnya sudah ada di folder FEED",
     "pemilik": "Anda",
     "batas": "2027-01-13",
+    "persen": 0
+   },
+   {
+    "nama": "Dokter mengecek botox, filler, skin booster",
+    "ket": "Untuk 19, 21, 22, dan 26 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-18",
+    "persen": 0
+   },
+   {
+    "nama": "Izin edar tiap kategori",
+    "ket": "Untuk carousel 23 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-20",
+    "persen": 0
+   },
+   {
+    "nama": "Rekaman tim",
+    "ket": "Untuk reel 27 Januari",
+    "pemilik": "Anda",
+    "batas": "2027-01-24",
     "persen": 0
    }
   ],
@@ -222,12 +250,12 @@
    "jenis": "story",
    "pilar": "engagement",
    "hook": "pilih",
-   "judul": "Kulit lu tim mana: kering, berminyak, atau bingung?",
+   "judul": "Perawatan wajah: pernah, pengen, atau masih takut?",
    "sasaran": "umum",
    "maskot": "tanpa",
    "status": "draf",
    "cta": "Jawab polling",
-   "isi": "Layar 1: polling kering, berminyak, atau bingung.\nLayar 2: kotak pertanyaan, \"Apa yang bikin lu penasaran soal kulit wajah?\"\nLayar 3: \"Pertanyaan terbanyak kami jadikan video.\"",
+   "isi": "Layar 1: polling pernah, pengen, atau masih takut.\nLayar 2: kotak pertanyaan, \"Apa yang bikin lu penasaran soal botox, filler, atau skin booster?\"\nLayar 3: \"Pertanyaan terbanyak kami jadikan video.\"",
    "deskripsi": "",
    "tagar": [],
    "bahan": "Pertanyaan terbanyak dipakai untuk reel 25 Januari"
@@ -258,18 +286,19 @@
    "jenis": "reel",
    "pilar": "engagement",
    "hook": "tanya",
-   "judul": "Dok, odol boleh buat jerawat ga?",
+   "judul": "Dok, habis botox boleh langsung rebahan ga?",
    "sasaran": "umum",
    "maskot": "keduanya",
-   "status": "draf",
-   "cta": "Tulis: pernah coba?",
-   "isi": "Komentar penonton muncul di layar. Tetesan sudah siap memencet odol. Dokter: \"Eh, itu buat gigi!\" Kamera masuk ke pori yang meradang, lalu dokter menunjukkan penggantinya: asam salisilat atau benzoil peroksida.",
-   "deskripsi": "Odol dibuat untuk gigi, bukan untuk jerawat. Di kulit, isinya bisa bikin merah, perih, dan makin meradang.\n\nPenggantinya: produk jerawat dengan asam salisilat atau benzoil peroksida. Kalau jerawatnya banyak atau sakit, ke dokter kulit.\n\nLu pernah coba? Jujur aja di komentar.",
+   "status": "cek",
+   "cta": "Tulis pertanyaan lu",
+   "isi": "Komentar penonton muncul di layar. Tetesan sudah pakai piyama dan bawa bantal. Dokter: \"Eh, duduk dulu!\" Kamera masuk ke otot dahi, lalu tiga hal muncul satu per satu: tetap tegak 3 sampai 4 jam, jangan digosok, tunda olahraga berat. Tetesan tertidur sambil berdiri. 22 detik.",
+   "deskripsi": "Jangan dulu. Umumnya diminta tetap tegak 3 sampai 4 jam, tidak menggosok area suntikan, dan menunda olahraga berat sampai besok.\n\nArahan dokter yang menangani lu selalu didahulukan.\n\nPunya pertanyaan lain soal perawatan? Tulis di komentar.",
    "tagar": [
-    "jerawat",
-    "mitosskincare",
+    "botox",
+    "perawatanwajah",
     "koreal"
-   ]
+   ],
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 5 Januari"
   },
   {
    "tanggal": "2027-01-08",
@@ -277,7 +306,7 @@
    "jenis": "reel",
    "pilar": "produk",
    "hook": "masalah",
-   "judul": "Cuci muka tiap hari, kok masih kusam?",
+   "judul": "Udah rajin skincare, kok masih kusam?",
    "sasaran": "umum",
    "maskot": "keduanya",
    "status": "draf",
@@ -318,19 +347,19 @@
    "jenis": "reel",
    "pilar": "trend",
    "hook": "rahasia",
-   "judul": "Glass skin 2.0: kinclong aja ternyata belum cukup",
+   "judul": "Glass skin ternyata ga cuma soal skincare",
    "sasaran": "umum",
    "maskot": "dokter",
-   "status": "draf",
+   "status": "cek",
    "cta": "Kirim ke teman lu",
-   "isi": "Isi: di glass skin 2.0, tekstur halus sama pentingnya dengan kilau. Format videonya dicari 9 Januari supaya mengikuti yang sedang ramai, lalu dikirim ke Anda dulu.",
-   "deskripsi": "Kilau saja belum cukup. Di glass skin 2.0, tekstur halus sama pentingnya.\n\nJalannya tetap pelan: bersihkan dengan lembut, lembapkan, lindungi dari matahari.\n\nKirim ke teman lu yang lagi ngejar glass skin.",
+   "isi": "Wajah dokter dari dekat, lalu kamera masuk pelan ke kulit. Lapisan atas: tempat pelembap dan sunscreen bekerja. Lapisan dermis: tempat dokter menaruh skin booster. Penutup: \"Yang di rumah tetap jalan dulu. Yang di klinik, dokter yang menentukan.\" Format videonya dicari 9 Januari supaya mengikuti yang sedang ramai.",
+   "deskripsi": "Skincare di rumah bekerja di permukaan: membersihkan, melembapkan, melindungi dari matahari.\n\nSkin booster dikerjakan dokter, di lapisan yang lebih dalam, untuk kelembapan dan kualitas kulit. Tidak semua orang membutuhkannya.\n\nKirim ke teman lu yang lagi ngejar glass skin.",
    "tagar": [
     "glassskin",
-    "kbeauty",
+    "skinbooster",
     "koreal"
    ],
-   "bahan": "Tren dicek ulang 9 Januari"
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 10 Januari. Tren dicek ulang 9 Januari"
   },
   {
    "tanggal": "2027-01-12",
@@ -338,12 +367,12 @@
    "jenis": "story",
    "pilar": "engagement",
    "hook": "pilih",
-   "judul": "Sunscreen hari ini: udah, atau nanti aja?",
+   "judul": "Lu takut jarum, atau biasa aja? Jujur",
    "sasaran": "umum",
    "maskot": "tanpa",
    "status": "draf",
    "cta": "Jawab polling",
-   "isi": "Layar 1: polling \"Udah\" atau \"Nanti aja\".\nLayar 2: kuis, \"Kalau lagi di luar ruangan, sunscreen dipakai ulang tiap?\" 2 jam, 5 jam, atau cukup sekali. Kunci: 2 jam.\nLayar 3: \"Hasilnya kami bagikan besok.\"",
+   "isi": "Layar 1: polling \"Takut banget\" atau \"Biasa aja\".\nLayar 2: kuis, \"Perawatan suntik boleh dikerjakan siapa?\" Teman yang jago, salon, atau dokter. Kunci: dokter.\nLayar 3: \"Besok kita lihat cairannya pergi ke mana.\"",
    "deskripsi": "",
    "tagar": []
   },
@@ -365,7 +394,7 @@
     "anatomikulit",
     "koreal"
    ],
-   "bahan": "Satu dokter melihat videonya, paling lambat 11 Januari",
+   "bahan": "Satu dokter melihat videonya, paling lambat 10 Januari",
    "berkas": "hasil/2027-01-13-injeksi-maskot/injeksi-maskot.mp4"
   },
   {
@@ -374,16 +403,16 @@
    "jenis": "reel",
    "pilar": "entertainment",
    "hook": "bicara",
-   "judul": "Kalau kulit lu bisa ngomong, dia bakal bilang ini",
+   "judul": "Kalau dahi lu bisa ngomong, dia bakal minta istirahat",
    "sasaran": "umum",
    "maskot": "keduanya",
    "status": "draf",
    "cta": "Kirim ke teman lu",
-   "isi": "Dokter menempelkan stetoskop ke kulit: \"Keluhannya apa?\" Tetesan jadi suara kulitnya: \"Digosok kasar tiap malam. Habis itu pelembapnya lupa.\" Dokter: \"Terus orangnya bilang apa?\" Tetesan: \"Katanya, kok kulit gue kering, ya?\"",
-   "deskripsi": "Kulit lu ga bisa ngomong. Tapi rasa ketarik habis cuci muka itu salah satu protesnya.\n\nCuci pelan pakai jari, lalu langsung pakai pelembap.\n\nKirim ke teman lu yang suka lupa.",
+   "isi": "Tetesan jadi suara dahi: \"Dari pagi gue diajak mikir terus.\" Dokter: \"Terus?\" Tetesan: \"Baca chat mantan, gue dikernyitin lagi.\" Kamera masuk ke otot dahi yang menarik kulit berulang kali sampai garisnya tinggal. Dokter: \"Namanya garis ekspresi. Wajar kok.\" 20 detik.",
+   "deskripsi": "Dahi bergerak tiap lu kaget, mikir, atau baca chat yang bikin emosi. Gerakan yang diulang terus lama-lama meninggalkan garis.\n\nItu wajar, namanya garis ekspresi. Mulai dari sunscreen dan pelembap. Mau tahu pilihan lain? Tanya dokter.\n\nKirim ke teman lu yang dahinya paling sibuk.",
    "tagar": [
-    "kulitkering",
-    "pelembap",
+    "garisekspresi",
+    "perawatanwajah",
     "koreal"
    ]
   },
@@ -396,7 +425,7 @@
    "judul": "Bukan kata kami. Ini kata pembeli",
    "sasaran": "klinik",
    "maskot": "tanpa",
-   "status": "bahan",
+   "status": "draf",
    "cta": "Chat WhatsApp",
    "isi": "Satu ulasan asli dari toko dicetak besar. Nama pembeli disamarkan, kalimatnya tidak diubah.",
    "deskripsi": "Ulasan asli dari toko Koreal. Nama pembeli kami samarkan.\n\nMau tanya dulu sebelum memesan? Chat WhatsApp 0821-8723-754.",
@@ -405,24 +434,24 @@
     "supplierklinik",
     "koreal"
    ],
-   "bahan": "Satu ulasan toko yang boleh dipakai, paling lambat 13 Januari"
+   "bahan": "Pilih satu dari tujuh gambar ulasan asli di folder FEED Drive, paling lambat 13 Januari"
   },
   {
    "tanggal": "2027-01-16",
    "platform": "instagram",
    "jenis": "carousel",
    "pilar": "engagement",
-   "hook": "kebiasaan",
-   "judul": "3 kebiasaan yang bikin jerawat betah. Lu yang mana?",
+   "hook": "panduan",
+   "judul": "3 pertanyaan sebelum lu perawatan suntik",
    "sasaran": "umum",
-   "maskot": "keduanya",
+   "maskot": "dokter",
    "status": "draf",
-   "cta": "Tulis 1, 2, atau 3",
-   "isi": "1. Judul.\n2. Tidur masih pakai makeup.\n3. Jerawatnya dipencet.\n4. Ganti produk tiap minggu. Perawatan jerawat baru bisa dinilai setelah 6 sampai 8 minggu.\n5. \"Lu yang mana?\"",
-   "deskripsi": "Jerawat betah kadang karena kebiasaan kecil: tidur masih pakai makeup, memencet, atau ganti produk tiap minggu.\n\nBeri waktu 6 sampai 8 minggu sebelum menilai satu perawatan. Kalau belum membaik, ke dokter kulit.\n\nLu nomor berapa? Tulis di komentar.",
+   "cta": "Tulis yang ke-4",
+   "isi": "1. Judul.\n2. \"Siapa yang menyuntik?\" Pastikan dokter, bukan teman, bukan salon.\n3. \"Produknya apa?\" Minta lihat kemasannya dan cek izinnya.\n4. \"Risikonya apa, dan kalau ada keluhan, hubungi siapa?\"\n5. \"Menurut lu, yang ke-4 apa?\"",
+   "deskripsi": "Sebelum perawatan suntik apa pun, tanyakan tiga hal ini ke klinik. Klinik yang baik senang ditanya.\n\nSimpan, bawa waktu konsultasi.\n\nMenurut lu, pertanyaan ke-4 apa? Tulis di komentar.",
    "tagar": [
-    "jerawat",
-    "kebiasaanskincare",
+    "perawatanwajah",
+    "klinikkecantikan",
     "koreal"
    ]
   },
@@ -450,15 +479,16 @@
    "platform": "instagram",
    "jenis": "story",
    "pilar": "engagement",
-   "hook": "pilih",
-   "judul": "Lu cuci muka berapa kali sehari? Jujur aja",
+   "hook": "tebak",
+   "judul": "Tebak gunanya: botox, filler, atau skin booster?",
    "sasaran": "umum",
    "maskot": "tanpa",
-   "status": "rencana",
-   "cta": "Jawab polling",
-   "isi": "Layar 1: 1 kali, 2 kali, atau lebih dari 3 kali.\nLayar 2: \"Umumnya cukup dua kali sehari, dan setelah berkeringat.\"\nLayar 3: \"Besok kita bahas kenapa kulit bisa kehilangan kenyalnya.\"",
+   "status": "cek",
+   "cta": "Jawab kuis",
+   "isi": "Layar 1: \"Yang melemaskan otot sementara?\" Botox.\nLayar 2: \"Yang mengisi volume?\" Filler.\nLayar 3: \"Yang untuk kelembapan dan kualitas kulit?\" Skin booster.\nLayar 4: \"Bedanya kita bahas Jumat.\"",
    "deskripsi": "",
-   "tagar": []
+   "tagar": [],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
   },
   {
    "tanggal": "2027-01-20",
@@ -487,18 +517,19 @@
    "jenis": "reel",
    "pilar": "engagement",
    "hook": "tebak",
-   "judul": "Ngaku pecinta skincare? Tebak, ini bagian kulit mana",
+   "judul": "Ngaku paham perawatan? Tebak, skin booster masuk ke mana",
    "sasaran": "umum",
    "maskot": "dokter",
-   "status": "draf",
+   "status": "cek",
    "cta": "Tulis A, B, atau C",
-   "isi": "Serat kolagen dari sangat dekat, dokter bertanya, lalu kamera mundur pelan. Pilihan: A epidermis, B dermis, C lemak bawah kulit. Kunci: B.",
+   "isi": "Potongan kulit dari dekat dan setetes cairan melayang. Dokter bertanya, \"Masuknya ke lapisan mana?\" Tiga lapisan menyala bergantian. Pilihan: A epidermis, B dermis, C lemak bawah kulit. Kunci: B. Adegan kulitnya memakai yang sudah ada.",
    "deskripsi": "A. Epidermis\nB. Dermis\nC. Lemak bawah kulit\n\nTulis jawaban lu di komentar. Kuncinya kami taruh besok pagi.",
    "tagar": [
     "tebakgambar",
-    "anatomikulit",
+    "skinbooster",
     "koreal"
-   ]
+   ],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
   },
   {
    "tanggal": "2027-01-22",
@@ -506,19 +537,20 @@
    "jenis": "reel",
    "pilar": "produk",
    "hook": "salah",
-   "judul": "Skin booster atau filler? Jangan ketuker",
+   "judul": "Botox, filler, skin booster? Jangan ketuker",
    "sasaran": "umum",
    "maskot": "dokter",
    "status": "cek",
    "cta": "Simpan video ini",
-   "isi": "Skin booster ditujukan untuk kualitas kulit, seperti kelembapan. Filler ditujukan untuk mengisi volume di area tertentu. Penutup: isi tiap produk bisa berbeda, cek label dan petunjuk pakainya.",
-   "deskripsi": "Dua-duanya bisa berisi hyaluronic acid, tetapi peruntukannya berbeda.\n\nSkin booster: kualitas kulit, seperti kelembapan.\nFiller: mengisi volume di area tertentu.\n\nPerlu atau tidaknya, dokter yang menentukan. Hanya oleh tenaga medis terlatih.",
+   "isi": "Tiga pintu, tiga tugas. Botox: melemaskan otot untuk sementara. Filler: mengisi volume di area tertentu. Skin booster: kelembapan dan kualitas kulit. Tiap pintu masuk ke lapisan kulit yang berbeda. Penutup: \"Yang cocok yang mana, dokter yang menentukan.\" 28 detik.",
+   "deskripsi": "Sama-sama disuntik, tugasnya beda.\n\nBotox: melemaskan otot untuk sementara.\nFiller: mengisi volume di area tertentu.\nSkin booster: kelembapan dan kualitas kulit.\n\nPerlu atau tidaknya, dokter yang menentukan. Hanya oleh tenaga medis terlatih.",
    "tagar": [
-    "skinbooster",
+    "botox",
     "fillerwajah",
+    "skinbooster",
     "koreal"
    ],
-   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 19 Januari"
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 18 Januari"
   },
   {
    "tanggal": "2027-01-23",
@@ -566,14 +598,15 @@
    "jenis": "story",
    "pilar": "engagement",
    "hook": "tebak",
-   "judul": "Mitos atau fakta? Tiga soal seputar kulit",
+   "judul": "Mitos atau fakta? Tiga soal perawatan suntik",
    "sasaran": "umum",
    "maskot": "tanpa",
-   "status": "rencana",
+   "status": "cek",
    "cta": "Jawab kuis",
-   "isi": "Layar 1: \"Kulit berminyak ga butuh pelembap.\" Mitos.\nLayar 2: \"Jeruk nipis aman buat flek.\" Mitos. Kena matahari malah bisa meninggalkan bekas gelap.\nLayar 3: \"Skincare makin banyak makin bagus.\" Mitos.",
+   "isi": "Layar 1: \"Filler itu botox versi lain.\" Mitos. Filler mengisi volume, botox melemaskan otot.\nLayar 2: \"Sekali botox, hasilnya selamanya.\" Mitos. Umumnya 3 sampai 4 bulan.\nLayar 3: \"Asal produknya asli, boleh suntik sendiri.\" Mitos, dan berbahaya. Hanya oleh dokter.",
    "deskripsi": "",
-   "tagar": []
+   "tagar": [],
+   "bahan": "Dicek dokter bersama reel 22 Januari"
   },
   {
    "tanggal": "2027-01-27",
@@ -624,7 +657,7 @@
    "judul": "Paketnya sampai. Ini komentar pembelinya",
    "sasaran": "klinik",
    "maskot": "tanpa",
-   "status": "bahan",
+   "status": "draf",
    "cta": "Chat WhatsApp",
    "isi": "Satu ulasan asli tentang pengiriman atau kemasan, dicetak besar. Nama disamarkan.",
    "deskripsi": "Ulasan asli dari toko Koreal, nama pembeli kami samarkan.\n\nButuh stok untuk klinik? Chat WhatsApp 0821-8723-754.",
@@ -633,7 +666,7 @@
     "supplierklinik",
     "koreal"
    ],
-   "bahan": "Satu ulasan soal pengiriman, paling lambat 27 Januari"
+   "bahan": "Pilih satu ulasan soal pengiriman di folder FEED Drive, paling lambat 27 Januari"
   },
   {
    "tanggal": "2027-01-30",
@@ -641,16 +674,16 @@
    "jenis": "carousel",
    "pilar": "engagement",
    "hook": "pilih",
-   "judul": "Tim 10 langkah skincare atau tim cuci muka doang?",
+   "judul": "Tim skincare di rumah atau tim perawatan di klinik?",
    "sasaran": "umum",
    "maskot": "tetesan",
    "status": "rencana",
    "cta": "Tulis tim lu",
-   "isi": "1. Judul.\n2. Tim 10 Langkah: mejanya penuh botol.\n3. Tim Cuci Muka Doang: selesai dalam 30 detik.\n4. Faktanya: tidak semua orang butuh 10 langkah. Pembersih lembut, pelembap, dan sunscreen sudah awal yang baik.\n5. \"Lu tim mana?\"",
-   "deskripsi": "Tidak semua orang butuh 10 langkah. Yang lebih penting: cocok di kulit dan rutin dipakai.\n\nLu tim mana? Tulis di komentar.",
+   "isi": "1. Judul.\n2. Tim Rumah: rak kamar mandi penuh botol.\n3. Tim Klinik: sudah hafal nama resepsionisnya.\n4. Faktanya: dua-duanya jalan bareng. Sebelum dan setelah perawatan, pelembap dan sunscreen tetap dipakai sesuai arahan dokter.\n5. \"Lu tim mana?\"",
+   "deskripsi": "Tidak perlu pilih salah satu. Yang di rumah menjaga tiap hari, yang di klinik ditentukan dokter kalau memang perlu.\n\nLu tim mana? Tulis di komentar.",
    "tagar": [
     "skincarerutin",
-    "sunscreen",
+    "perawatanwajah",
     "koreal"
    ]
   }

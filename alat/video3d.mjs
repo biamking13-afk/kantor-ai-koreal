@@ -6,7 +6,7 @@ import { spawn, spawnSync } from 'node:child_process'
 import { mkdtempSync, rmSync, writeFileSync, readFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'node:fs'
 import { once } from 'node:events'; import { tmpdir } from 'node:os'; import { join, dirname, resolve } from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url'
 import { periksa } from './klaim.mjs'; import { musik } from './adegan3d/musik.mjs'; import { maskot, CHROME, SIKAP, TOKOH } from './maskot/gerak.mjs'
-const D = join(dirname(fileURLToPath(import.meta.url)), 'adegan3d'), SUARA = join(D, '../suara'), FPS = 24, CATATAN = 'Ilustrasi edukasi, bukan hasil pemakaian', CAP = ['KOREAL', '@koreal02'], henti = s => { console.error('BATAL: ' + s); process.exit(1) }
+const D = join(dirname(fileURLToPath(import.meta.url)), 'adegan3d'), SUARA = join(D, '../suara'), FPS = 24, CATATAN = '', CAP = ['KOREAL', '@koreal02'], henti = s => { console.error('BATAL: ' + s); process.exit(1) }
 // potongan bank: frame awal/akhir, waktu judul, dan tempat label [titik, muncul, hilang, x, y, [x, y, geser titik] bila ada maskot atau suara]
 export const BANK = {
   orang: { sumber: 'orang', f: [0, 115], isi: { judul: 'Ada apa di|bawah kulit?' }, guna: 'perempuan 3D, kamera masuk ke pipi' },

@@ -1,5 +1,7 @@
 # Kantor AI Koreal: pasang dan pindah laptop
 
+Cara pakai sehari-hari, upgrade, dan daftar masalah ada di [README.md](README.md).
+
 ## 1. Pasang (Mac)
 Buka Terminal di folder ini, lalu jalankan `./pasang.sh --cek` untuk melihat yang kurang, dan `./pasang.sh` untuk memasang.
 
