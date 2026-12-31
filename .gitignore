@@ -10,6 +10,10 @@ hasil/draf/
 hasil/**/*.mp4
 __pycache__/
 .DS_Store
+# isi studio tetap di laptop, aturannya ikut tersimpan
+studio/aset-konten/
+studio/aset-analisis/
+studio/catatan.json
 # foto asli dari Drive tetap di laptop
 aset/produk/asli/
 aset/feed/

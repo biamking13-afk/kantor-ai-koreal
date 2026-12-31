@@ -46,10 +46,28 @@ Diminta pemilik 31 Des 2026. Urutannya tetap; tahap yang sudah dijawab pemilik d
 
 Pertanyaan ke pemilik lewat `reply`, bukan dialog pilihan (tidak muncul di Telegram). **Semua pilihan ditulis sebagai daftar bernomor, satu pilihan per baris.** Jangan bertanya gaya atau maskot untuk rencana, naskah, laporan, pengaturan iklan, atau revisi konten yang sama.
 
+## Studio tiga AI
+Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis Anda, dan semua hasilnya masuk ke `studio/` (`aset-konten` untuk gambar dan klip, `aset-analisis` untuk riset).
+
+| AI | Tugas | Perintah |
+|---|---|---|
+| **Anda (Claude)** | Rencana, naskah, tata letak, semua teks, video 3D, penggabungan, pemeriksaan | |
+| **ChatGPT** | Panggung kosong untuk produk, wajah, latar, tekstur, konsep desain, analisis, riset | `node alat/studio.mjs gambar NAMA "permintaan"` atau `analisis NAMA "pertanyaan" --web` |
+| **Gemini** | Klip pendukung 8 detik | `node alat/studio.mjs flow NAMA "prompt"`; pemilik menekan tombolnya di Google Flow dan mengirim klipnya, lalu `masuk NAMA BERKAS` |
+
+- Cari dulu dengan `node alat/studio.mjs daftar KATA`. Aset yang cocok tidak dibuat ulang. Wajah selalu baru di tiap konten.
+- Satu gambar sekitar 2 menit. Beri tahu pemilik, lalu kerjakan bagian lain sambil menunggu. Jalankan paling banyak dua sekaligus.
+- **Kemasan tidak pernah digambar AI**, karena huruf kecilnya salah. Minta panggung kosong, lalu tempel foto asli: `node alat/studio.mjs tempel gouri-mawar panggung-mawar gouri-kotak 50 78 45` (titik tengah, kaki, dan tinggi produk dalam persen). Panggung yang sama bisa dipakai untuk produk lain.
+- Lihat setiap hasilnya sebelum dikirim. Penilaian ChatGPT adalah bahan, bukan keputusan.
+- Berkas berawalan `klinik-` memperlihatkan merek, jadi hanya untuk materi klinik.
+- Judul, logo, harga, dan klaim dipasang Anda, tidak pernah oleh AI gambar.
+- Harga grosir, data pelanggan, token, dan isi `.env` tidak ditulis di permintaan ke ChatGPT atau Gemini.
+- Jatah ChatGPT habis atau aplikasinya belum login: katakan apa adanya, lalu pakai foto dari `aset/produk`, gambar 3D, atau Canva. Jangan mencoba berulang-ulang.
+
 ## Desain gambar, carousel, dan story
 1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
 2. Baca `pengetahuan/gaya-desain.md`: gaya Instagram Koreal, pola profesional dari Pinterest, dan asal gambar.
-3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto wajah: beri pemilik kata kunci Canva, atau prompt Gemini/ChatGPT yang ditulis khusus untuk konten itu, lalu tunggu kirimannya.
+3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto wajah, latar, dan foto produk di panggung: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
 4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya (tampilannya masih sementara, lihat status di `gaya-desain.md`), lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.
 5. Buka `semua.jpg`, perbaiki yang kurang, serahkan ke `pemeriksa`, lalu kirim `semua.jpg` dan PNG per halaman.
 
@@ -71,8 +89,8 @@ Judul memakai pola di `pengetahuan/instagram/hook.json` (semua topik kulit wajah
 Panduan kerja ada di `.claude/skills/` (daftar di `SUMBER.md`). Aturan Koreal di bagian atas tiap skill mengalahkan isi aslinya. Isi Drive ada di `pengetahuan/isi-drive.md`, letak foldernya di `pengetahuan/peta-drive.json`.
 
 ## Belum tersambung
-Yang sudah bisa: gambar iklan dari template (`alat/render.mjs`), carousel, feed, dan story (`alat/desain.mjs`), video manusia AI dari klip Flow yang digabung aset 3D (`alat/video3d.mjs`, adegan `jarum`, `muka`, `akhir`), foto produk asli di video (adegan `produk`), video 3D kulit dari bank adegan lengkap dengan suara AI, teks berjalan, dan maskot (`alat/video3d.mjs`, pilihan utama untuk video), dan animasi pixel kulit dengan musik (`alat/animasi-kulit.mjs`). Gambar maskot berlatar bening ada di `template/maskot/`.
+Yang sudah bisa: gambar dan analisis dari ChatGPT (`alat/studio.mjs`), gambar iklan dari template (`alat/render.mjs`), carousel, feed, dan story (`alat/desain.mjs`), video manusia AI dari klip Flow yang digabung aset 3D (`alat/video3d.mjs`, adegan `jarum`, `muka`, `akhir`), foto produk asli di video (adegan `produk`), video 3D kulit dari bank adegan lengkap dengan suara AI, teks berjalan, dan maskot (`alat/video3d.mjs`, pilihan utama untuk video), dan animasi pixel kulit dengan musik (`alat/animasi-kulit.mjs`). Gambar maskot berlatar bening ada di `template/maskot/`.
 
 Meta Ads: pakai alat konektor `meta-ads` (`ads_get_ad_accounts`, `ads_get_ad_entities`, `ads_insights_*`). Akun Koreal: 1061015750369747. Tersambung hanya bila `ads_get_ad_accounts` berhasil. Kalau alatnya tidak ada, minta pemilik mengetik `/mcp` di Terminal, memilih `meta-ads`, lalu login; jangan pernah meminta token lewat chat. Postingan Instagram bisa dibaca lewat `ads_get_ig_media`, sebatas yang bisa dijadikan iklan.
 
-Yang belum: menekan tombol buat di Google Flow, Gemini, ChatGPT, dan Canva secara otomatis (pemilik yang membuat, lalu mengirim berkasnya ke sini), lagu AI, posting Instagram, dan report terjadwal. Bila diminta, katakan belum tersambung dan buat drafnya saja. Hapus bagian ini setelah tersambung dan lolos uji.
+Yang belum: menekan tombol buat di Google Flow dan Canva secara otomatis (pemilik yang membuat, lalu mengirim berkasnya ke sini; Google menolak klik otomatis dan itu tidak boleh diakali), lagu AI, posting Instagram, dan report terjadwal. Bila diminta, katakan belum tersambung dan buat drafnya saja. Hapus bagian ini setelah tersambung dan lolos uji.

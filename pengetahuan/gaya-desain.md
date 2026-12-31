@@ -53,7 +53,8 @@ Diukur dari postingan @koreal02, disimpan di `palet.json`. Permintaan pemilik 31
 | Foto produk baru dari pemilik | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"`, lalu lihat hasil potongannya |
 | Kulit, lapisan, cairan | `"bank:lapisan@2"` (3D sendiri) |
 | **Foto wajah** | Utamakan foto dari Canva. Beri pemilik kata kunci pencariannya, pemilik mengirim PNG-nya ke Telegram |
-| Wajah dari Gemini atau ChatGPT | Boleh, tetapi promptnya **ditulis baru untuk tiap konten**, mengikuti topik, suasana, dan warna di rencana. Jangan memakai satu wajah berulang-ulang |
+| Foto produk di panggung | Panggung kosong dari ChatGPT, lalu foto asli ditempel dengan `node alat/studio.mjs tempel`. Kemasan tidak pernah digambar AI. Hanya materi klinik |
+| Wajah dari ChatGPT | `node alat/studio.mjs gambar`. Promptnya **ditulis baru untuk tiap konten**, mengikuti topik, suasana, dan warna di rencana. Jangan memakai satu wajah berulang-ulang. Aturan gayanya di `studio/AGENTS.md` |
 
 Simpan kiriman pemilik di `hasil/FOLDER/aset/`, lalu pakai lewat `"gambar"`. Wajah tidak boleh tertutup judul; atur dengan `fokus`.
 

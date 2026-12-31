@@ -15,9 +15,11 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
 | Video manusia AI | Klip wajah dari Google Flow digabung dengan adegan 3D dan foto produk |
 | Desain carousel dan story | Bersih, foto produk asli jadi pusat, warna palet Instagram Koreal |
+| Gambar dari ChatGPT | Panggung, wajah, latar, dan tekstur, diperintah langsung oleh Claude. Kemasan selalu foto asli |
+| Analisis dari ChatGPT | Pendapat kedua dan riset web, disimpan di `studio/aset-analisis` |
 | Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
 
-**Belum bisa:** posting otomatis ke Instagram dan laporan terjadwal. Gambar dari Canva, Gemini, dan ChatGPT serta klip Google Flow dibuat Anda, lalu dikirim ke bot; bot menyiapkan prompt dan kata kuncinya.
+**Belum bisa:** posting otomatis ke Instagram dan laporan terjadwal. Foto Canva dan klip Google Flow dibuat Anda, lalu dikirim ke bot; bot menyiapkan prompt dan kata kuncinya.
 
 ![Contoh video 3D dengan maskot](template/readme/video.jpg)
 
@@ -47,6 +49,7 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | "revisi baris 2, suaranya lebih cepat" | Hanya bagian itu yang diubah |
 | "buat desain untuk konten 9 Januari" | Carousel sesuai isi rencana, dengan foto produknya |
 | "produk rejuran ada foto apa saja?" | Lembar foto Rejuran yang tersimpan |
+| "buatkan foto produk Gouri untuk klinik" | ChatGPT membuat panggungnya, Claude menempelkan foto Gouri asli, lalu mengirim hasilnya |
 | "sisa jatah flow berapa?" | Sisa kredit dan jumlah klip yang masih bisa dibuat |
 | "hasil iklan minggu ini gimana?" | Biaya, jumlah chat, dan biaya per chat |
 | "berapa lama lagi?" | Jam selesai dan bagian yang tersisa |
@@ -57,7 +60,7 @@ Pilihan maskot: **1** Dokter Koreal, **2** Maskot tetesan, **3** Keduanya, **4**
 
 ## Pasang pertama kali
 
-Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, dan ruang kosong 15 GB.
+Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, aplikasi ChatGPT yang sudah login (untuk gambar), dan ruang kosong 15 GB.
 
 1. Ambil isinya dari GitHub. Repositori ini privat, jadi masuk dulu dengan akun yang punya akses.
 
@@ -180,6 +183,10 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Tambah foto produk | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"` |
 | Lihat klip Google Flow | `node alat/klip.mjs` |
 | Lihat sisa jatah Flow | `node alat/jatah.mjs` |
+| Cek ChatGPT tersambung | `node alat/studio.mjs cek` |
+| Minta gambar ke ChatGPT | `node alat/studio.mjs gambar NAMA "permintaan"` |
+| Tempel foto produk di panggung | `node alat/studio.mjs tempel NAMA PANGGUNG NAMA-FOTO 50 78 45` |
+| Isi studio | `node alat/studio.mjs daftar` |
 | Buat gambar iklan | `node alat/render.mjs data.json hasil/draf/NAMA.png` |
 | Periksa kalimat iklan | `node alat/klaim.mjs --iklan "kalimatnya"` |
 | Periksa kalimat untuk pembaca umum | `node alat/klaim.mjs --umum "kalimatnya"` |
@@ -192,6 +199,8 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Bot memakai aturan lama | Ketik `/clear` di Terminal bot |
 | Dashboard tidak menyala | Jalankan `PORT=4180 ./mulai.sh` |
 | Meta Ads tidak terbaca | Ketik `/mcp`, pilih `meta-ads`, lalu login ulang |
+| ChatGPT belum masuk | Buka aplikasi ChatGPT di Mac, lalu login |
+| Jatah ChatGPT habis | Tunggu sampai diperbarui. Sementara itu bot memakai foto yang sudah ada |
 | Token Telegram diganti | Jalankan `./sambung-telegram.sh` |
 | Video tanpa suara AI | Jalankan `./pasang.sh` lagi |
 | Mac tidur saat bekerja | Colokkan charger dan biarkan layarnya terbuka |
@@ -201,6 +210,7 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 - **Persetujuan:** naskah disetujui sebelum video dibuat, dan setiap materi disetujui sebelum tayang.
 - **Botox:** boleh di konten edukasi organik, tanpa merek dan tanpa ajakan membeli. Tidak pernah di iklan, termasuk dengan ejaan samaran.
 - **Foto bermerek:** hanya untuk materi klinik. Alatnya menolak di konten umum dan iklan.
+- **AI lain:** ChatGPT hanya menerima permintaan, foto acuan, dan aturan gaya di `studio/AGENTS.md`. Harga grosir, data pelanggan, dan token tidak dikirim.
 - **Klaim:** tanpa sebelum/sesudah, tanpa janji hasil, dan tanpa testimoni buatan.
 - **Tindakan suntik:** dilihat seorang dokter sebelum tayang.
 - **Anggaran iklan:** selama `config/batas.json` masih 0, iklan tidak bisa diaktifkan.
@@ -215,6 +225,7 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | `alat/` | Pembuat video, gambar, rencana, suara, dan pemeriksa klaim |
 | `skenario/` | Resep tiap video dan gambar |
 | `aset/` | Foto produk berlatar bening untuk desain dan video |
+| `studio/` | Aset dan analisis dari ChatGPT dan Google Flow. Aturan gayanya ikut ke GitHub, gambarnya hanya di laptop |
 | `klip/` | Klip wajah dari Google Flow |
 | `template/` | Tampilan rencana, gambar iklan, dan maskot |
 | `hasil/` | Hasil jadi. Berkas video hanya ada di laptop |
