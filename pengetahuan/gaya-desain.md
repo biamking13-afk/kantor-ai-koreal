@@ -64,7 +64,9 @@ Diminta pemilik 1 Jan 2027. Produk asli berdiri di meja batu atau kaca, bayangan
 Ini bukan podium: mejanya rata dan memenuhi lebar foto.
 
 ### Perintah ke ChatGPT
-Satu foto, satu subjek. Tidak pernah meminta poster, tulisan, atau kemasan.
+**Desain utuh:** `node alat/studio.mjs desain`. Beri teks tiap halaman, nada, dan acuan Pinterest, lalu biarkan ChatGPT menentukan gagasan, susunan, dan warnanya. Claude merapikan hasilnya, langkahnya di `CLAUDE.md`.
+
+**Foto bahan:** `node alat/studio.mjs gambar`. Satu foto, satu subjek, tanpa tulisan atau kemasan.
 ```
 Satu foto editorial potret 4:5.
 Subjek: [satu benda atau satu bagian wajah].
@@ -101,6 +103,7 @@ Diminta pemilik 1 Jan 2027: "looping learning setiap saya mau kamu buat sebuah c
 | Tanggal | Konten | Kata kunci | Yang dipelajari | Tanggapan pemilik |
 |---|---|---|---|---|
 | 1 Jan 2027 | 3 pertanyaan sebelum suntik | questions to ask before botox filler; medical aesthetics question answer | Tanya jawab: foto kulit sangat dekat dan hangat, pertanyaan di gelembung, jawaban di satu kartu putih. Halaman foto diselingi halaman polos. Daftar penuh ikon dalam satu halaman terlihat ramai | Versi krem dan marun ditolak: tidak sesuai guideline. Versi 3 memakai warna guideline, menunggu |
+| 1 Jan 2027 | Tim rumah atau tim klinik (30 Jan) | skincare this or that instagram carousel editorial design | Rancangan dari ChatGPT: orang berekspresi, kertas sobek, foto ditempel bertumpuk. Dirapikan: ikon dan garis dibuang karena menutupi foto, kertas tidak menutupi kepala. Contoh kertas sobek: `hasil/2027-01-30-tim-rumah-klinik/susun.py` | Menunggu |
 
 ### Riset harus pelan
 Permintaan pemilik 31 Des 2026: "jangan terlalu cepat karena bisa di deteksi bot".

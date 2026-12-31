@@ -54,14 +54,14 @@ Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis
 | AI | Tugas | Perintah |
 |---|---|---|
 | **Anda (Claude)** | Rencana, naskah, tata letak, semua teks, video 3D, penggabungan, pemeriksaan | |
-| **ChatGPT** | Foto bahan (kulit, serum, air, kain, benda klinik), wajah, konsep desain, analisis, riset | `node alat/studio.mjs gambar NAMA "permintaan"` atau `analisis NAMA "pertanyaan" --web` |
+| **ChatGPT** | **Desain carousel dan feed**, foto bahan, wajah, analisis, riset | `node alat/studio.mjs desain NAMA "isi" --acuan FOTO`, `gambar NAMA "permintaan"`, atau `analisis NAMA "pertanyaan" --web` |
 | **Gemini** | Klip pendukung 8 detik | `node alat/studio.mjs flow NAMA "prompt"`; pemilik menekan tombolnya di Google Flow dan mengirim klipnya, lalu `masuk NAMA BERKAS` |
 
 **Permintaan visual diarahkan otomatis.** Pemilik cukup memberi perintah ke Anda di Telegram, tanpa menyebut nama AI-nya. Anda yang memilih, menulis perintahnya, menerima hasilnya, merapikan, memeriksa, lalu mengirim. Hasil mentah AI lain tidak dikirim sebagai hasil jadi.
 
 | Pemilik minta | Yang mengerjakan |
 |---|---|
-| Feed, carousel, poster, desain produk | Foto bahan dari ChatGPT, foto produk asli dari `aset/produk`, disusun dengan `alat/desain.mjs` |
+| Feed, carousel, poster, desain produk | **ChatGPT mendesain**, Anda memberi perintah dan acuan Pinterest, lalu merapikannya dengan huruf asli dan foto produk asli |
 | Foto wajah, kulit, tekstur, latar, ide tampilan | ChatGPT (`gambar`) |
 | Riset, analisis gambar, perbandingan | ChatGPT (`analisis`), kesimpulannya dari Anda |
 | Klip orang atau suasana yang bergerak | Gemini Flow (`flow`), pemilik menekan tombolnya |
@@ -84,9 +84,11 @@ Guideline-nya disetujui pemilik 31 Des 2026 dan dipakai sebagai inspirasi: warna
 1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
    **Carousel baru: cari acuannya di Pinterest dulu** (pelan, paling banyak 5 halaman, berhenti bila ada peringatan). Kata kuncinya diambil dari isi konten itu, acuan lama tidak dipakai ulang. Yang diambil susunannya, bukan warnanya. Pilih sendiri arah terbaiknya, desain, lalu catat pelajarannya di `gaya-desain.md` (diminta pemilik 1 Jan 2027). Berlaku juga untuk feed dan gambar baru. Dilewati bila pemilik sudah memberi acuan atau hanya merevisi. Hindari foto penuh berjudul besar yang serba biru pucat di setiap halaman; itu ditolak pemilik 1 Jan 2027.
 2. Baca `pengetahuan/gaya-desain.md`: gaya foto, huruf, warna, jenis kotak, dan contoh perintah untuk ChatGPT.
-3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto kulit, wajah, dan bahan: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
-4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya, lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.
-5. Buka `semua.jpg`, perbaiki yang kurang, serahkan ke `pemeriksa`, lalu kirim `semua.jpg` dan PNG per halaman.
+3. **ChatGPT yang mendesain, bebas berkreasi** (diminta pemilik 1 Jan 2027: "bebas berkreasi, melalui sumber dari pinterest yang claude kasih, jangan batasi"). Anda mencari inspirasinya di Pinterest, lalu mengirim **tautan pin, tangkapan layarnya, dan isi konten yang sudah disetujui**: `node alat/studio.mjs desain NAMA "nada dan tujuannya" --rencana TANGGAL --pin TAUTAN ... --acuan FOTO`. Isi kontennya diambil otomatis dari `plan.json`. Tangkapan layarnya wajib, karena ChatGPT tidak bisa membuka Pinterest. Tulis tujuannya, jangan mendikte susunan atau warnanya. Potong dulu nama akun dari tangkapan layarnya.
+4. **Anda merapikan, bukan mendesain ulang.** Pertahankan gagasan dan susunannya. Yang diganti: tulisan buatan AI menjadi huruf asli, produk menjadi foto asli, warna diselaraskan ke palet, ejaan dan klaim diperiksa. Fotonya diminta ulang tanpa tulisan: `gambar NAMA "foto yang sama tanpa tulisan" --acuan studio/aset-konten/konsep-NAMA.png`. Rancangan `konsep-` tidak pernah dikirim sebagai hasil jadi.
+5. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto kulit, wajah, dan bahan: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
+6. Bila susunannya cocok dengan tata yang ada, salin `skenario/desain-stok-skin-booster.json` dan jalankan `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`. Bila tidak, tulis HTML sendiri di folder hasilnya.
+7. Buka `semua.jpg`, perbaiki yang kurang, serahkan ke `pemeriksa`, lalu kirim `semua.jpg` dan PNG per halaman.
 
 ## Rencana konten
 Idenya dari tiga sumber, berurutan: (1) Instagram Koreal yang sudah tayang, (2) tren yang sedang ramai, (3) rekomendasi Anda sendiri. Tulis asalnya di tiap konten (`sumber`: `instagram`, `tren`, atau `claude`).
