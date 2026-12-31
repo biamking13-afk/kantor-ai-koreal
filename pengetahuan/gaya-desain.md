@@ -1,6 +1,6 @@
 # Gaya desain Koreal
 
-**Disetujui pemilik 31 Des 2026** (guideline draf 3, `pengetahuan/guideline-feed-koreal.pdf`). Dipakai sebagai inspirasi: warnanya tetap, susunannya bebas. Dipakai untuk feed dan carousel; story tidak dibuat. Alatnya `alat/desain.mjs`, contohnya `skenario/desain-stok-skin-booster.json`.
+**Disetujui pemilik 31 Des 2026** (sekarang versi 4, `pengetahuan/guideline-feed-koreal.pdf`). Dipakai sebagai inspirasi: warnanya tetap, susunannya bebas. Dipakai untuk feed dan carousel; story tidak dibuat. Alatnya `alat/desain.mjs`, contohnya `skenario/desain-stok-skin-booster.json`.
 
 Produk Koreal difoto seperti majalah kecantikan: dekat, terang, dan nyata.
 
