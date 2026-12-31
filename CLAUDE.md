@@ -50,7 +50,7 @@ Pertanyaan ke pemilik lewat `reply`, bukan dialog pilihan (tidak muncul di Teleg
 1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
 2. Baca `pengetahuan/gaya-desain.md`: gaya Instagram Koreal, pola profesional dari Pinterest, dan asal gambar.
 3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto wajah: beri pemilik kata kunci Canva, atau prompt Gemini/ChatGPT yang ditulis khusus untuk konten itu, lalu tunggu kirimannya.
-4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya (tampilannya dikunci, jangan mengubah `template/desain.css`), lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.
+4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya (tampilannya masih sementara, lihat status di `gaya-desain.md`), lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.
 5. Buka `semua.jpg`, perbaiki yang kurang, serahkan ke `pemeriksa`, lalu kirim `semua.jpg` dan PNG per halaman.
 
 ## Rencana konten

@@ -2,7 +2,7 @@
 
 Dipakai untuk gambar, carousel, dan story. Baca bersama `brand.md`. Alatnya `alat/desain.mjs`.
 
-**Gaya ini dikunci 31 Des 2026.** Kata pemilik: "bersih, clean", "gaya-gayanya harus kayak yang ada di Pinterest", "jangan ganti lagi desainnya". Isi boleh berganti, tampilannya tidak. Contoh jadinya: `skenario/desain-stok-skin-booster.json`.
+**Belum disetujui (31 Des 2026).** Pemilik kurang suka tampilan ini: terlalu kosong, hanya produk di latar polos. Guideline penggantinya (font, mood board, tata letak) sedang menunggu persetujuan pemilik. Sampai disetujui, beri tahu pemilik bahwa gayanya masih sementara sebelum membuat desain. Yang tetap: "bersih, clean", seperti contoh Pinterest, dengan palet Instagram. Contoh jadinya: `skenario/desain-stok-skin-booster.json`.
 
 ## Gayanya
 - Latar putih yang berangsur ke warna pucat dari palet. Logo koreal kecil di tengah atas.
