@@ -1,69 +1,81 @@
 # Gaya desain Koreal
 
-Dipakai untuk gambar, carousel, dan story. Baca bersama `brand.md`. Alatnya `alat/desain.mjs`.
+**Disetujui pemilik 31 Des 2026** (guideline draf 3, `pengetahuan/guideline-feed-koreal.pdf`). Jangan diganti tanpa permintaan pemilik. Dipakai untuk feed dan carousel; story tidak dibuat. Alatnya `alat/desain.mjs`, contohnya `skenario/desain-stok-skin-booster.json`.
 
-**Belum disetujui (31 Des 2026).** Pemilik kurang suka tampilan ini: terlalu kosong, hanya produk di latar polos. Guideline penggantinya (font, mood board, tata letak) sedang menunggu persetujuan pemilik. Sampai disetujui, beri tahu pemilik bahwa gayanya masih sementara sebelum membuat desain. Yang tetap: "bersih, clean", seperti contoh Pinterest, dengan palet Instagram. Contoh jadinya: `skenario/desain-stok-skin-booster.json`.
+Produk Koreal difoto seperti majalah kecantikan: dekat, terang, dan nyata.
 
-## Gayanya
-- Latar putih yang berangsur ke warna pucat dari palet. Logo koreal kecil di tengah atas.
-- Judul serif tipis di tengah, satu bagian miring berwarna aksen (`*kata*`).
-- **Foto produk asli jadi pusat**, besar, berdiri di lantai pucat dengan bayangan lembut.
-- Banyak ruang kosong. Satu halaman satu gagasan: judul paling banyak 6 kata, keterangan satu kalimat.
-- Garis tipis, sudut membulat, tanpa blok warna pekat, tanpa hiasan.
+## Yang membuatnya tidak terlihat seperti AI
+- **Tekstur nyata.** Pori, garis bibir, dan rambut halus dibiarkan.
+- **Produk asli.** Kemasan selalu foto asli, dengan bayangan aslinya. Tidak pernah digambar AI.
+- **Satu arah cahaya.** Matahari dari kiri, bayangan tegas ke kanan.
+- **Benda yang masuk akal.** Nampan, kaca lab, kertas, air, kain. Tanpa podium, gapura, bola, kilau, atau bokeh.
 
-Dipelajari dari Pinterest (31 Des 2026: "aesthetic clinic instagram carousel design", "skincare instagram post design korean minimalist", "clean minimalist beauty product instagram feed design white blue") dan dari 273 postingan @koreal02. Tiru susunannya saja; jangan menyalin foto, logo, atau desain orang.
+**Pernah ditolak pemilik:** wajah AI yang sama berulang-ulang, produk kecil di latar kosong, panggung 3D, kartu biru pekat, dan "AI slop".
 
-**Pernah ditolak pemilik:** sampul memakai wajah AI Gemini yang sama terus-menerus ("jelek gitu tampilannya, nggak kayak produk"), judul di atas foto gelap, dan kartu biru pekat.
+## Huruf
+| Dipakai untuk | Huruf dan ukuran |
+|---|---|
+| Nama produk | Bodoni 72, 260 sampai 300 px |
+| Judul | Bodoni 72, 146 sampai 236 px, paling banyak dua baris, satu bagian `*miring*` |
+| Daftar | Plus Jakarta Sans, 46 px |
+| Sudut dan keterangan | Plus Jakarta Sans, 32 sampai 38 px |
 
-## Memilih halaman
+Ukuran dipilih otomatis. Bila judul ditolak karena terlalu panjang, pendekkan kalimatnya (satu sampai lima kata). Rata kiri, jarak tepi 72 px. Di sudut kiri "koreal", di kanan topiknya (`topik`).
+
+## Warna
+Putih `#f9fbfe` selalu paling banyak, lalu biru muda `#dfe8f3`, biru `#b4c3dc`, biru tua `#3a507e`, navy `#1e2c4c` untuk semua teks, dan mawar `#ecd3cc`. Warna lain hanya boleh datang dari kemasan produknya. Tersimpan di `palet.json` bagian `feed`; bagian `tema` di berkas itu untuk video.
+
+## Memilih kotak
 | Tata | Isi |
 |---|---|
-| `sampul` | Judul dan 1 sampai 3 foto produk, atau satu foto wajah penuh |
+| `sampul` | Nama produk atau judul, dengan 1 sampai 3 foto produk, atau satu foto |
 | `produk` | Satu produk dengan 2 atau 4 keterangan dari kemasannya |
+| `isi` | Isi kemasan di atas nampan. Hanya foto bertanda `nampan` di `aset/produk/daftar.json` |
+| `gambar` | Foto kulit atau bahan satu halaman penuh. Tanpa `judul` menjadi kotak jeda. Foto wajah: `"letak": "bawah", "teks": "putih"` |
+| `poin` | 2 sampai 4 langkah di atas kertas |
 | `banding` | Dua pilihan berdampingan |
-| `poin` | 2 sampai 4 langkah bernomor |
-| `gambar` | Gambar 3D kulit atau foto, dengan label garis tipis |
-| `kutipan` | Ulasan asli pembeli, nama disamarkan |
 | `angka` | Satu angka besar yang ada sumbernya |
-| `penutup` | Ajakan, dengan produk atau maskot |
+| `kutipan` | Ulasan asli pembeli, nama disamarkan |
+| `penutup` | Satu ajakan, dengan air, produk, atau maskot |
 
-Carousel 5 sampai 7 halaman: sampul, isi, penutup dengan satu ajakan.
-
-## Palet warna
-Diukur dari postingan @koreal02, disimpan di `palet.json`. Permintaan pemilik 31 Des 2026: pakai palet Instagram, dan warna tambahan **jangan terlalu kontras**.
-
-| Tema | Latar | Kartu | Aksen | Dipakai untuk |
-|---|---|---|---|---|
-| `biru` (utama) | `#ecf0f9` | `#dfe4f0` | `#3a507e` | hidrasi, skin booster, filler, Koreal umum |
-| `krem` | `#faf5ef` | `#efe5da` | `#7d5e33` | topik wajah umum, edukasi |
-| `emas` | `#f3ebe2` | `#e9dfd5` | `#7d5e33` | promo, akhir tahun |
-| `mawar` | `#f9f0ed` | `#f0dfda` | `#943437` | bibir, Rejuran |
-| `hijau`, tambahan | `#eff3ef` | `#e0e8e1` | `#44614f` | PDRN |
-| `ungu`, tambahan | `#f3f0f7` | `#e5e0ed` | `#5d5080` | exosome |
-
-- Tulisan selalu biru tua `#1e2c4c`, bukan hitam.
-- Merah dan biru terang hanya di logo.
-- Warna baru: tambahkan di `palet.json`, lalu jalankan alatnya. Warna pekat, latar gelap, atau tulisan yang sulit dibaca ditolak otomatis.
+**Carousel** 5 sampai 7 halaman: sampul, isi, penutup. Tiap halaman berdiri sendiri; foto tidak menyambung ke halaman sebelah.
+**Feed sembilan kotak:** tiap baris berisi satu produk, satu kulit atau bahan, dan satu kotak bebas. Produk berlatar putih disusun menyerong. Paling banyak satu kemasan gelap dan satu kotak jeda.
 
 ## Asal gambar
 | Kebutuhan | Cara |
 |---|---|
-| **Foto produk** | `aset/produk`: 117 foto berlatar bening dari 43 produk. Daftar: `node alat/produk.mjs rejuran`. Lihat gambarnya: `node alat/produk.mjs lembar hasil/draf/produk.jpg rejuran` |
-| Foto asli tanpa dipotong | `aset/produk/asli` (218 foto) |
-| Foto produk baru dari pemilik | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"`, lalu lihat hasil potongannya |
-| Kulit, lapisan, cairan | `"bank:lapisan@2"` (3D sendiri) |
-| **Foto wajah** | Utamakan foto dari Canva. Beri pemilik kata kunci pencariannya, pemilik mengirim PNG-nya ke Telegram |
-| Foto produk di panggung | Panggung kosong dari ChatGPT, lalu foto asli ditempel dengan `node alat/studio.mjs tempel`. Kemasan tidak pernah digambar AI. Hanya materi klinik |
-| Wajah dari ChatGPT | `node alat/studio.mjs gambar`. Promptnya **ditulis baru untuk tiap konten**, mengikuti topik, suasana, dan warna di rencana. Jangan memakai satu wajah berulang-ulang. Aturan gayanya di `studio/AGENTS.md` |
+| **Foto produk** | `node alat/produk.mjs rejuran` untuk nama fotonya. Lihat gambarnya: `node alat/produk.mjs lembar hasil/draf/produk.jpg rejuran` |
+| Foto produk baru dari pemilik | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"`, lalu lihat hasilnya |
+| **Bahan dasar** | `"foto:serum"`, `air`, `kertas`, `kain`, `cawan`, `jendela`, `nampan`. Untuk konten penting, minta foto baru ke ChatGPT supaya tidak berulang |
+| **Kulit dan wajah** | ChatGPT, `node alat/studio.mjs gambar`. Selalu orang baru di tiap konten |
+| Lapisan kulit | `"bank:lapisan@2"` (3D sendiri) |
+| Kiriman pemilik | Simpan di `hasil/FOLDER/aset/`, lalu pakai lewat `"gambar"` |
 
-Simpan kiriman pemilik di `hasil/FOLDER/aset/`, lalu pakai lewat `"gambar"`. Wajah tidak boleh tertutup judul; atur dengan `fokus`.
+**Foto bermerek hanya untuk materi klinik** (`"sasaran": "klinik"`). Foto yang memperlihatkan nomor lot atau tanggal ditolak otomatis. Atur potongan foto dengan `fokus` dan `zoom`; mata, hidung, dan bibir tidak tertutup judul.
 
-**Foto bermerek hanya untuk materi klinik** (`"sasaran": "klinik"`). Alatnya menolak foto produk di konten umum dan iklan, sama seperti aturan menulis mereknya. Untuk konten umum pakai gambar 3D, maskot, atau foto wajah.
-Foto `blister` memperlihatkan nomor lot dan tanggal kedaluwarsa. Jangan dipakai di sampul.
+### Perintah ke ChatGPT
+Satu foto, satu subjek. Tidak pernah meminta poster, tulisan, atau kemasan.
+```
+Satu foto editorial potret 4:5.
+Subjek: [satu benda atau satu bagian wajah].
+Jarak: [sangat dekat / dari atas / sejajar mata].
+Cahaya: matahari pagi dari kiri, bayangan tegas ke kanan, putih kebiruan.
+Bahan: tekstur asli terlihat, ada ketidaksempurnaan kecil.
+Ruang kosong: [atas / bawah] untuk judul.
+Tanpa tulisan, logo, kemasan, podium, gapura, bola, kilau, atau bokeh.
+```
 
-### Menulis prompt gambar
-Sebut lima hal: siapa atau apa, sedang apa (sesuai topik kontennya), suasana, warna temanya, dan ruang kosong untuk judul. Contoh untuk konten "Takut jarum?":
-`Editorial beauty photo of an adult Indonesian woman in her thirties sitting in a bright clinic waiting chair, one hand resting on her cheek, slightly nervous smile, looking to the side. Soft window light, pale powder blue and warm white palette, low contrast, natural skin texture. Vertical 4:5, large empty space at the top for a headline. No text, no logo, no watermark.`
+## Bahasa
+Sapaan "Anda", suara penjual produk untuk dokter dan klinik. Tanpa "lu" atau "gue", tanpa janji hasil, tanpa kalimat seolah Koreal adalah klinik.
+
+## Cek sebelum dikirim
+- [ ] Produknya foto asli dan labelnya terbaca benar
+- [ ] Nomor lot tidak terlihat
+- [ ] Putih masih paling banyak, cahaya dari kiri
+- [ ] Teks terbaca di layar ponsel
+- [ ] Wajahnya belum pernah dipakai
+- [ ] Sapaannya "Anda" dan klaimnya sudah diperiksa
+- [ ] Izin edar produknya sudah dipastikan pemilik
 
 ## Riset Pinterest harus pelan
 Permintaan pemilik 31 Des 2026: "jangan terlalu cepat karena bisa di deteksi bot".

@@ -1,58 +1,76 @@
 {
-  "ukuran": "feed",
   "sasaran": "klinik",
-  "tema": "biru",
+  "topik": "Stok klinik",
   "halaman": [
     {
       "tata": "sampul",
-      "kecil": "Untuk klinik",
-      "judul": "Pasien nanya skin booster, *stoknya siap?*",
-      "produk": [
-        "curenex-kotak",
-        "curenex-vial",
-        "kiara-reju-kotak"
-      ]
-    },
-    {
-      "tata": "sampul",
-      "judul": "Kurang sedikit? *Beli ecer*",
-      "sub": "Untuk menambah stok yang hampir habis.",
+      "topik": "Skin booster",
+      "judul": "Curenex",
       "produk": "curenex-vial"
     },
     {
+      "tata": "gambar",
+      "judul": "Skin booster *bukan* filler",
+      "gambar": "foto:serum",
+      "fokus": "50% 100%",
+      "zoom": 116
+    },
+    {
+      "tata": "isi",
+      "judul": "Satu kotak, *lima vial*",
+      "produk": "curenex-isi"
+    },
+    {
+      "tata": "banding",
+      "judul": "Ecer *atau* grosir",
+      "kiri": {
+        "judul": "Ecer",
+        "produk": "curenex-vial",
+        "poin": [
+          "Menambah stok yang kurang",
+          "Bisa satu produk"
+        ]
+      },
+      "kanan": {
+        "judul": "Grosir",
+        "produk": "curenex-kotak",
+        "poin": [
+          "Stok beberapa minggu",
+          "Satu kali kirim"
+        ]
+      }
+    },
+    {
       "tata": "sampul",
-      "judul": "Kebutuhan rutin? *Ambil grosir*",
-      "sub": "Satu pesanan untuk stok beberapa minggu.",
+      "judul": "Stok untuk *klinik Anda*",
       "produk": [
-        "gouri-kotak",
         "curenex-kotak",
-        "ami-eyes-kotak"
+        "gouri-kotak",
+        "juvelook-kotak"
       ]
     },
     {
       "tata": "poin",
-      "judul": "Cara *pesan*",
+      "topik": "Cara pesan",
+      "judul": "Pesan *tiga langkah*",
       "poin": [
         [
-          "Chat tim Koreal",
-          "Lewat WhatsApp"
+          "Chat nama klinik Anda"
         ],
         [
-          "Sebut produk dan jumlahnya",
-          "Ecer atau grosir"
+          "Pilih produk dan jumlahnya"
         ],
         [
-          "Terima harga dan ongkirnya",
-          "Kirim ke seluruh Indonesia"
+          "Terima harga dan ongkirnya"
         ]
       ]
     },
     {
       "tata": "penutup",
-      "judul": "Mau cek stok *sekarang?*",
-      "sub": "0821 8723 754",
-      "ajakan": "Chat WhatsApp",
-      "produk": "asce-plus-vial-dua"
+      "topik": "WhatsApp",
+      "judul": "Minta *katalog*",
+      "sub": "Untuk dokter dan klinik kecantikan",
+      "ajakan": "0821 8723 754"
     }
   ]
 }

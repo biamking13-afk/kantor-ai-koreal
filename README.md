@@ -14,7 +14,7 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | Naskah dan caption | Judul, isi, deskripsi, hashtag, dan ajakan |
 | Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
 | Video manusia AI | Klip wajah dari Google Flow digabung dengan adegan 3D dan foto produk |
-| Desain carousel dan story | Bersih, foto produk asli jadi pusat, warna palet Instagram Koreal |
+| Desain feed dan carousel | Foto produk asli, foto bahan dari ChatGPT, judul Bodoni, putih kebiruan |
 | Gambar dari ChatGPT | Panggung, wajah, latar, dan tekstur, diperintah langsung oleh Claude. Kemasan selalu foto asli |
 | Analisis dari ChatGPT | Pendapat kedua dan riset web, disimpan di `studio/aset-analisis` |
 | Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
@@ -133,7 +133,7 @@ brew upgrade node ffmpeg bun
 | Kata yang ditolak | `config/kata-terlarang.json` |
 | Batas anggaran iklan | `config/batas.json` |
 | Tampilan rencana | `template/plan.css` |
-| Warna desain | `pengetahuan/palet.json` |
+| Warna desain | `"feed"` di `pengetahuan/palet.json` |
 | Aturan gaya desain | `pengetahuan/gaya-desain.md` |
 
 Paling mudah lewat Telegram: "mulai sekarang judulnya jangan lebih dari 8 kata". Setelah mengubah berkas sendiri, jalankan ujinya:

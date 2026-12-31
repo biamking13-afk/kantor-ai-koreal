@@ -21,7 +21,7 @@ Baca sebelum membuat konten apa pun. Kalau berkas lain berbeda soal gaya, durasi
 - Blender untuk manusia, kulit, dan gerakan mengoleskan. Three.js untuk proses produk: cairan, molekul, kamera.
 
 ## Desain gambar
-Bersih seperti contoh Pinterest, foto produk asli jadi pusat, warna palet Instagram, tidak kontras. Tampilan pertama kurang disukai; guideline baru menunggu persetujuan pemilik (31 Des 2026). Statusnya di `gaya-desain.md`.
+Gaya feed disetujui 31 Des 2026: foto nyata seperti majalah kecantikan, putih kebiruan, produk asli, judul Bodoni besar. Tidak suka tampilan "AI slop", podium dengan gapura dan bola, serta gaya yang berganti-ganti. Bahasanya sopan, memakai "Anda". Aturannya di `gaya-desain.md`.
 
 ## Dua gaya video
 | | Manusia AI | Animasi |

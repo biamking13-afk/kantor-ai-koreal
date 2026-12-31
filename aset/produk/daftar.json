@@ -3,169 +3,392 @@
   "produk": "AMI Eyes",
   "bentuk": "tegak",
   "lebar": 332,
-  "tinggi": 901
+  "tinggi": 901,
+  "asli": "ami-eyes/ami-eyes-2.webp",
+  "letak": [
+   0.3575,
+   0.1442,
+   0.275,
+   0.75
+  ],
+  "rasio": 1.0
  },
  "ami-eyes-kotak": {
   "produk": "AMI Eyes",
   "bentuk": "tegak",
   "lebar": 292,
-  "tinggi": 774
+  "tinggi": 774,
+  "asli": "ami-eyes/ami-eyes-1.webp",
+  "letak": [
+   0.3692,
+   0.205,
+   0.2425,
+   0.645
+  ],
+  "rasio": 1.0
  },
  "asce-plus-kotak": {
   "produk": "ASCE Plus",
   "bentuk": "rebah",
   "lebar": 564,
-  "tinggi": 452
+  "tinggi": 452,
+  "asli": "asce-plus/asce-plus-3.webp",
+  "letak": [
+   0.3147,
+   0.3987,
+   0.3747,
+   0.3007
+  ],
+  "rasio": 1.0
  },
  "asce-plus-vial-dua": {
   "produk": "ASCE Plus",
   "bentuk": "vial",
   "lebar": 845,
-  "tinggi": 771
+  "tinggi": 771,
+  "asli": "asce-plus/asce-plus-1.webp",
+  "letak": [
+   0.2147,
+   0.248,
+   0.562,
+   0.514
+  ],
+  "rasio": 1.0
  },
  "cindela-set-ampul": {
   "produk": "Cindela Set",
   "bentuk": "vial",
   "lebar": 116,
-  "tinggi": 533
+  "tinggi": 533,
+  "asli": "cindela-set/cindela-set-2.webp",
+  "letak": [
+   0.4206,
+   0.1549,
+   0.1497,
+   0.6927
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "cindela-set-ampul-baris": {
   "produk": "Cindela Set",
   "bentuk": "rebah",
   "lebar": 623,
-  "tinggi": 253
+  "tinggi": 253,
+  "asli": "cindela-set/cindela-set-1.webp",
+  "letak": [
+   0.1354,
+   0.362,
+   0.8099,
+   0.3268
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "cindela-set-kotak": {
   "produk": "Cindela Set",
   "bentuk": "rebah",
   "lebar": 603,
-  "tinggi": 339
+  "tinggi": 339,
+  "asli": "cindela-set/cindela-set-4.webp",
+  "letak": [
+   0.189,
+   0.354,
+   0.602,
+   0.337
+  ],
+  "rasio": 1.0
  },
  "cindela-set-set": {
   "produk": "Cindela Set",
   "bentuk": "rebah",
   "lebar": 878,
-  "tinggi": 694
+  "tinggi": 694,
+  "nampan": true
  },
  "curenex-isi": {
   "produk": "Curenex",
   "bentuk": "rebah",
   "lebar": 1200,
-  "tinggi": 811
+  "tinggi": 811,
+  "putar": 13,
+  "nampan": true
  },
  "curenex-kotak": {
   "produk": "Curenex",
   "bentuk": "tegak",
   "lebar": 435,
-  "tinggi": 1158
+  "tinggi": 1158,
+  "asli": "curenex/curenex-1.webp",
+  "letak": [
+   0.3555,
+   0.1387,
+   0.2832,
+   0.7539
+  ],
+  "rasio": 1.0
  },
  "curenex-vial": {
   "produk": "Curenex",
   "bentuk": "vial",
   "lebar": 591,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "curenex/curenex-3.webp",
+  "letak": [
+   0.3633,
+   0.2363,
+   0.2637,
+   0.5352
+  ],
+  "rasio": 1.0
  },
  "dermalax-biru-blister": {
   "produk": "Dermalax (biru)",
   "bentuk": "tegak",
   "lebar": 433,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "dermalax-biru/dermalax-biru-3.webp",
+  "letak": [
+   0.346,
+   0.078,
+   0.314,
+   0.8733
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-biru-isi": {
   "produk": "Dermalax (biru)",
   "bentuk": "tegak",
   "lebar": 445,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "dermalax-biru/dermalax-biru-2.webp",
+  "letak": [
+   0.344,
+   0.08,
+   0.316,
+   0.8553
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-biru-kotak": {
   "produk": "Dermalax (biru)",
   "bentuk": "tegak",
   "lebar": 370,
-  "tinggi": 962
+  "tinggi": 962,
+  "asli": "dermalax-biru/dermalax-biru-1.webp",
+  "letak": [
+   0.3693,
+   0.2087,
+   0.246,
+   0.6407
+  ],
+  "rasio": 1.0
  },
  "dermalax-oren-blister": {
   "produk": "Dermalax (oren)",
   "bentuk": "tegak",
   "lebar": 247,
-  "tinggi": 682
+  "tinggi": 682,
+  "asli": "dermalax-oren/dermalax-oren-3.webp",
+  "letak": [
+   0.3424,
+   0.069,
+   0.319,
+   0.8854
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-oren-isi": {
   "produk": "Dermalax (oren)",
   "bentuk": "tegak",
   "lebar": 440,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "dermalax-oren/dermalax-oren-2.webp",
+  "letak": [
+   0.334,
+   0.0547,
+   0.33,
+   0.9027
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-oren-kotak": {
   "produk": "Dermalax (oren)",
   "bentuk": "tegak",
   "lebar": 364,
-  "tinggi": 935
+  "tinggi": 935,
+  "asli": "dermalax-oren/dermalax-oren-1.webp",
+  "letak": [
+   0.3733,
+   0.2187,
+   0.242,
+   0.6233
+  ],
+  "rasio": 1.0
  },
  "dermalax-ungu-blister": {
   "produk": "Dermalax (ungu)",
   "bentuk": "tegak",
   "lebar": 464,
-  "tinggi": 641
+  "tinggi": 641,
+  "asli": "dermalax-ungu/dermalax-ungu-3.webp",
+  "letak": [
+   0.1992,
+   0.0964,
+   0.6029,
+   0.8333
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-ungu-isi": {
   "produk": "Dermalax (ungu)",
   "bentuk": "tegak",
   "lebar": 873,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "dermalax-ungu/dermalax-ungu-2.webp",
+  "letak": [
+   0.2107,
+   0.1073,
+   0.588,
+   0.8087
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "dermalax-ungu-kotak": {
   "produk": "Dermalax (ungu)",
   "bentuk": "tegak",
   "lebar": 402,
-  "tinggi": 956
+  "tinggi": 956,
+  "asli": "dermalax-ungu/dermalax-ungu-1.webp",
+  "letak": [
+   0.3533,
+   0.2107,
+   0.268,
+   0.6367
+  ],
+  "rasio": 1.0
  },
  "elasty-d-isi": {
   "produk": "Elasty D",
   "bentuk": "tegak",
   "lebar": 620,
-  "tinggi": 715
+  "tinggi": 715,
+  "asli": "elasty-d/elasty-d-5.webp",
+  "letak": [
+   0.191,
+   0.164,
+   0.62,
+   0.715
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "elasty-d-kotak": {
   "produk": "Elasty D",
   "bentuk": "tegak",
   "lebar": 266,
-  "tinggi": 615
+  "tinggi": 615,
+  "asli": "elasty-d/elasty-d-6.webp",
+  "letak": [
+   0.364,
+   0.217,
+   0.265,
+   0.613
+  ],
+  "rasio": 1.0
  },
  "elasty-f-isi": {
   "produk": "Elasty F",
   "bentuk": "tegak",
   "lebar": 620,
-  "tinggi": 747
+  "tinggi": 747,
+  "asli": "elasty-f/elasty-f-3.webp",
+  "letak": [
+   0.191,
+   0.164,
+   0.62,
+   0.746
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "elasty-f-kotak": {
   "produk": "Elasty F",
   "bentuk": "tegak",
   "lebar": 268,
-  "tinggi": 614
+  "tinggi": 614,
+  "asli": "elasty-f/elasty-f-6.webp",
+  "letak": [
+   0.364,
+   0.221,
+   0.267,
+   0.613
+  ],
+  "rasio": 1.0
  },
  "elasty-g-isi": {
   "produk": "Elasty G",
   "bentuk": "tegak",
   "lebar": 636,
-  "tinggi": 737
+  "tinggi": 737,
+  "asli": "elasty-g/elasty-g-3.webp",
+  "letak": [
+   0.186,
+   0.184,
+   0.634,
+   0.736
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "elasty-g-kotak": {
   "produk": "Elasty G",
   "bentuk": "tegak",
   "lebar": 264,
-  "tinggi": 617
+  "tinggi": 617,
+  "asli": "elasty-g/elasty-g-6.webp",
+  "letak": [
+   0.365,
+   0.215,
+   0.264,
+   0.615
+  ],
+  "rasio": 1.0
  },
  "gouri-isi": {
   "produk": "Gouri",
   "bentuk": "tegak",
   "lebar": 320,
-  "tinggi": 873
+  "tinggi": 873,
+  "asli": "gouri/gouri-2.webp",
+  "letak": [
+   0.3675,
+   0.1325,
+   0.265,
+   0.7267
+  ],
+  "rasio": 1.0,
+  "nampan": true
  },
  "gouri-kotak": {
   "produk": "Gouri",
   "bentuk": "tegak",
   "lebar": 287,
-  "tinggi": 765
+  "tinggi": 765,
+  "asli": "gouri/gouri-1.webp",
+  "letak": [
+   0.3692,
+   0.2033,
+   0.2383,
+   0.6367
+  ],
+  "rasio": 1.0
  },
  "guthione-vial": {
   "produk": "Guthione",
@@ -177,19 +400,44 @@
   "produk": "Hyaron",
   "bentuk": "tegak",
   "lebar": 905,
-  "tinggi": 1133
+  "tinggi": 1133,
+  "asli": "hyaron/hyaron-3.webp",
+  "letak": [
+   0.125,
+   0.0375,
+   0.7542,
+   0.9433
+  ],
+  "rasio": 1.0,
+  "nampan": true
  },
  "hyaron-kotak": {
   "produk": "Hyaron",
   "bentuk": "rebah",
   "lebar": 838,
-  "tinggi": 540
+  "tinggi": 540,
+  "asli": "hyaron/hyaron-1.webp",
+  "letak": [
+   0.1642,
+   0.2992,
+   0.6975,
+   0.4492
+  ],
+  "rasio": 1.0
  },
  "hyaron-kotak-miring": {
   "produk": "Hyaron",
   "bentuk": "rebah",
   "lebar": 931,
-  "tinggi": 501
+  "tinggi": 501,
+  "asli": "hyaron/hyaron-2.webp",
+  "letak": [
+   0.1308,
+   0.2313,
+   0.775,
+   0.6238
+  ],
+  "rasio": 1.5
  },
  "hyaron-syringe": {
   "produk": "Hyaron",
@@ -201,37 +449,86 @@
   "produk": "Innotox",
   "bentuk": "tegak",
   "lebar": 402,
-  "tinggi": 580
+  "tinggi": 580,
+  "asli": "innotox/innotox-1.webp",
+  "letak": [
+   0.3283,
+   0.2692,
+   0.3342,
+   0.4825
+  ],
+  "rasio": 1.0
  },
  "innotox-set": {
   "produk": "Innotox",
   "bentuk": "tegak",
   "lebar": 278,
-  "tinggi": 284
+  "tinggi": 284,
+  "asli": "innotox/innotox-3.jpg",
+  "letak": [
+   0.186,
+   0.1814,
+   0.6419,
+   0.6605
+  ],
+  "rasio": 1.0
  },
  "innotox-vial": {
   "produk": "Innotox",
   "bentuk": "vial",
   "lebar": 306,
-  "tinggi": 622
+  "tinggi": 622,
+  "asli": "innotox/innotox-2.webp",
+  "letak": [
+   0.3692,
+   0.2717,
+   0.2542,
+   0.5175
+  ],
+  "rasio": 1.0
  },
  "juvelook-kotak": {
   "produk": "Juvelook",
   "bentuk": "tegak",
   "lebar": 373,
-  "tinggi": 637
+  "tinggi": 637,
+  "asli": "juvelook/juvelook-1.webp",
+  "letak": [
+   0.3633,
+   0.2947,
+   0.248,
+   0.424
+  ],
+  "rasio": 1.0
  },
  "juvelook-vial": {
   "produk": "Juvelook",
   "bentuk": "vial",
   "lebar": 434,
-  "tinggi": 965
+  "tinggi": 965,
+  "asli": "juvelook/juvelook-2.webp",
+  "letak": [
+   0.3533,
+   0.1833,
+   0.2893,
+   0.6427
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "kabelline-kotak": {
   "produk": "Kabelline",
   "bentuk": "rebah",
   "lebar": 1200,
-  "tinggi": 600
+  "tinggi": 600,
+  "asli": "kabelline/kabelline-4.jpeg",
+  "letak": [
+   0.1368,
+   0.3165,
+   0.7225,
+   0.3613
+  ],
+  "rasio": 1.0
  },
  "kabelline-vial": {
   "produk": "Kabelline",
@@ -249,67 +546,157 @@
   "produk": "Kiara Reju",
   "bentuk": "tegak",
   "lebar": 1200,
-  "tinggi": 1053
+  "tinggi": 1053,
+  "asli": "kiara-reju/kiara-reju-2.webp",
+  "letak": [
+   0.09,
+   0.1467,
+   0.8433,
+   0.74
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "kiara-reju-kotak": {
   "produk": "Kiara Reju",
   "bentuk": "tegak",
   "lebar": 470,
-  "tinggi": 1000
+  "tinggi": 1000,
+  "asli": "kiara-reju/kiara-reju-1.webp",
+  "letak": [
+   0.338,
+   0.1973,
+   0.3127,
+   0.666
+  ],
+  "rasio": 1.0
  },
  "linetox-kotak": {
   "produk": "Linetox",
   "bentuk": "tegak",
   "lebar": 385,
-  "tinggi": 559
+  "tinggi": 559,
+  "asli": "linetox/linetox-2.webp",
+  "letak": [
+   0.3183,
+   0.2992,
+   0.32,
+   0.4642
+  ],
+  "rasio": 1.0
  },
  "linetox-vial": {
   "produk": "Linetox",
   "bentuk": "vial",
   "lebar": 299,
-  "tinggi": 669
+  "tinggi": 669,
+  "asli": "linetox/linetox-3.webp",
+  "letak": [
+   0.3692,
+   0.2308,
+   0.2483,
+   0.5567
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "lipolab-body-kotak": {
   "produk": "Lipolab Body",
   "bentuk": "rebah",
   "lebar": 755,
-  "tinggi": 442
+  "tinggi": 442,
+  "asli": "lipolab-body/lipolab-body-1.webp",
+  "letak": [
+   0.1875,
+   0.43,
+   0.6292,
+   0.3667
+  ],
+  "rasio": 1.0
  },
  "lipolab-body-set": {
   "produk": "Lipolab Body",
   "bentuk": "rebah",
   "lebar": 1173,
-  "tinggi": 644
+  "tinggi": 644,
+  "asli": "lipolab-body/lipolab-body-5.png",
+  "letak": [
+   0.0957,
+   0.3459,
+   0.8183,
+   0.4493
+  ],
+  "rasio": 1.0
  },
  "lipolab-body-vial": {
   "produk": "Lipolab Body",
   "bentuk": "vial",
   "lebar": 122,
-  "tinggi": 323
+  "tinggi": 323,
+  "asli": "lipolab-body/lipolab-body-3.webp",
+  "letak": [
+   0.4167,
+   0.3346,
+   0.1576,
+   0.4193
+  ],
+  "rasio": 1.0
  },
  "lipolab-v-line-isi": {
   "produk": "Lipolab V Line",
   "bentuk": "tegak",
   "lebar": 1115,
-  "tinggi": 1065
+  "tinggi": 1065,
+  "asli": "lipolab-v-line/lipolab-v-line-2.webp",
+  "letak": [
+   0.0342,
+   0.0725,
+   0.9267,
+   0.8867
+  ],
+  "rasio": 1.0
  },
  "lipolab-v-line-kotak": {
   "produk": "Lipolab V Line",
   "bentuk": "rebah",
   "lebar": 690,
-  "tinggi": 409
+  "tinggi": 409,
+  "asli": "lipolab-v-line/lipolab-v-line-1.webp",
+  "letak": [
+   0.2108,
+   0.4183,
+   0.5733,
+   0.3392
+  ],
+  "rasio": 1.0
  },
  "lipolab-v-line-set": {
   "produk": "Lipolab V Line",
   "bentuk": "rebah",
   "lebar": 447,
-  "tinggi": 266
+  "tinggi": 266,
+  "asli": "lipolab-v-line/lipolab-v-line-5.jpeg",
+  "letak": [
+   0.1011,
+   0.3014,
+   0.8051,
+   0.4783
+  ],
+  "rasio": 1.0
  },
  "lipolab-v-line-vial": {
   "produk": "Lipolab V Line",
   "bentuk": "vial",
   "lebar": 300,
-  "tinggi": 800
+  "tinggi": 800,
+  "asli": "lipolab-v-line/lipolab-v-line-7.png",
+  "letak": [
+   0.352,
+   0.105,
+   0.298,
+   0.799
+  ],
+  "rasio": 1.0
  },
  "liporah-s-isi": {
   "produk": "Liporah S",
@@ -321,7 +708,15 @@
   "produk": "Liporah S",
   "bentuk": "vial",
   "lebar": 213,
-  "tinggi": 555
+  "tinggi": 555,
+  "asli": "liporah-s/liporah-s-7.jpg",
+  "letak": [
+   0.3217,
+   0.0383,
+   0.3533,
+   0.9233
+  ],
+  "rasio": 1.0
  },
  "liporah-v-di-tangan": {
   "produk": "Liporah V",
@@ -339,13 +734,29 @@
   "produk": "Liporah V",
   "bentuk": "vial",
   "lebar": 196,
-  "tinggi": 678
+  "tinggi": 678,
+  "asli": "liporah-v/liporah-v-4.jpg",
+  "letak": [
+   0.4023,
+   0.2334,
+   0.1914,
+   0.6611
+  ],
+  "rasio": 1.0
  },
  "liporase-kotak": {
   "produk": "Liporase",
   "bentuk": "rebah",
   "lebar": 1200,
-  "tinggi": 731
+  "tinggi": 731,
+  "asli": "liporase/liporase-7.png",
+  "letak": [
+   0.1836,
+   0.3243,
+   0.619,
+   0.377
+  ],
+  "rasio": 1.0
  },
  "liporase-vial": {
   "produk": "Liporase",
@@ -357,25 +768,58 @@
   "produk": "Lipovela",
   "bentuk": "rebah",
   "lebar": 652,
-  "tinggi": 312
+  "tinggi": 312,
+  "asli": "lipovela/lipovela-2.jpeg",
+  "letak": [
+   0.1227,
+   0.4201,
+   0.7546,
+   0.3588
+  ],
+  "rasio": 1.0
  },
  "lipovela-vial": {
   "produk": "Lipovela",
   "bentuk": "vial",
   "lebar": 146,
-  "tinggi": 389
+  "tinggi": 389,
+  "asli": "lipovela/lipovela-4.jpeg",
+  "letak": [
+   0.356,
+   0.116,
+   0.288,
+   0.774
+  ],
+  "rasio": 1.0
  },
  "lipstar-isi": {
   "produk": "Lipstar",
   "bentuk": "tegak",
   "lebar": 442,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "lipstar/lipstar-9.webp",
+  "letak": [
+   0.3555,
+   0.1035,
+   0.3008,
+   0.8164
+  ],
+  "rasio": 1.0,
+  "nampan": true
  },
  "lipstar-kotak": {
   "produk": "Lipstar",
   "bentuk": "tegak",
   "lebar": 242,
-  "tinggi": 652
+  "tinggi": 652,
+  "asli": "lipstar/lipstar-12.png",
+  "letak": [
+   0.3667,
+   0.1389,
+   0.2678,
+   0.7222
+  ],
+  "rasio": 1.0
  },
  "lipstar-pita": {
   "produk": "Lipstar",
@@ -387,109 +831,257 @@
   "produk": "Lipstar",
   "bentuk": "tegak",
   "lebar": 460,
-  "tinggi": 530
+  "tinggi": 530,
+  "asli": "lipstar/lipstar-13.jpeg",
+  "letak": [
+   0.1687,
+   0.113,
+   0.6913,
+   0.7582
+  ],
+  "rasio": 0.9499
  },
  "liztox-kotak-100": {
   "produk": "Liztox",
   "bentuk": "tegak",
   "lebar": 516,
-  "tinggi": 759
+  "tinggi": 759,
+  "asli": "liztox/liztox-3.webp",
+  "letak": [
+   0.319,
+   0.2539,
+   0.3353,
+   0.4941
+  ],
+  "rasio": 1.0
  },
  "liztox-kotak-200": {
   "produk": "Liztox",
   "bentuk": "tegak",
   "lebar": 516,
-  "tinggi": 750
+  "tinggi": 750,
+  "asli": "liztox/liztox-4.webp",
+  "letak": [
+   0.3301,
+   0.252,
+   0.3359,
+   0.4883
+  ],
+  "rasio": 1.0
  },
  "liztox-set-100": {
   "produk": "Liztox",
   "bentuk": "tegak",
   "lebar": 507,
-  "tinggi": 530
+  "tinggi": 530,
+  "asli": "liztox/liztox-7.png",
+  "letak": [
+   0.184,
+   0.1352,
+   0.632,
+   0.6621
+  ],
+  "rasio": 1.0
  },
  "liztox-vial-100": {
   "produk": "Liztox",
   "bentuk": "vial",
   "lebar": 420,
-  "tinggi": 951
+  "tinggi": 951,
+  "asli": "liztox/liztox-2.webp",
+  "letak": [
+   0.3535,
+   0.1992,
+   0.2734,
+   0.6191
+  ],
+  "rasio": 1.0
  },
  "liztox-vial-200": {
   "produk": "Liztox",
   "bentuk": "vial",
   "lebar": 414,
-  "tinggi": 918
+  "tinggi": 918,
+  "asli": "liztox/liztox-5.webp",
+  "letak": [
+   0.3574,
+   0.1992,
+   0.2695,
+   0.5977
+  ],
+  "rasio": 1.0
  },
  "nabota-kotak-100": {
   "produk": "Nabota",
   "bentuk": "tegak",
   "lebar": 428,
-  "tinggi": 655
+  "tinggi": 655,
+  "asli": "nabota/nabota-5.webp",
+  "letak": [
+   0.3108,
+   0.2383,
+   0.355,
+   0.5442
+  ],
+  "rasio": 1.0
  },
  "nabota-kotak-150": {
   "produk": "Nabota",
   "bentuk": "tegak",
   "lebar": 346,
-  "tinggi": 525
+  "tinggi": 525,
+  "asli": "nabota/nabota-8.webp",
+  "letak": [
+   0.322,
+   0.264,
+   0.346,
+   0.523
+  ],
+  "rasio": 1.0
  },
  "nabota-kotak-200": {
   "produk": "Nabota",
   "bentuk": "tegak",
   "lebar": 428,
-  "tinggi": 662
+  "tinggi": 662,
+  "asli": "nabota/nabota-9.webp",
+  "letak": [
+   0.3108,
+   0.2425,
+   0.355,
+   0.5492
+  ],
+  "rasio": 1.0
  },
  "nabota-vial-100": {
   "produk": "Nabota",
   "bentuk": "vial",
   "lebar": 336,
-  "tinggi": 690
+  "tinggi": 690,
+  "asli": "nabota/nabota-6.webp",
+  "letak": [
+   0.3492,
+   0.2675,
+   0.2775,
+   0.5742
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "nabota-vial-150": {
   "produk": "Nabota",
   "bentuk": "vial",
   "lebar": 249,
-  "tinggi": 522
+  "tinggi": 522,
+  "asli": "nabota/nabota-7.webp",
+  "letak": [
+   0.365,
+   0.273,
+   0.248,
+   0.522
+  ],
+  "rasio": 1.0
  },
  "nabota-vial-200": {
   "produk": "Nabota",
   "bentuk": "vial",
   "lebar": 313,
-  "tinggi": 643
+  "tinggi": 643,
+  "asli": "nabota/nabota-10.webp",
+  "letak": [
+   0.3575,
+   0.25,
+   0.26,
+   0.535
+  ],
+  "rasio": 1.0
  },
  "neuramis-deep-isi": {
   "produk": "Neuramis Deep",
   "bentuk": "tegak",
   "lebar": 337,
-  "tinggi": 840
+  "tinggi": 840,
+  "asli": "neuramis-deep/neuramis-deep-2.webp",
+  "letak": [
+   0.3517,
+   0.1625,
+   0.2792,
+   0.6992
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "neuramis-deep-kotak": {
   "produk": "Neuramis Deep",
   "bentuk": "tegak",
   "lebar": 350,
-  "tinggi": 817
+  "tinggi": 817,
+  "asli": "neuramis-deep/neuramis-deep-1.webp",
+  "letak": [
+   0.3558,
+   0.18,
+   0.2908,
+   0.6792
+  ],
+  "rasio": 1.0
  },
  "neuramis-lidocaine-isi": {
   "produk": "Neuramis Lidocaine",
   "bentuk": "tegak",
   "lebar": 353,
-  "tinggi": 842
+  "tinggi": 842,
+  "asli": "neuramis-lidocaine/neuramis-lidocaine-2.webp",
+  "letak": [
+   0.3517,
+   0.15,
+   0.2925,
+   0.7017
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "neuramis-lidocaine-kotak": {
   "produk": "Neuramis Lidocaine",
   "bentuk": "tegak",
   "lebar": 343,
-  "tinggi": 836
+  "tinggi": 836,
+  "asli": "neuramis-lidocaine/neuramis-lidocaine-1.webp",
+  "letak": [
+   0.3558,
+   0.165,
+   0.285,
+   0.6942
+  ],
+  "rasio": 1.0
  },
  "neuramis-volume-isi": {
   "produk": "Neuramis Volume",
   "bentuk": "tegak",
   "lebar": 355,
-  "tinggi": 852
+  "tinggi": 852,
+  "asli": "neuramis-volume/neuramis-volume-2.webp",
+  "letak": [
+   0.3533,
+   0.1583,
+   0.295,
+   0.7092
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "neuramis-volume-kotak": {
   "produk": "Neuramis Volume",
   "bentuk": "tegak",
   "lebar": 338,
-  "tinggi": 833
+  "tinggi": 833,
+  "asli": "neuramis-volume/neuramis-volume-1.webp",
+  "letak": [
+   0.3533,
+   0.16,
+   0.2817,
+   0.6933
+  ],
+  "rasio": 1.0
  },
  "onetox-kotak": {
   "produk": "OneTox",
@@ -501,7 +1093,15 @@
   "produk": "OneTox",
   "bentuk": "vial",
   "lebar": 441,
-  "tinggi": 939
+  "tinggi": 939,
+  "asli": "onetox/onetox-2.jpg",
+  "letak": [
+   0.3242,
+   0.1133,
+   0.3675,
+   0.7808
+  ],
+  "rasio": 1.0
  },
  "pine-bottle-set": {
   "produk": "Pine Bottle",
@@ -513,79 +1113,186 @@
   "produk": "Power Coltra",
   "bentuk": "tegak",
   "lebar": 323,
-  "tinggi": 587
+  "tinggi": 587,
+  "asli": "power-coltra/power-coltra-1.webp",
+  "letak": [
+   0.3847,
+   0.3147,
+   0.2147,
+   0.3907
+  ],
+  "rasio": 1.0
  },
  "power-coltra-vial": {
   "produk": "Power Coltra",
   "bentuk": "vial",
   "lebar": 250,
-  "tinggi": 539
+  "tinggi": 539,
+  "asli": "power-coltra/power-coltra-2.webp",
+  "letak": [
+   0.3385,
+   0.1589,
+   0.3229,
+   0.7005
+  ],
+  "rasio": 1.0
  },
  "re-n-tox-kotak-100": {
   "produk": "Re N Tox",
   "bentuk": "tegak",
   "lebar": 537,
-  "tinggi": 749
+  "tinggi": 749,
+  "asli": "re-n-tox/re-n-tox-9.webp",
+  "letak": [
+   0.3167,
+   0.2793,
+   0.3553,
+   0.498
+  ],
+  "rasio": 1.0
  },
  "re-n-tox-kotak-200": {
   "produk": "Re N Tox",
   "bentuk": "tegak",
   "lebar": 514,
-  "tinggi": 728
+  "tinggi": 728,
+  "asli": "re-n-tox/re-n-tox-11.webp",
+  "letak": [
+   0.322,
+   0.2853,
+   0.342,
+   0.4833
+  ],
+  "rasio": 1.0
  },
  "re-n-tox-set-200": {
   "produk": "Re N Tox",
   "bentuk": "tegak",
   "lebar": 370,
-  "tinggi": 382
+  "tinggi": 382,
+  "asli": "re-n-tox/re-n-tox-4.jpg",
+  "letak": [
+   0.195,
+   0.1883,
+   0.615,
+   0.6333
+  ],
+  "rasio": 1.0
  },
  "re-n-tox-vial-100": {
   "produk": "Re N Tox",
   "bentuk": "vial",
   "lebar": 358,
-  "tinggi": 794
+  "tinggi": 794,
+  "asli": "re-n-tox/re-n-tox-7.webp",
+  "letak": [
+   0.3787,
+   0.25,
+   0.2387,
+   0.5293
+  ],
+  "rasio": 1.0
  },
  "re-n-tox-vial-200": {
   "produk": "Re N Tox",
   "bentuk": "vial",
   "lebar": 185,
-  "tinggi": 410
+  "tinggi": 410,
+  "asli": "re-n-tox/re-n-tox-13.webp",
+  "letak": [
+   0.3737,
+   0.25,
+   0.2396,
+   0.5326
+  ],
+  "rasio": 1.0
  },
  "rejuran-hb-plus-blister": {
   "produk": "Rejuran HB+",
   "bentuk": "tegak",
   "lebar": 420,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "rejuran-hb-plus/rejuran-hb-plus-3.webp",
+  "letak": [
+   0.3493,
+   0.082,
+   0.3033,
+   0.8673
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "rejuran-hb-plus-isi": {
   "produk": "Rejuran HB+",
   "bentuk": "tegak",
   "lebar": 423,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "rejuran-hb-plus/rejuran-hb-plus-2.webp",
+  "letak": [
+   0.34,
+   0.0687,
+   0.3087,
+   0.8767
+  ],
+  "rasio": 1.0,
+  "nampan": true
  },
  "rejuran-hb-plus-kotak": {
   "produk": "Rejuran HB+",
   "bentuk": "rebah",
   "lebar": 971,
-  "tinggi": 470
+  "tinggi": 470,
+  "asli": "rejuran-hb-plus/rejuran-hb-plus-1.webp",
+  "letak": [
+   0.178,
+   0.3753,
+   0.646,
+   0.312
+  ],
+  "rasio": 1.0
  },
  "rejuran-healer-blister": {
   "produk": "Rejuran Healer",
   "bentuk": "tegak",
   "lebar": 462,
-  "tinggi": 688
+  "tinggi": 688,
+  "asli": "rejuran-healer/rejuran-healer-6.webp",
+  "letak": [
+   0.2031,
+   0.0807,
+   0.6016,
+   0.8932
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "rejuran-healer-isi": {
   "produk": "Rejuran Healer",
   "bentuk": "tegak",
   "lebar": 441,
-  "tinggi": 657
+  "tinggi": 657,
+  "asli": "rejuran-healer/rejuran-healer-5.webp",
+  "letak": [
+   0.2148,
+   0.1016,
+   0.5742,
+   0.8555
+  ],
+  "rasio": 1.0
  },
  "rejuran-healer-kotak": {
   "produk": "Rejuran Healer",
   "bentuk": "rebah",
   "lebar": 1141,
-  "tinggi": 555
+  "tinggi": 555,
+  "asli": "rejuran-healer/rejuran-healer-1.webp",
+  "letak": [
+   0.1193,
+   0.342,
+   0.7593,
+   0.3687
+  ],
+  "rasio": 1.0
  },
  "rejuran-healer-kotak-terbuka": {
   "produk": "Rejuran Healer",
@@ -597,43 +1304,94 @@
   "produk": "Rejuran Healer",
   "bentuk": "tegak",
   "lebar": 655,
-  "tinggi": 768
+  "tinggi": 768,
+  "lot": true
  },
  "rejuran-i-blister": {
   "produk": "Rejuran i",
   "bentuk": "tegak",
   "lebar": 234,
-  "tinggi": 679
+  "tinggi": 679,
+  "asli": "rejuran-i/rejuran-i-3.webp",
+  "letak": [
+   0.3438,
+   0.0729,
+   0.3047,
+   0.8815
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "rejuran-i-isi": {
   "produk": "Rejuran i",
   "bentuk": "tegak",
   "lebar": 486,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "rejuran-i/rejuran-i-2.webp",
+  "letak": [
+   0.3473,
+   0.09,
+   0.342,
+   0.8453
+  ],
+  "rasio": 1.0
  },
  "rejuran-i-kotak": {
   "produk": "Rejuran i",
   "bentuk": "rebah",
   "lebar": 991,
-  "tinggi": 443
+  "tinggi": 443,
+  "asli": "rejuran-i/rejuran-i-1.webp",
+  "letak": [
+   0.158,
+   0.3753,
+   0.6607,
+   0.2947
+  ],
+  "rasio": 1.0
  },
  "rejuran-s-blister": {
   "produk": "Rejuran S",
   "bentuk": "tegak",
   "lebar": 229,
-  "tinggi": 655
+  "tinggi": 655,
+  "asli": "rejuran-s/rejuran-s-2.webp",
+  "letak": [
+   0.3464,
+   0.0885,
+   0.2956,
+   0.8503
+  ],
+  "rasio": 1.0,
+  "lot": true
  },
  "rejuran-s-isi": {
   "produk": "Rejuran S",
   "bentuk": "tegak",
   "lebar": 500,
-  "tinggi": 1200
+  "tinggi": 1200,
+  "asli": "rejuran-s/rejuran-s-1.webp",
+  "letak": [
+   0.346,
+   0.082,
+   0.3533,
+   0.8493
+  ],
+  "rasio": 1.0
  },
  "rejuran-s-kotak": {
   "produk": "Rejuran S",
   "bentuk": "rebah",
   "lebar": 989,
-  "tinggi": 455
+  "tinggi": 455,
+  "asli": "rejuran-s/rejuran-s-4.webp",
+  "letak": [
+   0.168,
+   0.3793,
+   0.658,
+   0.302
+  ],
+  "rasio": 1.0
  },
  "rosetox-set": {
   "produk": "Rosetox",
@@ -645,19 +1403,43 @@
   "produk": "Super V Line",
   "bentuk": "tegak",
   "lebar": 384,
-  "tinggi": 818
+  "tinggi": 818,
+  "asli": "super-v-line/super-v-line-1.webp",
+  "letak": [
+   0.3553,
+   0.242,
+   0.256,
+   0.5453
+  ],
+  "rasio": 1.0
  },
  "super-v-line-set": {
   "produk": "Super V Line",
   "bentuk": "rebah",
   "lebar": 718,
-  "tinggi": 423
+  "tinggi": 423,
+  "asli": "super-v-line/super-v-line-5.jpg",
+  "letak": [
+   0.0407,
+   0.1635,
+   0.9122,
+   0.8023
+  ],
+  "rasio": 1.4943
  },
  "super-v-line-vial": {
   "produk": "Super V Line",
   "bentuk": "vial",
   "lebar": 158,
-  "tinggi": 421
+  "tinggi": 421,
+  "asli": "super-v-line/super-v-line-6.jpeg",
+  "letak": [
+   0.3574,
+   0.1083,
+   0.2852,
+   0.7563
+  ],
+  "rasio": 1.0
  },
  "vitamin-c-kotak": {
   "produk": "Vitamin C Injection (Daehan Nupharm)",
@@ -675,30 +1457,70 @@
   "produk": "Wondertox",
   "bentuk": "tegak",
   "lebar": 520,
-  "tinggi": 579
+  "tinggi": 579,
+  "asli": "wondertox/wondertox-1.png",
+  "letak": [
+   0.0873,
+   0.0624,
+   0.8238,
+   0.8813
+  ],
+  "rasio": 0.9589
  },
  "wondertox-set-200": {
   "produk": "Wondertox",
   "bentuk": "rebah",
   "lebar": 500,
-  "tinggi": 424
+  "tinggi": 424,
+  "asli": "wondertox/wondertox-3.png",
+  "letak": [
+   0.2112,
+   0.2326,
+   0.6225,
+   0.5642
+  ],
+  "rasio": 1.0695
  },
  "yellow-shot-kotak": {
   "produk": "Yellow Shot",
   "bentuk": "tegak",
   "lebar": 192,
-  "tinggi": 329
+  "tinggi": 329,
+  "asli": "yellow-shot/yellow-shot-4.webp",
+  "letak": [
+   0.3021,
+   0.1917,
+   0.4,
+   0.6813
+  ],
+  "rasio": 1.0
  },
  "yellow-shot-set": {
   "produk": "Yellow Shot",
   "bentuk": "tegak",
   "lebar": 771,
-  "tinggi": 743
+  "tinggi": 743,
+  "asli": "yellow-shot/yellow-shot-7.png",
+  "letak": [
+   0.1287,
+   0.1639,
+   0.713,
+   0.688
+  ],
+  "rasio": 1.0
  },
  "yellow-shot-vial": {
   "produk": "Yellow Shot",
   "bentuk": "vial",
   "lebar": 105,
-  "tinggi": 272
+  "tinggi": 272,
+  "asli": "yellow-shot/yellow-shot-5.webp",
+  "letak": [
+   0.4,
+   0.2604,
+   0.2167,
+   0.5646
+  ],
+  "rasio": 1.0
  }
 }
