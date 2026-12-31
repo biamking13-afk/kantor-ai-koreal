@@ -1,0 +1,8 @@
+{ "isi": [
+  { "id": "K-1", "tanggal": "2027-01-04", "jam": "", "status": "draf", "kanal": "reels", "judul": "3 hal yang dicek sebelum pilih supplier" },
+  { "id": "K-2", "tanggal": "2027-01-05", "jam": "", "status": "draf", "kanal": "story", "judul": "Tanya: produk apa yang sering kosong?" },
+  { "id": "K-3", "tanggal": "2027-01-06", "jam": "", "status": "draf", "kanal": "reels", "judul": "Ada apa di bawah kulit?" },
+  { "id": "K-4", "tanggal": "2027-01-07", "jam": "", "status": "draf", "kanal": "story", "judul": "Proses packing pesanan" },
+  { "id": "K-5", "tanggal": "2027-01-08", "jam": "", "status": "draf", "kanal": "reels", "judul": "Kenapa keaslian produk penting" },
+  { "id": "K-6", "tanggal": "2027-01-09", "jam": "", "status": "draf", "kanal": "story", "judul": "Jawaban pertanyaan hari Selasa" }
+] }
