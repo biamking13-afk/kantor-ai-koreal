@@ -92,20 +92,6 @@ Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, a
 
 3. Sambungkan Claude, Telegram, dan Meta Ads. Langkahnya ada di [BACA-DULU.md](BACA-DULU.md) bagian 2. Dilakukan sekali untuk tiap laptop.
 
-## Pindah ke laptop lain
-
-Isi kantor, foto produk, gaya desain, dan rencana konten ikut dari GitHub. Yang berikut **tidak ikut**, supaya rahasia tidak tersebar, jadi disambungkan lagi di laptop baru:
-
-| Yang tidak ikut | Yang dilakukan di laptop baru |
-|---|---|
-| Token bot Telegram | Diisi sendiri lewat `./sambung-telegram.sh` |
-| Login Claude dan Meta Ads | Masuk lagi, langkahnya di [BACA-DULU.md](BACA-DULU.md) |
-| Login ChatGPT | Pasang aplikasi ChatGPT di Mac, lalu masuk dengan akun yang berlangganan |
-| Suara AI | Diunduh otomatis oleh `./pasang.sh` |
-| Video mentah dan foto buatan ChatGPT | Bila perlu, salin sendiri folder `hasil/` dan `studio/aset-konten/` |
-
-Matikan bot di laptop lama dulu (`/exit`). Satu bot Telegram hanya bisa menyala di satu laptop.
-
 ## Upgrade
 
 ### Mengambil versi terbaru
@@ -168,7 +154,17 @@ git log --oneline
 - **Lewat GitHub:** ikuti [Pasang pertama kali](#pasang-pertama-kali) di laptop baru.
 - **Lewat ZIP:** jalankan `./kemas.sh`, pindahkan ZIP-nya, lalu jalankan `./pasang.sh`. Pilih cara ini bila video di folder `hasil/` juga harus ikut.
 
-Token, login, dan riwayat chat tidak ikut pindah. Satu bot Telegram hanya untuk satu laptop pada satu waktu.
+Token, login, dan riwayat chat tidak ikut pindah, supaya rahasia tidak tersebar:
+
+| Yang tidak ikut | Yang dilakukan di laptop baru |
+|---|---|
+| Token bot Telegram | Diisi sendiri lewat `./sambung-telegram.sh` |
+| Login Claude dan Meta Ads | Masuk lagi, langkahnya di [BACA-DULU.md](BACA-DULU.md) |
+| Login ChatGPT | Pasang aplikasi ChatGPT di Mac, lalu masuk dengan akun yang berlangganan |
+| Suara AI | Diunduh otomatis oleh `./pasang.sh` |
+| Video mentah dan foto buatan ChatGPT | Bila perlu, salin sendiri folder `hasil/` dan `studio/aset-konten/` |
+
+Matikan bot di laptop lama dulu (`/exit`). Satu bot Telegram hanya bisa menyala di satu laptop.
 
 ## Membuat video di GitHub
 
