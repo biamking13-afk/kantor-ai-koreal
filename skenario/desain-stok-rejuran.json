@@ -1,0 +1,14 @@
+{
+  "sasaran": "klinik",
+  "topik": "Stok klinik",
+  "halaman": [
+    { "tata": "sampul", "topik": "Skin booster", "judul": "Rejuran *HB+*", "produk": "rejuran-hb-plus-kotak" },
+    { "tata": "gambar", "judul": "Pasien tanya, *stok siap?*", "gambar": "studio/aset-konten/stok-tetes-kaca.png" },
+    { "tata": "isi", "topik": "Rejuran HB+", "judul": "Isi *kotak*", "produk": "rejuran-hb-plus-isi" },
+    { "tata": "banding", "judul": "Ecer *atau* grosir",
+      "kiri": { "judul": "Ecer", "produk": "rejuran-hb-plus-kotak", "poin": ["Menambah stok yang kurang"] },
+      "kanan": { "judul": "Grosir", "produk": "rejuran-hb-plus-kotak", "poin": ["Untuk kebutuhan rutin"] } },
+    { "tata": "poin", "topik": "Tiga langkah", "judul": "Cara *pesan*", "poin": [["Chat nama klinik Anda"], ["Sebut produk dan jumlahnya"], ["Terima harga dan ongkirnya"]] },
+    { "tata": "penutup", "topik": "WhatsApp", "judul": "Minta *katalog*", "sub": "Untuk dokter dan klinik kecantikan", "ajakan": "0821 8723 754" }
+  ]
+}

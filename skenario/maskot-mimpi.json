@@ -1,10 +1,10 @@
 {
   "maskot": "keduanya",
   "adegan": [
-    { "pakai": "orang", "judul": "Mimpi lu punya|kulit orang Korea?", "ucap": "Mimpi lu punya kulit kayak orang Korea?" },
+    { "pakai": "orang", "judul": "Mimpi punya|kulit orang Korea?", "ucap": "Mimpi punya kulit kayak orang Korea?" },
     { "pakai": "tetes", "ucap": "Woi, bangun dulu! Pelembapnya aja belum dipakai." },
     { "pakai": "resap", "ucap": "Nah, begini. Aku masuk lewat sela lapisan tanduk." },
-    { "pakai": "ikat", "ucap": "Terus aku pegang airnya, supaya kulit lu tidak gampang kering." },
+    { "pakai": "ikat", "ucap": "Terus aku pegang airnya, supaya kulit Anda tidak gampang kering." },
     { "pakai": "penutup", "ucap": "Kulit bagus itu kebiasaan, bukan mimpi semalam." }
   ]
 }

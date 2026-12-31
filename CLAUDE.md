@@ -9,6 +9,8 @@ Sebelum membuat konten atau iklan, baca sekaligus dalam satu langkah: `pengetahu
 - Pertanyaan ringan (status, jadwal, isi berkas): jawab sendiri, tanpa agen dan tanpa membaca semua pengetahuan.
 - Berkas yang sudah dibaca di sesi ini tidak dibaca ulang, kecuali isinya berubah.
 - Pekerjaan yang tidak saling menunggu (misalnya visual dan audio) dijalankan bersamaan. `pemeriksa` tetap berjalan setelah semuanya selesai dan tidak boleh dilewati.
+- Semua perintah dijalankan dari folder utama kantor ini. Jangan memakai `cd` ke folder lain, karena perintah sesudahnya ikut salah folder.
+- Izin edar: pemilik menyatakan pada 1 Jan 2027 bahwa izinnya ada dan sah, nomornya menyusul. Jangan menahan pembuatan materi klinik dan jangan menanyakannya di tiap konten. Nomor tidak dikarang, dan tulisan "berizin" atau "BPOM" tidak dipasang sebelum nomornya terisi di `produk.json`.
 
 ## Alur konten
 Diminta pemilik 31 Des 2026. Urutannya tetap; tahap yang sudah dijawab pemilik dilewati.

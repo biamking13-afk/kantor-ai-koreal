@@ -20,6 +20,7 @@ perlu "Claude Code" 'command -v claude' 'npm install -g @anthropic-ai/claude-cod
 perlu "Bun" 'command -v bun' 'brew install bun'
 perlu "Suara AI" "[ -x alat/suara/env/bin/python ] && [ -s alat/suara/model/onnx/vector_estimator.onnx ]" "./alat/suara/pasang-suara.sh"
 perlu "Meta Ads CLI resmi" 'command -v meta' 'command -v uv >/dev/null || brew install uv; uv tool install --python 3.12 meta-ads'
+[ -x "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex" ] && echo "✓ Aplikasi ChatGPT (pembuat foto)" || echo "! Aplikasi ChatGPT belum ada. Pasang dari https://chatgpt.com/download lalu login, supaya foto bahan bisa dibuat. Tanpa ini, desain tetap jalan memakai foto yang sudah ada"
 SISA=$(df -g . | awk 'NR==2{print $4}'); [ "$SISA" -ge 15 ] && echo "✓ Disk kosong ${SISA} GB" || echo "! Disk tinggal ${SISA} GB, kosongkan dulu"
 echo; echo "Uji pengaman:"; node alat/uji.mjs
 [ $CEK = 1 ] && { echo; echo "Belum ada: $KURANG"; exit 0; }

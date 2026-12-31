@@ -7,7 +7,7 @@
   "Orang korea ga ngelakuin cuci muka doang buat muka nya cerah, tapi lu harus suntik dan bla bla"
  ],
  "sasaran": {
-  "umum": "Orang yang ingin merawat kulit wajah dan suka topik kecantikan. Sapaan \"lu\", santai, seperti teman. Hanya untuk organik.",
+  "umum": "Orang yang ingin merawat kulit wajah dan suka topik kecantikan. Sapaan \"Anda\" yang hangat dan santai, tanpa \"lu\" atau \"gue\" (keputusan pemilik 31 Des 2026). Hanya untuk organik.",
   "klinik": "Dokter, pemilik klinik, bagian pengadaan. Sapaan \"Dok\" atau \"Anda\". Dipakai untuk sales, bukti, dan semua iklan."
  },
  "pola": [
@@ -56,7 +56,7 @@
    "contoh": [
     "Urutan skincare malam biar ga bingung",
     "Sunscreen segini baru cukup buat muka",
-    "3 pertanyaan sebelum lu perawatan suntik"
+    "3 pertanyaan sebelum Anda perawatan suntik"
    ],
    "isi": "Satu gambar yang layak disimpan: urutan, takaran, atau pagi lawan malam.",
    "bukti_instagram": "Rutinitas pagi dan malam 4x, takaran 3x. Reel tersemat \"Rumus skincare\" 10 juta tayangan."
@@ -78,11 +78,11 @@
    "id": "bicara",
    "nama": "Kalau kulit bisa ngomong",
    "sasaran": "umum",
-   "rumus": "Kalau [bagian wajah] lu bisa ngomong, dia bakal bilang ini",
+   "rumus": "Kalau [bagian wajah] Anda bisa ngomong, dia bakal bilang ini",
    "contoh": [
-    "Kalau kulit lu bisa ngomong, dia bakal bilang ini",
-    "Kalau bibir lu bisa ngomong, dia udah protes",
-    "Kalau dahi lu bisa ngomong, dia bakal minta istirahat"
+    "Kalau kulit Anda bisa ngomong, dia bakal bilang ini",
+    "Kalau bibir Anda bisa ngomong, dia udah protes",
+    "Kalau dahi Anda bisa ngomong, dia bakal minta istirahat"
    ],
    "isi": "Maskot menjadi suara kulitnya. Lucu dulu, satu pesan di akhir.",
    "bukti_instagram": "Bentuknya terlihat di hasil pencarian \"kulit wajah\"; tayangannya tidak terbaca, jadi masih dugaan."
@@ -125,10 +125,10 @@
    "id": "mimpi",
    "nama": "Mimpi lawan kenyataan",
    "sasaran": "umum",
-   "rumus": "Mimpi lu [keinginan]? Bangun dulu",
+   "rumus": "Mimpi [keinginan]? Bangun dulu",
    "contoh": [
-    "Mimpi lu punya kulit orang Korea? Bangun dulu",
-    "Mimpi lu bangun tidur langsung kinclong?"
+    "Mimpi punya kulit orang Korea? Bangun dulu",
+    "Mimpi bangun tidur langsung kinclong?"
    ],
    "isi": "Maskot tetesan membangunkan penonton, lalu dokter menunjukkan yang sebenarnya perlu dilakukan."
   },
@@ -136,10 +136,10 @@
    "id": "naksir",
    "nama": "Janji lucu",
    "sasaran": "umum",
-   "rumus": "[orang] bisa naksir lu kalau lu rajin [kebiasaan]",
+   "rumus": "[orang] bisa naksir kalau Anda rajin [kebiasaan]",
    "contoh": [
-    "Orang Korea bisa naksir lu kalau lu rajin lakuin ini",
-    "Gebetan bisa nengok kalau lu rajin lakuin ini"
+    "Orang Korea bisa naksir kalau Anda rajin lakuin ini",
+    "Gebetan bisa nengok kalau Anda rajin lakuin ini"
    ],
    "isi": "Bercanda dulu, lalu jawabannya kebiasaan yang benar, misalnya sunscreen. Jangan dibuat serius seolah hasilnya pasti."
   },
@@ -172,7 +172,7 @@
    "rumus": "[waktu atau tempat]. [kejadian]",
    "contoh": [
     "Sabtu, 16.55. Stok klinik habis",
-    "Drakor di dalam kulit lu: episode 1"
+    "Drakor di dalam kulit Anda: episode 1"
    ],
    "isi": "Dua tokoh, satu masalah, satu kejutan di akhir. Maskot sebagai pemainnya."
   },
@@ -194,7 +194,7 @@
    "rumus": "Bukan kata kami. Ini [bukti asli]",
    "contoh": [
     "Bukan kata kami. Ini kata pembeli",
-    "Sebelum sampai ke klinik langganan lu, begini jalannya"
+    "Sebelum sampai ke klinik langganan Anda, begini jalannya"
    ],
    "isi": "Hanya bukti asli: ulasan, rekaman packing, data. Nama disamarkan."
   }
@@ -205,7 +205,7 @@
   "Riset diulang tiap bulan lewat skill ig-viral: baca beberapa akun, bandingkan dengan nilai tengah akunnya sendiri.",
   "Hook maksimal 62 huruf, langsung ke keinginan penonton, tanpa salam pembuka.",
   "Untuk penonton umum: kalimat pertama yang diucapkan sama dengan judul di layar, dan wajah penuh sudah terlihat di detik pertama. Reel dengan wajah berhasil 3 dari 5, bergaya poster 2 dari 15.",
-  "Organik saja: hook yang menyebut kondisi kulit atau memakai \"lu\". Meta menolak iklan yang menyebut atau menyiratkan kondisi penontonnya, contohnya \"Ready to upgrade your skin to look younger?\".",
+  "Organik saja: hook yang menyebut kondisi kulit penontonnya. Meta menolak iklan yang menyebut atau menyiratkan kondisi penontonnya, contohnya \"Ready to upgrade your skin to look younger?\".",
   "Hasil diganti kebiasaan atau pengetahuan: tidak ada janji kulit berubah, tidak ada batas waktu, tidak ada before/after.",
   "Tindakan suntik tidak pernah disebut keharusan. Kalimat aman: \"Ada yang memilih ke klinik. Perlu atau tidaknya, dokter yang menentukan.\"",
   "Konten umum tidak menyebut merek produk suntik. Kata \"botox\" boleh untuk edukasi dan hanya organik: tanpa merek, tanpa ajakan membeli, tidak di-boost. Merek hanya untuk konten klinik yang izin edarnya sudah dicek.",

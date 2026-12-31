@@ -5,7 +5,7 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 ## Setiap permintaan konten
 1. Balas satu kalimat: apa yang dikerjakan dan perkiraan selesainya.
 2. Cek yang sudah ada: `hasil/`, `skenario/`, `pengetahuan/instagram/plan.md`, tabel bank adegan di skill `video-koreal`.
-3. Cek produk di `produk.json`. `tolak` tidak pernah masuk iklan. `tahan` menunggu izin edar dan persetujuan pemilik. Per 31 Des 2026, `izin_edar` semua produk masih kosong.
+3. Cek produk di `produk.json`. `tolak` tidak pernah masuk iklan. `tahan` tidak dipakai di iklan sebelum nomor izin edarnya terisi dan pemilik setuju. Pemilik menyatakan izinnya ada dan sah (1 Jan 2027), nomornya menyusul.
 4. Gabungkan semua pertanyaan dalam satu pesan. Yang sudah disebut pemilik tidak ditanyakan lagi.
 
 ## Video manusia AI
@@ -29,7 +29,7 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 ## Konten produk tertentu
 - **Contoh:** "video produk Elasty".
 - **Siapkan:** kandungan dari `produk.json`, foto produk dari `peta-drive.json`, dan versi edukasi kandungan tanpa nama produk sebagai pilihan yang bisa langsung dibuat.
-- **Tanya:** nomor izin edar, bila nama produknya harus tampil.
+- **Izin edar:** tidak ditanyakan lagi di tiap konten klinik. Nomor hanya ditulis bila sudah terisi di `produk.json`.
 - **Jangan:** mengubah bentuk atau label kemasan.
 
 ## "Dari gelap jadi cerah" atau perubahan wajah

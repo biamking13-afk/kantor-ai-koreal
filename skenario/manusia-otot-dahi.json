@@ -2,8 +2,8 @@
   "sasaran": "umum",
   "maskot": "tanpa",
   "adegan": [
-    { "pakai": "otot-dahi", "ucap": "Kaget? Otot dahi yang narik alis lu ke atas." },
+    { "pakai": "otot-dahi", "ucap": "Kaget? Otot dahi yang narik alis Anda ke atas." },
     { "pakai": "otot-mata", "ucap": "Kedip? Otot yang melingkari mata yang nutup." },
-    { "pakai": "akhir", "ucap": "Jadi, otot mana yang paling sering lu pakai?" }
+    { "pakai": "akhir", "ucap": "Jadi, otot mana yang paling sering Anda pakai?" }
   ]
 }

@@ -26,7 +26,7 @@ export function cekRencana({ plan, pilar, hook, data }) {
     if (k.jenis !== 'story') { if (!k.deskripsi) s('deskripsi kosong'); if (!(k.tagar?.length >= 1 && k.tagar.length <= 5) || k.tagar.some(t => !/^[a-z0-9]+$/.test(t))) s('hashtag 1 sampai 5, huruf kecil tanpa spasi') }
     // yang dibaca umum diperiksa seketat iklan; kata "botox" biasa boleh untuk edukasi, tanpa merek dan tanpa jualan
     const T = [k.judul, k.isi, k.deskripsi, k.cta, (k.tagar ?? []).join(' ')].join('\n'), c = k.sasaran === 'umum' ? periksaUmum(T) : periksa(T, { iklan: false }); if (!c.lolos) s('klaim: ' + c.tolak.join('; ')); if (c.peringatan.length) ingat.push(`${k.tanggal}: ${c.peringatan.join('; ')}`)
-    if (k.sasaran === 'klinik' && /(^|[^a-z])(lu|gue|gw)([^a-z]|$)/i.test([k.judul, k.deskripsi].join(' '))) s('konten klinik memakai "Dok" atau "Anda", bukan "lu"'); if (k.status === 'siap' && !(k.berkas && existsSync(join(AKAR, k.berkas)))) s('status siap, tetapi berkasnya tidak ada')
+    if (/(^|[^a-z])(lu|elu|gue|gw)([^a-z]|$)/i.test([k.judul, k.isi, k.deskripsi, k.cta].join(' '))) s('sapaannya "Anda", bukan "lu" atau "gue"'); if (k.status === 'siap' && !(k.berkas && existsSync(join(AKAR, k.berkas)))) s('status siap, tetapi berkasnya tidak ada')
   }
   feed.forEach((k, i) => { if (i && feed[i - 1].pilar === k.pilar) salah.push(`${k.tanggal}: pilar ${k.pilar} berurutan dengan konten feed sebelumnya`) })
   const h = hitung(data, pilar), n = id => feed.filter(k => k.pilar === id).length; for (const b of bagi(h.hasil, feed.length)) if (Math.abs(n(b.id) - b.slot) > 1) ingat.push(`${b.nama}: ${n(b.id)} konten, saran dari data ${b.slot}`)
