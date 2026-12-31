@@ -1,0 +1,12 @@
+# rahasia dan status sesi
+.env
+data/
+.claude/settings.local.json
+# diunduh ulang oleh alat/suara/pasang-suara.sh
+alat/suara/env/
+alat/suara/model/
+# hasil besar tetap di laptop
+hasil/draf/
+hasil/**/*.mp4
+__pycache__/
+.DS_Store

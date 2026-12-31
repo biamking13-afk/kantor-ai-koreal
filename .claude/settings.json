@@ -1,0 +1,117 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(node alat/klaim.mjs *)",
+      "Bash(node alat/render.mjs *)",
+      "Bash(node alat/animasi-kulit.mjs *)",
+      "Bash(node alat/video3d.mjs *)",
+      "Bash(python3 .claude/skills/ig-reel/hookscore.py *)",
+      "Bash(python3 .claude/skills/ig-reel/beats.py *)",
+      "Bash(python3 .claude/skills/ig-caption/caption.py *)",
+      "Bash(python3 .claude/skills/ig-human/detect.py *)",
+      "Edit(/hasil/**)",
+      "Edit(/skenario/**)",
+      "Edit(/pengetahuan/instagram/**)",
+      "Edit(/pengetahuan/pelajaran-konten.md)",
+      "mcp__plugin_telegram_telegram__reply",
+      "mcp__plugin_telegram_telegram__react",
+      "mcp__plugin_telegram_telegram__edit_message",
+      "mcp__meta-ads__ads_get_*",
+      "mcp__meta-ads__ads_insights_*"
+    ],
+    "ask": [
+      "Edit(/config/**)",
+      "Edit(/pengetahuan/produk.json)",
+      "Edit(/pengetahuan/aturan-iklan.md)"
+    ],
+    "deny": [
+      "Read(/.env)",
+      "Edit(/.env)",
+      "Edit(/.claude/**)",
+      "Edit(/alat/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/penjaga.mjs\""
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/penjaga.mjs\""
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/status.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}

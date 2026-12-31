@@ -1,0 +1,283 @@
+{
+ "keterangan": "Pola hook @koreal02 untuk semua topik kulit wajah dan kecantikan. Dibaca setiap menyusun rencana, judul, dan naskah. Sumber: contoh pemilik dan 75 reel dari 5 akun Instagram (hook-instagram.tsv), 31 Des 2026. \"Nx\" berarti N kali nilai tengah reel terbaru akun itu sendiri. Hasil di akun Koreal dihitung alat/pilar.mjs dari kolom hook di data-konten.tsv; angka akun sendiri selalu mengalahkan angka akun lain.",
+ "kata_pemilik": [
+  "Muka lu kusam dan pengen putih kayak orang korea?",
+  "orang korea bisa suka sama lu kalo lu lakuin ini",
+  "Mimpi lu kalo mau punya kulit orang korea",
+  "Orang korea ga ngelakuin cuci muka doang buat muka nya cerah, tapi lu harus suntik dan bla bla"
+ ],
+ "sasaran": {
+  "umum": "Orang yang ingin merawat kulit wajah dan suka topik kecantikan. Sapaan \"lu\", santai, seperti teman. Hanya untuk organik.",
+  "klinik": "Dokter, pemilik klinik, bagian pengadaan. Sapaan \"Dok\" atau \"Anda\". Dipakai untuk sales, bukti, dan semua iklan."
+ },
+ "pola": [
+  {
+   "id": "tanya",
+   "nama": "Pertanyaan penonton",
+   "sasaran": "umum",
+   "rumus": "Dok, [benda atau kebiasaan] boleh [dipakai di wajah] ga?",
+   "contoh": [
+    "Dok, odol boleh buat jerawat ga?",
+    "Dok, cuci muka lima kali sehari boleh ga?"
+   ],
+   "isi": "Tampilkan pertanyaannya seperti komentar asli, jawab di 5 detik pertama, lalu tunjukkan alasannya di dalam kulit.",
+   "bukti_instagram": "Paling kuat. Batu tawas 69x angka biasa akunnya, niacinamide 14x, mandi lebih dari dua kali 7x."
+  },
+  {
+   "id": "benda",
+   "nama": "Benda di rumah",
+   "sasaran": "umum",
+   "rumus": "[benda rumahan] buat [masalah kulit]? Jangan dulu",
+   "contoh": [
+    "Jeruk nipis buat flek? Jangan dulu",
+    "Bibir kering malah dijilat? Pantesan"
+   ],
+   "isi": "Satu benda, satu alasan, satu pengganti yang aman.",
+   "bukti_instagram": "Baby oil 15x. Tidak selalu berhasil: jeruk nipis dan madu cuma 0,6x di akun lain."
+  },
+  {
+   "id": "kebiasaan",
+   "nama": "Tiga kebiasaan",
+   "sasaran": "umum",
+   "rumus": "3 kebiasaan yang bikin [masalah] betah",
+   "contoh": [
+    "3 kebiasaan yang bikin jerawat betah",
+    "3 kebiasaan yang bikin kulit makin kering"
+   ],
+   "isi": "Tiga hal pendek yang bisa langsung dikenali penonton. Tidak menjanjikan masalahnya hilang.",
+   "bukti_instagram": "3 cara soal bekas jerawat 10x. Reel tersemat \"3 kebiasaan jerawat betah\" 42,5 juta tayangan."
+  },
+  {
+   "id": "panduan",
+   "nama": "Rumus singkat",
+   "sasaran": "umum",
+   "rumus": "[urutan atau takaran] biar ga bingung",
+   "contoh": [
+    "Urutan skincare malam biar ga bingung",
+    "Sunscreen segini baru cukup buat muka"
+   ],
+   "isi": "Satu gambar yang layak disimpan: urutan, takaran, atau pagi lawan malam.",
+   "bukti_instagram": "Rutinitas pagi dan malam 4x, takaran 3x. Reel tersemat \"Rumus skincare\" 10 juta tayangan."
+  },
+  {
+   "id": "salah",
+   "nama": "Yang sering ketuker",
+   "sasaran": "umum",
+   "rumus": "[A] atau [B]? Jangan ketuker",
+   "contoh": [
+    "Skin booster atau filler? Jangan ketuker",
+    "Flek atau bekas jerawat? Beda cerita"
+   ],
+   "isi": "Bandingkan bedanya lewat gambar potongan kulit, bukan mana yang lebih bagus.",
+   "bukti_instagram": "Flek atau hiperpigmentasi memakai gambar lapisan kulit, 4,6x. Paling dekat dengan animasi 3D Koreal."
+  },
+  {
+   "id": "bicara",
+   "nama": "Kalau kulit bisa ngomong",
+   "sasaran": "umum",
+   "rumus": "Kalau [bagian wajah] lu bisa ngomong, dia bakal bilang ini",
+   "contoh": [
+    "Kalau kulit lu bisa ngomong, dia bakal bilang ini",
+    "Kalau bibir lu bisa ngomong, dia udah protes"
+   ],
+   "isi": "Maskot menjadi suara kulitnya. Lucu dulu, satu pesan di akhir.",
+   "bukti_instagram": "Bentuknya terlihat di hasil pencarian \"kulit wajah\"; tayangannya tidak terbaca, jadi masih dugaan."
+  },
+  {
+   "id": "masalah",
+   "nama": "Masalah yang terasa kenal",
+   "sasaran": "umum",
+   "rumus": "[sudah dilakukan], kok masih [masalah]?",
+   "contoh": [
+    "Cuci muka tiap hari, kok masih kusam?",
+    "Muka kusam, pengen glowing kayak orang Korea?"
+   ],
+   "isi": "Sebut satu penyebabnya di dalam kulit, lalu satu kebiasaan yang bisa dimulai hari ini.",
+   "bukti_instagram": "Biasa saja bila berdiri sendiri: 0,2x dan 1,1x. Pakai dengan jawaban yang tidak terduga."
+  },
+  {
+   "id": "kenapa",
+   "nama": "Pertanyaan yang bikin penasaran",
+   "sasaran": "umum",
+   "rumus": "Kenapa [hal di kulit] bisa [terjadi]?",
+   "contoh": [
+    "Kenapa kulit bisa kehilangan kenyalnya?",
+    "Disuntik di klinik, cairannya pergi ke mana?"
+   ],
+   "isi": "Jawab di 5 detik pertama lewat gambar dalam kulit."
+  },
+  {
+   "id": "rahasia",
+   "nama": "Ternyata tidak cuma itu",
+   "sasaran": "umum",
+   "rumus": "[yang dikira cukup] ternyata belum cukup",
+   "contoh": [
+    "Glass skin 2.0: kinclong aja ternyata belum cukup",
+    "Orang Korea ga cuma cuci muka doang"
+   ],
+   "isi": "Beri hal yang jarang dibahas. Bila menyangkut klinik: perlu atau tidaknya, dokter yang menentukan."
+  },
+  {
+   "id": "mimpi",
+   "nama": "Mimpi lawan kenyataan",
+   "sasaran": "umum",
+   "rumus": "Mimpi lu [keinginan]? Bangun dulu",
+   "contoh": [
+    "Mimpi lu punya kulit orang Korea? Bangun dulu",
+    "Mimpi lu bangun tidur langsung kinclong?"
+   ],
+   "isi": "Maskot tetesan membangunkan penonton, lalu dokter menunjukkan yang sebenarnya perlu dilakukan."
+  },
+  {
+   "id": "naksir",
+   "nama": "Janji lucu",
+   "sasaran": "umum",
+   "rumus": "[orang] bisa naksir lu kalau lu rajin [kebiasaan]",
+   "contoh": [
+    "Orang Korea bisa naksir lu kalau lu rajin lakuin ini",
+    "Gebetan bisa nengok kalau lu rajin lakuin ini"
+   ],
+   "isi": "Bercanda dulu, lalu jawabannya kebiasaan yang benar, misalnya sunscreen. Jangan dibuat serius seolah hasilnya pasti."
+  },
+  {
+   "id": "tebak",
+   "nama": "Tantangan",
+   "sasaran": "umum",
+   "rumus": "Ngaku [identitas]? Tebak, [pertanyaan]",
+   "contoh": [
+    "Ngaku pecinta skincare? Tebak, ini bagian kulit mana"
+   ],
+   "isi": "Pilihan A, B, C. Kuncinya ditaruh di komentar besok pagi."
+  },
+  {
+   "id": "pilih",
+   "nama": "Pilih tim",
+   "sasaran": "umum",
+   "rumus": "Tim [A] atau tim [B]?",
+   "contoh": [
+    "Tim 10 langkah skincare atau tim cuci muka doang?",
+    "Sunscreen hari ini: udah, atau nanti aja?"
+   ],
+   "isi": "Dua pilihan yang sama-sama lucu, tanpa ada yang diejek."
+  },
+  {
+   "id": "drama",
+   "nama": "Cerita pendek",
+   "sasaran": "umum",
+   "rumus": "[waktu atau tempat]. [kejadian]",
+   "contoh": [
+    "Sabtu, 16.55. Stok klinik habis",
+    "Drakor di dalam kulit lu: episode 1"
+   ],
+   "isi": "Dua tokoh, satu masalah, satu kejutan di akhir. Maskot sebagai pemainnya."
+  },
+  {
+   "id": "klinik",
+   "nama": "Permintaan pasien",
+   "sasaran": "klinik",
+   "rumus": "Dok, kalau pasien nanya [perawatan], stoknya siap?",
+   "contoh": [
+    "Dok, kalau besok pasien nanya skin booster, stoknya siap?",
+    "Pasien nanya yang lagi ramai. Klinik Anda punya?"
+   ],
+   "isi": "Jembatan dari konten umum ke pembeli Koreal. Penutupnya satu ajakan ke WhatsApp."
+  },
+  {
+   "id": "bukti",
+   "nama": "Kata orang lain",
+   "sasaran": "klinik",
+   "rumus": "Bukan kata kami. Ini [bukti asli]",
+   "contoh": [
+    "Bukan kata kami. Ini kata pembeli",
+    "Sebelum sampai ke klinik langganan lu, begini jalannya"
+   ],
+   "isi": "Hanya bukti asli: ulasan, rekaman packing, data. Nama disamarkan."
+  }
+ ],
+ "aturan": [
+  "Topiknya semua hal soal kulit wajah dan kecantikan. Gaya Korea hanya salah satu variasi: paling banyak 1 dari 5 judul.",
+  "Tiru rumusnya, jangan kalimat, naskah, atau videonya. Klaim akun lain tidak dianggap benar; sebagian yang ramai justru keliru. Isi selalu dari sumber dermatologi.",
+  "Riset diulang tiap bulan lewat skill ig-viral: baca beberapa akun, bandingkan dengan nilai tengah akunnya sendiri.",
+  "Hook maksimal 62 huruf, langsung ke keinginan penonton, tanpa salam pembuka.",
+  "Untuk penonton umum: kalimat pertama yang diucapkan sama dengan judul di layar, dan wajah penuh sudah terlihat di detik pertama. Reel dengan wajah berhasil 3 dari 5, bergaya poster 2 dari 15.",
+  "Organik saja: hook yang menyebut kondisi kulit atau memakai \"lu\". Meta menolak iklan yang menyebut atau menyiratkan kondisi penontonnya, contohnya \"Ready to upgrade your skin to look younger?\".",
+  "Hasil diganti kebiasaan atau pengetahuan: tidak ada janji kulit berubah, tidak ada batas waktu, tidak ada before/after.",
+  "Tindakan suntik tidak pernah disebut keharusan. Kalimat aman: \"Ada yang memilih ke klinik. Perlu atau tidaknya, dokter yang menentukan.\"",
+  "Konten umum tidak menyebut merek produk suntik. Merek hanya untuk konten klinik yang izin edarnya sudah dicek.",
+  "Dari 10 konten feed, minimal 2 berbicara ke klinik, karena klinik yang membeli."
+ ],
+ "ganti_kata": {
+  "putih, memutihkan": "glowing, cerah, lembap",
+  "jelek, buruk": "kusam, kering, capek (tanpa menunjuk orangnya)",
+  "harus suntik": "ada yang memilih ke klinik",
+  "pasti, dijamin": "hapus"
+ },
+ "fakta_siap_pakai": [
+  {
+   "fakta": "Tidak semua orang butuh 10 langkah skincare. Dokter kulit yang diwawancarai Cleveland Clinic tidak menyarankannya ke pasiennya.",
+   "sumber": "health.clevelandclinic.org/korean-skincare-routine"
+  },
+  {
+   "fakta": "Eksfoliasi cukup satu sampai dua kali seminggu.",
+   "sumber": "health.clevelandclinic.org/korean-skincare-routine"
+  },
+  {
+   "fakta": "Produk baru dicoba satu per satu, dan dites dulu di lengan bagian dalam bila kulit sensitif.",
+   "sumber": "health.clevelandclinic.org/korean-skincare-routine"
+  },
+  {
+   "fakta": "Glass skin 2.0: tekstur halus sama pentingnya dengan kilau.",
+   "sumber": "idntimes.com dan wolipop.detik.com, Januari 2026"
+  },
+  {
+   "fakta": "Odol di jerawat bisa membuat merah, perih, dan meradang. Pilihan yang disarankan: asam salisilat atau benzoil peroksida.",
+   "sumber": "health.clevelandclinic.org/toothpaste-on-pimples"
+  },
+  {
+   "fakta": "Air jeruk nipis di kulit lalu kena matahari bisa memicu kemerahan sampai lepuh dalam 24 sampai 48 jam, dan bekas gelapnya bisa bertahan lama.",
+   "sumber": "dermnetnz.org/topics/phytophotodermatitis"
+  },
+  {
+   "fakta": "Kebiasaan yang memperburuk jerawat: tidur memakai makeup, memencet, menggosok, cuci muka berkali-kali, dan ganti perawatan tiap minggu.",
+   "sumber": "aad.org/public/diseases/acne/skin-care/habits-stop"
+  },
+  {
+   "fakta": "Cuci muka dua kali sehari dan setelah berkeringat. Perawatan jerawat baru dinilai setelah 6 sampai 8 minggu.",
+   "sumber": "aad.org/public/diseases/acne/skin-care/habits-stop"
+  },
+  {
+   "fakta": "Menjilat bibir kering membuatnya makin kering karena air liurnya menguap.",
+   "sumber": "aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips"
+  },
+  {
+   "fakta": "Sunscreen untuk wajah kira-kira satu sendok teh, sepanjang jari telunjuk dan jari tengah. Ulangi tiap dua jam di luar ruangan.",
+   "sumber": "aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/common-sunscreen-mistakes"
+  },
+  {
+   "fakta": "Kulit berminyak tetap butuh pelembap. Pilih yang bebas minyak dan tidak menyumbat pori.",
+   "sumber": "aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  }
+ ],
+ "kata_pemilik_lanjutan": "31 Des 2026: \"hook itu ga selalu harus kulit korea, kamu bisa pelajari dari instagram, intinya adalah hal hal yang mengenai kulit wajah dan kecantikan\"",
+ "topik": [
+  "jerawat",
+  "bekas jerawat",
+  "komedo dan pori",
+  "kusam",
+  "flek",
+  "kulit kering",
+  "kulit berminyak",
+  "kulit sensitif",
+  "bibir",
+  "area mata",
+  "sunscreen",
+  "urutan dan takaran skincare",
+  "tekstur dan kekenyalan",
+  "tindakan di klinik",
+  "tren kecantikan, termasuk gaya Korea"
+ ],
+ "belum_ada_sumber": [
+  "Pori-pori bisa ditutup atau dikecilkan",
+  "Cara mengetes jenis kulit di rumah"
+ ]
+}

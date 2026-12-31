@@ -1,0 +1,42 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#1c2740;background:#e9effa}
+.s{position:absolute;inset:0;display:none}.logo{position:absolute;left:84px;top:210px;font:600 68px Georgia,serif;letter-spacing:-1px;background:linear-gradient(90deg,#1b4fa0 20%,#a3203a);-webkit-background-clip:text;color:transparent;padding-right:8px}
+.tag{position:absolute;left:84px;top:1450px;font-size:32px;color:#4a5673}
+h1{position:absolute;left:84px;right:84px;font:400 124px/1.08 Georgia,serif;letter-spacing:-3px}h1 em{color:#a3203a}
+.w{display:inline-block;will-change:transform}
+#teks{background:linear-gradient(160deg,#fff,#dfe9fa)}#info{background:linear-gradient(160deg,#fff,#dff1e8)}#cair{background:#ece6fa}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+</style><body>
+<div class="s" id="teks"><div class="logo">koreal</div><h1 id="k0" style="top:560px"></h1><h1 id="k1" style="top:560px"></h1><h1 id="k2" style="top:560px"></h1><div id="garis" style="position:absolute;left:84px;top:1010px;height:8px;border-radius:4px;background:linear-gradient(90deg,#1b4fa0,#a3203a)"></div><div class="tag">Contoh gaya: teks bergerak</div></div>
+<div class="s" id="info"><div class="logo">koreal</div><h1 style="top:330px;font-size:100px">Cara baca <em>mg/mL</em></h1>
+<svg style="position:absolute;left:0;top:0" width="1080" height="1920"><defs><clipPath id="c"><rect x="124" y="650" width="380" height="680" rx="56"/></clipPath></defs><rect x="124" y="650" width="380" height="680" rx="56" fill="#fff" stroke="#1f6b4c" stroke-width="10"/><g clip-path="url(#c)"><path id="gel" fill="#a9dcc4"/><g id="tt"></g></g><rect x="224" y="596" width="180" height="60" rx="14" fill="#1f6b4c"/></svg>
+<div style="position:absolute;left:580px;top:720px;width:420px"><div id="angka" style="font:400 250px/1 Georgia,serif;color:#1f6b4c;letter-spacing:-8px;font-variant-numeric:lining-nums"></div><div style="font-size:52px;margin-top:44px">mg zat aktif</div><div id="ml" style="font-size:52px;margin-top:50px;padding-top:40px;border-top:4px solid #1f6b4c55">di setiap<br><b style="font:400 110px Georgia,serif;color:#1f6b4c">1 mL</b></div></div><div class="tag">Contoh gaya: infografis bergerak. Angka hanya contoh.</div></div>
+<div class="s" id="cair"><canvas id="gl" width="720" height="1280"></canvas><div class="logo">koreal</div><h1 id="jc" style="top:330px">Tekstur <em>serum</em></h1><div class="tag" style="top:500px">Contoh gaya: cairan 3D. Ilustrasi, bukan produk.</div></div>
+<script>
+const $=i=>document.getElementById(i),jl=(x,a=0,b=1)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return 1-Math.pow(1-x,3)}
+const K=[["Stok","klinik","*menipis?"],["Pesan","*ecer","atau","*grosir"],["Kirim","ke","*seluruh","*Indonesia"]]
+K.forEach((k,i)=>$('k'+i).innerHTML=k.map(w=>`<span class="w">${w[0]=='*'?`<em>${w.slice(1)}</em>`:w}</span>`).join(' '))
+const T=[...Array(24)].map((_,i)=>{const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',22);c.setAttribute('fill','#1f6b4c');$('tt').append(c);return[c,184+(i%4)*87,1270-Math.floor(i/4)*84]})
+let gl,U,Ut
+function siap(){gl=$('gl').getContext('webgl',{preserveDrawingBuffer:true,antialias:true});if(!gl)throw Error('WebGL tidak tersedia')
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o},p=gl.createProgram()
+gl.attachShader(p,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'))
+gl.attachShader(p,sh(gl.FRAGMENT_SHADER,`precision highp float;uniform float t;
+float sm(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+float map(vec3 p){float d=p.y+1.55+.09*sin(p.x*2.2+t*1.2566)+.07*sin(p.z*3.+p.x-t*2.5133);
+for(int i=0;i<6;i++){float f=float(i),q=t*1.2566+f*1.7;vec3 c=vec3(sin(f*2.4+.3*sin(q))*.72,-.62+.62*sin(q),cos(f*1.9)*.45);d=sm(d,length(p-c)-(.24+.05*mod(f,3.)),.38);}return d;}
+vec3 nor(vec3 p){vec2 e=vec2(.002,0.);return normalize(vec3(map(p+e.xyy)-map(p-e.xyy),map(p+e.yxy)-map(p-e.yxy),map(p+e.yyx)-map(p-e.yyx)));}
+vec3 lat(float y){return mix(vec3(.84,.79,.96),vec3(.98,.96,1.),clamp(y*.5+.5,0.,1.));}
+void main(){vec2 u=(gl_FragCoord.xy*2.-vec2(720.,1280.))/720.;vec3 o=vec3(0.,-.1,4.2),r=normalize(vec3(u,-2.6));float s=0.,d;bool k=false;
+for(int i=0;i<110;i++){d=map(o+r*s);if(d<.001){k=true;break;}s+=d*.8;if(s>12.)break;}
+vec3 c=lat(u.y*.6);if(k){vec3 p=o+r*s,n=nor(p),l=normalize(vec3(-.5,.9,.7)),v=-r;float f=pow(1.-max(dot(n,v),0.),3.),df=.5+.5*dot(n,l);
+vec3 b=mix(vec3(.36,.22,.68),vec3(.72,.6,.95),df);b+=pow(max(dot(n,normalize(l+v)),0.),90.)*1.1;b+=pow(max(dot(n,normalize(vec3(.8,.3,.6)+v)),0.),30.)*.25;b=mix(b,vec3(1.,.97,1.),f*.7);c=mix(b,c,smoothstep(5.,9.,s));}
+gl_FragColor=vec4(c,1.);}`))
+gl.linkProgram(p);gl.useProgram(p);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(p,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(p,'a'),2,gl.FLOAT,false,0,0);U=gl.getUniformLocation(p,'t')}
+window.bingkai=(g,t)=>{document.querySelectorAll('.s').forEach(e=>e.style.display=e.id==g?'block':'none')
+if(g=='teks'){const s=Math.min(2,Math.floor(t/1.7)),u=t-s*1.7;K.forEach((_,i)=>{const h=$('k'+i);h.style.visibility=i==s?'visible':'hidden';[...h.children].forEach((w,j)=>{const m=jl(u,j*.1,j*.1+.45),k=s<2?jl(u,1.45,1.7):0;w.style.transform=`translateY(${(1-m)*110-k*70}px)`;w.style.opacity=m*(1-k)})});$('garis').style.width=jl(u,.25,1)*(s<2?1-jl(u,1.45,1.7):1)*912+'px'}
+if(g=='info'){const m=jl(t,.3,2.6),y=1335-m*560;let p=`M100 1360`;for(let x=100;x<=530;x+=10)p+=` L${x} ${y+Math.sin(x*.03+t*5)*10}`;$('gel').setAttribute('d',p+' L530 1360 Z');const n=Math.round(jl(t,.5,3)*24);$('angka').textContent=n;T.forEach(([c,x,Y],i)=>{const q=i<n?1:0;c.setAttribute('cx',x+Math.sin(t*2+i)*5);c.setAttribute('cy',Y+Math.cos(t*2.3+i*2)*5);c.style.opacity=q});const z=jl(t,2.6,3.3);$('ml').style.opacity=z;$('ml').style.transform=`translateY(${(1-z)*50}px)`}
+if(g=='cair'){if(!gl)siap();gl.uniform1f(U,t);gl.drawArrays(gl.TRIANGLES,0,3);gl.finish();const z=jl(t,.2,.9);$('jc').style.opacity=z;$('jc').style.transform=`translateY(${(1-z)*50}px)`}
+return true}
+</script></body></html>

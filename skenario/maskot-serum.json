@@ -1,0 +1,9 @@
+{
+  "maskot": "tetesan",
+  "adegan": [
+    { "pakai": "tetes", "ucap": "Halo! Lihat, serumnya baru saja menetes." },
+    { "pakai": "resap", "ucap": "Aku masuk lewat sela lapisan tanduk." },
+    { "pakai": "ikat", "ucap": "Lalu aku mengikat air di sekitarku, supaya kulit terasa lembap." },
+    { "pakai": "penutup", "ucap": "Dadah! Sampai ketemu di video berikutnya." }
+  ]
+}

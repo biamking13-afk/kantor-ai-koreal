@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><canvas id="c"></canvas><script type="module">
+// dibuka oleh alat/maskot/gerak.mjs; ?tokoh=dokter atau tetesan, &besar=1 untuk satu sikap diam
+const q=new URLSearchParams(location.search),{Tokoh}=await import('./'+q.get('tokoh')+'.js'),c=document.querySelector('#c')
+window.muat=async()=>{window.X=new Tokoh(c,!!q.get('besar'));return X.muat()}
+window.gambar=(t,n)=>{X.gambar(t,n);return X.kosong?'':c.toDataURL('image/png')}
+window.pose=(nama,[b,l],t,n)=>{const isi=v=>Array(400).fill(v);X.pakai({hadir:[[-9,99]],angguk:[],sikap:[[-9,99,nama]],mulut:{fps:30,buka:isi(b),lebar:isi(l)}},12);X.kedip=[];X.besar();X.gambar(t,n);return c.toDataURL('image/png')}
+window.siap=1;c.addEventListener('webglcontextlost',()=>console.error('KONTEKS HILANG'))
+</script>

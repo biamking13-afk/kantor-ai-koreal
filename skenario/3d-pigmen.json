@@ -1,0 +1,30 @@
+{
+  "adegan": [
+    {
+      "pakai": "orang",
+      "judul": "Kenapa warna kulit|bisa tidak rata?"
+    },
+    {
+      "pakai": "lapisan"
+    },
+    {
+      "pakai": "epidermis",
+      "judul": "Epidermis",
+      "tanda": {
+        "LAPISAN": "",
+        "BASAL": "Sel basal"
+      }
+    },
+    {
+      "pakai": "pigmen"
+    },
+    {
+      "pakai": "penutup",
+      "teks": [
+        "Pakai tabir surya,",
+        "dan tanyakan",
+        "ke dokter Anda"
+      ]
+    }
+  ]
+}

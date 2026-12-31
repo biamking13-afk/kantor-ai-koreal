@@ -1,0 +1,7 @@
+{
+  "catatan": "Ubah angka ini hanya atas perintah pemilik. Batas 0 berarti semua pengeluaran iklan diblokir.",
+  "budget_harian_maks_rp": 0,
+  "budget_total_maks_rp": 0,
+  "unit_per_rupiah": 1,
+  "umur_minimum": 18
+}

@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+const {Serum,DUR}=await import('./'+new URLSearchParams(location.search).get('adegan')+'.js')
+window.muat=async()=>{window.X=new Serum(document.querySelector('#c'));await X.muat();return DUR}
+window.gambar=(t,n)=>{X.gambar(t,n);return document.querySelector('#c').toDataURL('image/jpeg',.95)}
+window.titik=t=>X.titik(t);window.siap=1
+</script>

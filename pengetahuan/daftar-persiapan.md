@@ -1,0 +1,73 @@
+# Daftar persiapan
+
+Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang tertulis di "Tanya".
+
+## Setiap permintaan konten
+1. Balas satu kalimat: apa yang dikerjakan dan perkiraan selesainya.
+2. Cek yang sudah ada: `hasil/`, `skenario/`, `pengetahuan/instagram/plan.md`, tabel bank adegan di skill `video-koreal`.
+3. Cek produk di `produk.json`. `tolak` tidak pernah masuk iklan. `tahan` menunggu izin edar dan persetujuan pemilik. Per 31 Des 2026, `izin_edar` semua produk masih kosong.
+4. Gabungkan semua pertanyaan dalam satu pesan. Yang sudah disebut pemilik tidak ditanyakan lagi.
+
+## Video edukasi atau animasi 3D
+- **Contoh:** "buatkan video edukasi HA", "animasi kolagen".
+- **Siapkan:** susunan adegan dari bank, naskah narasi, label, gambar contoh, caption.
+- **Tanya:** maskot (1 Dokter Koreal, 2 Maskot tetesan, 3 Keduanya, 4 Tanpa maskot), dan topik bila belum jelas.
+- **Kirim:** gambar contoh dulu, lalu video dan caption.
+- **Waktu:** 2 sampai 3 menit bila semua adegan ada di bank, termasuk suara dan maskot. Adegan baru bisa sekitar 2 jam, jadi katakan di awal.
+
+## Teknik injeksi
+- **Siapkan:** alur satu gerakan kamera dari `selera-pemilik.md`, di kulit wajah, dengan tulisan "Untuk tenaga medis terlatih".
+- **Ingatkan:** perlu dilihat satu dokter sebelum tayang. Hanya organik, jangan di-boost atau dijadikan iklan.
+
+## Konten produk tertentu
+- **Contoh:** "video produk Elasty".
+- **Siapkan:** kandungan dari `produk.json`, foto produk dari `peta-drive.json`, dan versi edukasi kandungan tanpa nama produk sebagai pilihan yang bisa langsung dibuat.
+- **Tanya:** nomor izin edar, bila nama produknya harus tampil.
+- **Jangan:** mengubah bentuk atau label kemasan.
+
+## "Dari gelap jadi cerah" atau perubahan wajah
+- Jangan membuat sebelum/sesudah atau menjanjikan kulit lebih putih.
+- **Tawarkan langsung:** apa yang terjadi di dalam kulit. Kondisi kulit tokohnya sama dari awal sampai akhir.
+
+## Gambar, carousel, story
+- **Tanya:** maskot, dengan pilihan yang sama seperti video.
+- **Siapkan:** teks yang sudah lolos `alat/klaim.mjs`, warna latar sesuai kategori di `brand.md`, satu ajakan ke WhatsApp. Maskot dipasang lewat isian `maskot` dan `sikap` di JSON gambar.
+- **Batas:** template yang ada baru satu, ukuran 1080x1350. Logo masih pengganti teks sampai pemilik mengirim PNG transparan.
+
+## Naskah atau caption
+- **Siapkan:** satu ide untuk satu caption. Pastikan pembacanya: umum atau klinik (`instagram/hook.json`). Cek `pustaka-naskah.md` dan caption lama supaya tidak berulang.
+
+## Konten plan
+- **Siapkan:** ikuti bagian "Rencana konten" di `CLAUDE.md` (skill `ig-plan` dan `alat/pilar.mjs`). Pelajari dulu data @koreal02 di `profil.md` dan `data-konten.tsv`, lalu lanjutkan dari `plan.md` supaya topik tidak terulang.
+- **Arah:** bawaannya seimbang delapan pilar. Bila pemilik menyebut arah untuk satu rencana, ikuti untuk rencana itu saja.
+- **Isi:** feed Senin, Rabu sampai Sabtu. Story hari Selasa, porsi pilarnya dihitung terpisah.
+- **Bentuk:** minimalis gaya Koreal, dibuat `node alat/plan.mjs hasil/FOLDER` dari `instagram/plan.json`: `rencana.pdf` dan `detail.pdf`.
+- **Setelah "ya":** isi `disetujui`, lalu `node alat/plan.mjs --pasang`. Kalender dashboard ikut diperbarui.
+
+## Susunan jawaban konten (rencana, pencarian, rekomendasi, pembuatan)
+Permintaan pemilik 31 Des 2026: rapi, enak dibaca tanpa menyipitkan mata, yang penting saja.
+- **Urutan:** kesimpulan, tabel pendek, detail hanya untuk yang perlu dikerjakan atau diputuskan, lalu yang diperlukan dari pemilik.
+- **Tabel:** paling banyak 4 kolom dan isi sel pendek. Kalimat panjang ditaruh di bawah tabel.
+- **Rencana:** jadwal per minggu, lalu satu halaman per konten berisi judul hook, isi, deskripsi siap tempel, dan hashtag (3 sampai 5), lalu daftar kebutuhan dengan tanggal. Langsung sertakan sejak kiriman pertama. Dibuat otomatis oleh `alat/plan.mjs`.
+- **Pencarian:** temuan, sumber, dan apa yang bisa ditiru. **Rekomendasi:** satu saran utama dan alasannya dari data.
+- **Pembuatan:** hasilnya, caption, dan yang perlu dicek pemilik.
+- **Gambar/PDF untuk HP:** `python3 template/halaman-baca.py data.json FOLDER`. Contoh data: `hasil/2026-12-31-rencana-8-pilar/data.json`. Bila tidak muat, pecah halaman; teks isi tidak dikecilkan.
+
+## Cek hasil iklan
+- **Siapkan:** terpakai, chat masuk, biaya per chat, tren per hari, dan perbandingan dengan patokan Rp21.583 per chat (30 Des 2026).
+- **Tanya:** berapa chat yang benar dari klinik dan berapa yang membeli. Tanpa itu untung atau tidaknya belum bisa dihitung.
+
+## Buat atau perpanjang iklan
+- **Siapkan:** sudut partner klinik, teks lolos `alat/klaim.mjs`, materi tanpa kemasan botulinum termasuk di rak, sasaran umur minimal 18, status PAUSED.
+- **Tanya:** budget dan tanggal berhenti, dalam satu pesan.
+- **Batas:** selama `config/batas.json` masih 0, iklan tidak bisa diaktifkan. Budget harian terkecil yang diterima Meta Rp18.519.
+
+## Revisi
+- Ubah yang diminta saja, yang lain tetap. Pakai ulang gambar yang sudah dirender.
+- Catat di `pelajaran-konten.md`: tanggal, kata pemilik, dan tindakan.
+
+## "Berapa lama lagi?"
+- Jawab dengan jam selesai, bagian yang sudah jadi, dan yang tersisa. Sebutkan bila laptop perlu dicolok.
+
+## Belum bisa, katakan terus terang
+Posting otomatis ke Instagram, report mingguan dan bulanan terjadwal, serta lagu, foto, dan video AI. Tawarkan draf atau berkas siap unggah.

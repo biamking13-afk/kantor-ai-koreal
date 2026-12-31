@@ -1,0 +1,52 @@
+{"judul":"Rencana konten Koreal, 4–16 Januari 2027","halaman":[
+{"judul":"Yang perlu Anda tahu dulu","jenis":"poin","isi":[
+["Edukasi dikurangi","31 dari 37 reel tanpa iklan berisi edukasi atau produk. Rencana ini membaginya ke 8 pilar."],
+["Tampilan tampaknya lebih berpengaruh","Reel dengan wajah penuh berhasil 3 dari 5, bergaya poster 2 dari 15. Datanya masih sedikit."],
+["10 feed dan 2 story","Feed tayang Senin, Rabu, Kamis, Jumat, dan Sabtu. Story tayang tiap Selasa."],
+["Target Januari","Nilai tengah tayangan naik dari 36 menjadi 72."],
+["Yang masih menghambat","Maskot dan suara belum siap. Ini memengaruhi tanggal 4, 8, 13, dan 14 Januari."]]},
+{"judul":"Delapan pilar","sub":"Berhasil = minimal 54 tayangan, tanpa iklan.","jenis":"tabel","isi":[
+["Pilar","Tujuan","Berhasil","Porsi"],
+["Entertainment","Ditonton, dibagikan","Belum diuji","20%"],
+["Engagement","Komentar, jawaban story","Belum diuji","20%"],
+["Awareness","Klinik kenal Koreal","0 dari 1","10%"],
+["Trend","Menjangkau orang baru","Belum diuji","10%"],
+["Product knowledge","Paham produk","5 dari 20","10%"],
+["Edukasi","Dipercaya","3 dari 11","10%"],
+["Bukti","Hilang ragu","0 dari 1","10%"],
+["Sales","Chat WhatsApp","1 dari 4","10%"]]},
+{"judul":"Jadwal minggu 1","jenis":"kalender","isi":[
+["Sen 4","Entertainment","Stok habis di hari Sabtu","Reel maskot, 22 detik"],
+["Sel 5","Engagement","Stok apa yang paling cepat habis?","Story, 3 layar"],
+["Rab 6","Awareness","Perjalanan satu paket Koreal","Reel rekaman asli, 24 detik"],
+["Kam 7","Engagement","Tebak, ini bagian kulit yang mana?","Reel 3D, 14 detik"],
+["Jum 8","Product knowledge","Beda skin booster dan filler","Reel rekaman, 20 detik"],
+["Sab 9","Sales","Ecer boleh, grosir boleh","Carousel, 5 gambar"]]},
+{"judul":"Jadwal minggu 2","jenis":"kalender","isi":[
+["Sen 11","Trend","Format yang sedang ramai","Reel, dipilih 9 Januari"],
+["Sel 12","Engagement","Pilih A atau B","Story"],
+["Rab 13","Edukasi","5 langkah injeksi intradermal","Reel 3D dengan maskot"],
+["Kam 14","Entertainment","Isi kulkas klinik mengobrol","Reel animasi"],
+["Jum 15","Bukti","Satu ulasan asli","Satu gambar"],
+["Sab 16","Engagement","Tipe apa Anda saat belanja stok?","Carousel"]]},
+{"judul":"Detail minggu 1","sub":"Bagian 1 dari 2","jenis":"detail","isi":[
+{"tanggal":"Sen 4","pilar":"Entertainment","judul":"Stok habis di hari Sabtu","rinci":[["Alur","Lemari kosong, dokter mencari sampai ke vas bunga, lalu sadar harus pesan sebelum habis."],["Ajakan","Kirim ke petugas stok di klinik."],["Perlu","Maskot dan suara."]]},
+{"tanggal":"Rab 6","pilar":"Awareness","judul":"Perjalanan satu paket Koreal","rinci":[["Alur","Diambil dari rak, dicek, dibungkus, diberi alamat, lalu diserahkan ke kurir."],["Ajakan","Ikuti @koreal02."],["Perlu","Rekaman packing dari Anda."]]}]},
+{"judul":"Detail minggu 1","sub":"Bagian 2 dari 2","jenis":"detail","isi":[
+{"tanggal":"Kam 7","pilar":"Engagement","judul":"Tebak, ini bagian kulit yang mana?","rinci":[["Alur","Serat kolagen dari dekat, lalu pilihan A, B, C."],["Ajakan","Tulis jawaban di komentar."]]},
+{"tanggal":"Jum 8","pilar":"Product knowledge","judul":"Beda skin booster dan filler","rinci":[["Alur","Dua kotak polos maju bergantian ke kamera."],["Ajakan","Simpan."],["Perlu","Rekaman, suara, dan cek dokter."]]},
+{"tanggal":"Sab 9","pilar":"Sales","judul":"Ecer boleh, grosir boleh","rinci":[["Ajakan","Minta katalog lewat WhatsApp."],["Perlu","Anda cek alur pemesanannya."]]}]},
+{"judul":"Detail minggu 2","sub":"Bagian 1 dari 2. Naskah minggu 2 belum dibuat.","jenis":"detail","isi":[
+{"tanggal":"Sen 11","pilar":"Trend","judul":"Format yang sedang ramai","rinci":[["Alur","Dicari 9 Januari supaya masih segar. Pilihannya saya kirim ke Anda dulu."],["Ajakan","Mengikuti format yang dipilih."]]},
+{"tanggal":"Rab 13","pilar":"Edukasi","judul":"5 langkah injeksi intradermal","rinci":[["Alur","Video injeksi yang sudah jadi, ditambah maskot yang menjelaskan."],["Ajakan","Simpan untuk tim medis."],["Perlu","Maskot, suara, dan satu dokter melihat videonya."]]}]},
+{"judul":"Detail minggu 2","sub":"Bagian 2 dari 2. Alur ini masih usulan.","jenis":"detail","isi":[
+{"tanggal":"Kam 14","pilar":"Entertainment","judul":"Isi kulkas klinik mengobrol","rinci":[["Alur","Kotak-kotak mengobrol, lalu diam saat pintu dibuka."],["Perlu","Maskot dan suara."]]},
+{"tanggal":"Jum 15","pilar":"Bukti","judul":"Satu ulasan asli","rinci":[["Alur","Satu ulasan dicetak besar, nama disamarkan."],["Perlu","Ulasan yang boleh dipakai."]]},
+{"tanggal":"Sab 16","pilar":"Engagement","judul":"Tipe apa Anda saat belanja stok?","rinci":[["Alur","Tiga tipe: jauh hari, mepet, atau borongan."],["Ajakan","Tulis tipe Anda di komentar."]]}]},
+{"judul":"Yang saya perlukan dari Anda","jenis":"poin","isi":[
+["Secepatnya, sebelum 4 Januari","Setujui video injeksi, supaya maskot bisa mulai dibuat. Kirim juga rekaman suara untuk 4 dan 8 Januari, karena suara AI belum terpasang."],
+["Paling lambat 4 Januari","Rekaman packing, dan rekaman tangan memegang dua kotak polos. Merek produk jangan terlihat. Satu dokter juga perlu melihat naskah 8 Januari."],
+["Paling lambat 8 Januari","Cek alur pemesanan di naskah 9 Januari."],
+["Paling lambat 11 Januari","Satu dokter melihat video injeksi."],
+["Paling lambat 13 Januari","Satu atau dua ulasan toko yang boleh dipakai."],
+["Kapan saja","Tangkapan layar Insights, supaya hasil simpan dan bagikan ikut dihitung."]]}]}

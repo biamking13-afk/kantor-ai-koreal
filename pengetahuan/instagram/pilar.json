@@ -1,0 +1,14 @@
+{
+  "keterangan": "Pilar konten @koreal02. 'dasar' adalah porsi awal (persen); alat/pilar.mjs menggesernya sesuai hasil di data-konten.tsv.",
+  "batas_edukasi_dan_produk": 35,
+  "pilar": [
+    { "id": "entertainment", "nama": "Entertainment", "dasar": 20, "tahap": "Kenal", "tujuan": "Ditonton sampai habis dan dibagikan sesama orang klinik", "ukuran": "tayangan, dibagikan", "contoh": ["Maskot dokter panik karena stok habis di hari Sabtu", "Isi kulkas klinik bisa mengobrol", "Tipe pemilik klinik saat belanja"] },
+    { "id": "engagement", "nama": "Engagement", "dasar": 20, "tahap": "Dekat", "tujuan": "Memancing komentar dan jawaban story", "ukuran": "komentar, jawaban story", "contoh": ["Tebak gambar 3D: ini bagian kulit yang mana?", "Pilih A atau B", "Stok apa yang paling cepat habis di klinik Anda?"] },
+    { "id": "awareness", "nama": "Awareness", "dasar": 10, "tahap": "Kenal", "tujuan": "Klinik tahu siapa Koreal dan apa yang dijual", "ukuran": "tayangan, pengikut baru", "contoh": ["Perjalanan satu paket dari rak sampai kurir", "Kenalan dengan tim yang membalas chat"] },
+    { "id": "trend", "nama": "Trend", "dasar": 10, "tahap": "Kenal", "tujuan": "Menjangkau orang yang belum mengikuti", "ukuran": "tayangan dari bukan pengikut", "contoh": ["Format yang sedang ramai, dicari dengan ig-viral paling lama 3 hari sebelum tayang", "Momen kalender seperti awal tahun"] },
+    { "id": "produk", "nama": "Product knowledge", "dasar": 10, "tahap": "Yakin", "tujuan": "Klinik paham isi dan kegunaan produk", "ukuran": "disimpan, tanya lewat chat", "contoh": ["Produk dipegang tangan, direkam dekat", "Beda skin booster dan filler dalam 20 detik"] },
+    { "id": "edukasi", "nama": "Edukasi", "dasar": 10, "tahap": "Yakin", "tujuan": "Koreal dianggap paham bidangnya", "ukuran": "disimpan", "contoh": ["Animasi 3D dalam kulit", "Wajah penuh dengan otot yang bergerak"] },
+    { "id": "bukti", "nama": "Bukti dan kepercayaan", "dasar": 10, "tahap": "Yakin", "tujuan": "Menghilangkan ragu sebelum memesan", "ukuran": "chat", "contoh": ["Satu ulasan asli per gambar, nama disamarkan", "Proses packing asli"] },
+    { "id": "sales", "nama": "Sales", "dasar": 10, "tahap": "Beli", "tujuan": "Mengajak chat WhatsApp", "ukuran": "chat dari klinik", "contoh": ["Ecer boleh, grosir boleh", "Minta katalog lewat WhatsApp", "Stok datang lagi"] }
+  ]
+}

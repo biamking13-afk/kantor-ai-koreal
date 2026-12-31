@@ -1,0 +1,9 @@
+{
+  "maskot": "dokter",
+  "adegan": [
+    { "pakai": "orang", "judul": "Kenapa kulit Korea|kelihatan kenyal?", "ucap": "Kenapa kulit orang Korea kelihatan kenyal?" },
+    { "pakai": "lapisan", "ucap": "Jawabannya ada di lapisan ini." },
+    { "pakai": "kolagen", "ucap": "Sel fibroblas membuat serat kolagen. Serat inilah yang menopang kulit." },
+    { "pakai": "penutup", "ucap": "Simpan video ini, besok kita bahas cara merawatnya." }
+  ]
+}

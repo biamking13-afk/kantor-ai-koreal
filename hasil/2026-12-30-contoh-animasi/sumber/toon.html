@@ -1,0 +1,67 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#dfe9fa}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.logo{position:absolute;left:84px;top:200px;font:600 68px Georgia,serif;letter-spacing:-1px;background:linear-gradient(90deg,#1b4fa0 20%,#a3203a);-webkit-background-clip:text;color:transparent;padding-right:8px}
+h1{position:absolute;left:84px;right:84px;top:310px;font:400 104px/1.08 Georgia,serif;letter-spacing:-3px;color:#1c2740}h1 em{color:#a3203a}
+.tag{position:absolute;left:84px;top:560px;font:34px "Helvetica Neue",Arial,sans-serif;color:#3b4763}
+</style><body><canvas id="gl" width="810" height="1440"></canvas><div class="logo">koreal</div>
+<h1>Rak stok mulai <em>kosong...</em></h1><h1>Paket <em>datang!</em></h1><h1>Rak <em>terisi lagi</em></h1><div class="tag">Contoh gaya: cerita toon 3D. Ilustrasi.</div>
+<script id="fs" type="x">precision highp float;uniform float t,yaw,happy,hop,boxy,sq,kedip;uniform float isi[6];
+float sm(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+float cap(vec3 p,vec3 a,vec3 b,float r){vec3 q=p-a,c=b-a;return length(q-c*clamp(dot(q,c)/dot(c,c),0.,1.))-r;}
+float bx(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+vec2 mn(vec2 a,vec2 b){return a.x<b.x?a:b;}
+mat2 rt(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+vec3 kep(vec3 p){vec3 q=p-vec3(-.68,1.62+hop+.015*sin(t*3.),.35);q.xz=rt(yaw)*q.xz;return q;}
+vec2 map(vec3 p){
+vec2 r=vec2(p.y,1.);r=mn(r,vec2(1.5+p.z,2.));
+vec3 q=p-vec3(-.68,hop,.35);
+if(length(q-vec3(0.,1.1,0.))<1.6){vec3 k=kep(p);
+r=mn(r,vec2(length(k/vec3(1.,.94,.95))-.44,3.));
+float h=length(k-vec3(0.,.05,-.05))-.49;h=max(h,-(length((k-vec3(0.,-.17,.46))/vec3(1.12,1.,1.))-.47));r=mn(r,vec2(h,4.));
+r=mn(r,vec2(length(k-vec3(-.45,-.04,.02))-.08,3.));r=mn(r,vec2(length(k-vec3(.45,-.04,.02))-.08,3.));
+float b=sm(cap(q,vec3(0.,1.05,0.),vec3(0.,.92,0.),.2),cap(q,vec3(0.,.62,0.),vec3(0.,.5,0.),.31),.2);r=mn(r,vec2(b,5.));
+r=mn(r,vec2(cap(q,vec3(-.14,.35,0.),vec3(-.14,.1,0.),.1),6.));r=mn(r,vec2(cap(q,vec3(.14,.35,0.),vec3(.14,.1,0.),.1),6.));
+r=mn(r,vec2(length((q-vec3(-.14,.07,.06))/vec3(1.,.7,1.4))*.9-.1,7.));r=mn(r,vec2(length((q-vec3(.14,.07,.06))/vec3(1.,.7,1.4))*.9-.1,7.));
+float w=.06*sin(t*14.)*happy;vec3 ta=mix(vec3(.4,.52,.16),vec3(.58+w,1.5,.12),happy),tb=mix(vec3(-.4,.52,.16),vec3(-.58-w,1.5,.12),happy);
+r=mn(r,vec2(cap(q,vec3(.2,1.,0.),ta,.085),5.));r=mn(r,vec2(cap(q,vec3(-.2,1.,0.),tb,.085),5.));
+r=mn(r,vec2(length(q-ta-normalize(ta-vec3(.2,1.,0.))*.09)-.095,3.));r=mn(r,vec2(length(q-tb-normalize(tb-vec3(-.2,1.,0.))*.09)-.095,3.));}
+vec3 s=p-vec3(.72,1.05,-.75);if(bx(s,vec3(.75,1.15,.45),0.)<.3){
+float f=min(bx(vec3(abs(s.x)-.62,s.y,s.z),vec3(.045,1.05,.3),.02),bx(s-vec3(0.,0.,-.28),vec3(.62,1.05,.03),.01));
+for(int i=0;i<4;i++)f=min(f,bx(s-vec3(0.,-.98+float(i)*.66,0.),vec3(.62,.04,.3),.02));r=mn(r,vec2(f,8.));
+for(int i=0;i<6;i++){float e=isi[i];if(e>.02){float c=mod(float(i),2.),y=floor(float(i)/2.);vec3 z=s-vec3(-.28+c*.56,-.94+y*.66+.2*e,.06);r=mn(r,vec2(bx(z,vec3(.2,.2,.16)*e,.03*e),10.+mod(c+y,3.)));}}}
+else r=mn(r,vec2(bx(s,vec3(.75,1.15,.45),0.)+.05,8.));
+vec3 g=p-vec3(.42,boxy+.3*(1.-sq),.72);g.xz=rt(.35)*g.xz;g/=vec3(1.+sq*.5,1.-sq,1.+sq*.5);r=mn(r,vec2(bx(g,vec3(.36,.3,.3),.03)*.75,9.));
+return r;}
+vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+float bay(vec3 o,vec3 l){float s=.04,k=1.;for(int i=0;i<36;i++){float d=map(o+l*s).x;k=min(k,14.*d/s);if(k<.01||s>5.)break;s+=clamp(d,.03,.25);}return clamp(k,0.,1.);}
+vec3 warna(float m,vec3 p,vec3 n){
+if(m<1.5)return vec3(.80,.86,.96);if(m<2.5)return vec3(.86,.91,.985);
+if(m<3.5){vec3 c=vec3(.98,.80,.68),k=kep(p);if(length(k)<.5&&k.z>.1){
+vec2 e=vec2(abs(k.x)-.155,k.y+.03);float ey=length(e/vec2(.05,.072*kedip+.008));if(length((vec2(abs(k.x)-.25,k.y+.15))/vec2(.07,.045))<1.)c=vec3(.97,.62,.58);
+if(ey<1.)c=length(e-vec2(-.012,.025))<.017*kedip?vec3(1.):vec3(.17,.12,.2);
+float al=k.y-.1-mix(.05*(.16-abs(k.x))*4.,.03-abs(abs(k.x)-.155)*.35,happy);if(abs(al)<.012&&abs(abs(k.x)-.155)<.06)c=vec3(.27,.17,.18);
+float w=mix(.055,.1,happy),y=k.y+.2+mix(1.,-1.,happy)*(k.x*k.x)*mix(5.,4.5,happy);if(abs(k.x)<w){if(happy>.5){if(y>0.&&k.y<-.155)c=vec3(.62,.16,.22);}else if(abs(y)<.012)c=vec3(.45,.17,.2);}}return c;}
+if(m<4.5)return vec3(.27,.18,.20);
+if(m<5.5){vec3 q=p-vec3(-.68,hop,.35);if(q.z>.05&&abs(q.x)<.2){if(abs(q.x)<.012&&q.y<.9)return vec3(.70,.76,.86);if(q.y>.88&&abs(q.x)<(q.y-.88)*.5)return vec3(.25,.45,.78);if(length(vec2(abs(q.x)-.0,mod(q.y,.16)-.08)-vec2(.045,0.))<.017&&q.y<.86)return vec3(.35,.45,.65);}return vec3(.985,.985,1.);}
+if(m<6.5)return vec3(.22,.36,.62);if(m<7.5)return vec3(.95,.95,.98);if(m<8.5)return vec3(.93,.83,.72);
+if(m<9.5){vec3 g=p-vec3(.42,boxy+.3*(1.-sq),.72);g.xz=rt(.35)*g.xz;return abs(g.x)<.06?vec3(.72,.18,.28):vec3(.86,.65,.43);}
+return m<10.5?vec3(.75,.67,.95):m<11.5?vec3(.62,.85,.74):vec3(.97,.72,.76);}
+void main(){vec2 u=(gl_FragCoord.xy*2.-vec2(810.,1440.))/810.;vec3 o=vec3(.12*sin(t*.5),1.75,5.6),w=normalize(vec3(0.,1.5,0.)-o),x=normalize(cross(w,vec3(0.,1.,0.))),y=cross(x,w),r=normalize(x*u.x+y*u.y+w*3.3);
+float s=2.5,pr=9.,m=0.;bool hit=false,gr=false;for(int i=0;i<150;i++){vec2 d=map(o+r*s);if(d.x<.0012){hit=true;m=d.y;break;}if(pr<.014&&d.x>pr+.0004){gr=true;break;}pr=d.x;s+=d.x*.8;if(s>12.)break;}
+vec3 c=vec3(.86,.91,.985);if(gr)c=vec3(.20,.17,.30);else if(hit){vec3 p=o+r*s,n=nor(p),l=normalize(vec3(-.55,1.,.75));float df=max(dot(n,l),0.);if(m>2.5&&m<3.5&&p.y>1.2+hop)df=.45+.5*df;else if(m>7.5&&m<8.5)df=max(df,.12);else df*=bay(p+n*.01,l);
+float b=.70+.17*smoothstep(.08,.14,df)+.15*smoothstep(.5,.58,df);c=warna(m,p,n)*mix(vec3(.80,.80,1.),vec3(1.),smoothstep(.7,1.,b))*b;
+if(m>2.5){c+=.10*smoothstep(.70,.76,1.-max(dot(n,-r),0.))*step(0.,n.y);if(m>3.5&&m<4.5)c+=.12*step(.93,dot(n,normalize(l-r)));}}
+gl_FragColor=vec4(c,1.);}</script>
+<script>
+const jl=(x,a=0,b=1)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},pop=x=>x<=0?0:x>=1?1:1+2.7*Math.pow(x-1,3)+1.7*Math.pow(x-1,2)
+let gl,U={};function siap(){gl=document.getElementById('gl').getContext('webgl',{preserveDrawingBuffer:true});if(!gl)throw Error('WebGL tidak tersedia');const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o},p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,document.getElementById('fs').textContent));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));gl.useProgram(p);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);for(const n of['t','yaw','happy','hop','boxy','sq','kedip','isi'])U[n]=gl.getUniformLocation(p,n)}
+const H=[...document.querySelectorAll('h1')],B=[0,2.3,4.7,8]
+window.DUR=7.5
+window.bingkai=(g,t)=>{if(!gl)siap();const f=(n,v)=>gl.uniform1f(U[n],v),L=2.75
+f('t',t);f('yaw',-.62*jl(t,.3,.9)*(1-jl(t,1.7,2.1))-.5*jl(t,2.7,3)*(1-jl(t,3.4,3.8))-.45*jl(t,4.3,4.6)*(1-jl(t,5.7,6.1)))
+const hp=jl(t,2.95,3.3);f('happy',hp);const lo=x=>x>0&&x<.5?Math.sin(x*2*Math.PI)*.28:0;f('hop',lo(t-3.2)+lo(t-5.9)+lo(t-6.4))
+const j=t-2.3,k=t-L;f('boxy',t<2.3?30:t<L?6-6*Math.pow(j/.45,2)+0:0+(k<.3?Math.sin(k/.3*Math.PI)*.18:0)+.0);f('sq',k>0&&k<.12?.22*Math.sin(k/.12*Math.PI):0)
+f('kedip',[1.3,3.9,5.5].some(x=>t>x&&t<x+.12)?0:1);gl.uniform1fv(U.isi,[0,1,2,3,4,5].map(i=>pop((t-4.5-i*.2)/.4)))
+gl.drawArrays(gl.TRIANGLES,0,3);gl.finish();H.forEach((h,i)=>{const m=[0,2.8,4.7][i],a=i?jl(t,m,m+.3):1,b=1-jl(t,B[i+1]-.15,B[i+1]+.05);h.style.opacity=a*b;h.style.transform=`translateY(${(1-a)*40}px)`});return true}
+</script></body></html>

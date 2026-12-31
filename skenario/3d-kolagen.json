@@ -1,0 +1,25 @@
+{
+  "adegan": [
+    {
+      "pakai": "orang",
+      "judul": "Siapa yang membuat|kolagen kulit?"
+    },
+    {
+      "pakai": "lapisan"
+    },
+    {
+      "pakai": "dermis",
+      "judul": "Dermis",
+      "tanda": {
+        "DARAH": "",
+        "KOLAGEN": "Jaring kolagen"
+      }
+    },
+    {
+      "pakai": "kolagen"
+    },
+    {
+      "pakai": "penutup"
+    }
+  ]
+}

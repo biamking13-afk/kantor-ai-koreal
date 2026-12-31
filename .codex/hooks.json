@@ -1,0 +1,84 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/penjaga.mjs'"
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/penjaga.mjs'"
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/biam/Library/Application Support/Claude/scratch-workspaces/ddd934ee-65a7-4c36-a52d-c70a30d07cad/e2a59aec-7717-4502-a551-5c9c226c2695/scratch-2026-12-30-f89a1a/kantor-ai-koreal/.codex/hooks/status.mjs'"
+          }
+        ]
+      }
+    ]
+  }
+}

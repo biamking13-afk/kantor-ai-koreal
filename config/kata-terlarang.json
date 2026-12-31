@@ -1,0 +1,16 @@
+{
+  "tolak_iklan": [
+    {"pola":"bo?t(o|u)?(x|ks|k s)|btx|botulin|toxin|toksin","alasan":"botulinum toxin atau plesetannya"},
+    {"pola":"rosetox|onetox|linetox|re ?n ?tox|rentox|nabota|liztox|innotox|wondertox|bienox|kamomis","alasan":"merek botulinum toxin"},
+    {"pola":"(suntik|injeksi) (anti ?)?(kerut|penuaan|aging)|yang biasa itu|you know what","alasan":"petunjuk terselubung ke botulinum toxin"},
+    {"pola":"before ?(and|dan|n)? ?after|sebelum ?(dan|vs)? ?sesudah","alasan":"before/after"}
+  ],
+  "tolak_semua": [
+    {"pola":"tanpa efek samping|100 ?(persen )?aman|pasti aman|dijamin|garansi hasil|permanen|menyembuhkan","alasan":"klaim berlebihan"},
+    {"pola":"(kamu|anda) (jelek|gendut|gemuk|kusam|keriput)|malu dengan (wajah|tubuh)","alasan":"merendahkan penampilan"}
+  ],
+  "peringatan": [
+    {"pola":"terbaik|nomor 1|no 1|paling ampuh","alasan":"superlatif, perlu bukti"},
+    {"pola":"diskon|promo|harga normal","alasan":"pastikan bukan produk obat"}
+  ]
+}

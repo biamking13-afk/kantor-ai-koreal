@@ -1,0 +1,52 @@
+# Membuat satu video dari skenario. Dijalankan manual: tab Actions > Buat video > Run workflow.
+# Video tidak disimpan di repo; unduh dari halaman hasil sebelum 3 hari.
+name: Buat video
+on:
+  workflow_dispatch:
+    inputs:
+      skenario:
+        description: Berkas di folder skenario, misalnya maskot-serum.json
+        required: true
+        type: string
+      mesin:
+        description: macos-15 untuk video bermaskot, ubuntu-latest untuk tanpa maskot
+        required: true
+        type: choice
+        options: [macos-15, ubuntu-latest]
+permissions:
+  contents: read
+concurrency: buat-video
+jobs:
+  video:
+    runs-on: ${{ inputs.mesin }}
+    timeout-minutes: 60
+    env:
+      SKENARIO: ${{ inputs.skenario }}
+    steps:
+      - name: Periksa nama skenario
+        run: '[[ "$SKENARIO" =~ ^[A-Za-z0-9_-]+\.json$ ]] || { echo "Nama skenario salah"; exit 1; }'
+        shell: bash
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pasang ffmpeg dan uv
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = macOS ]; then brew install ffmpeg uv
+          else sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-nunito-sans && pipx install uv; fi
+      - uses: actions/cache@v4
+        with:
+          path: alat/suara/model
+          key: suara-${{ hashFiles('alat/suara/pasang-suara.sh') }}
+      - run: ./alat/suara/pasang-suara.sh
+      - run: node alat/uji.mjs
+        env:
+          KANTOR_UJI: '1'
+      - run: node alat/video3d.mjs "skenario/$SKENARIO" hasil/draf/video.mp4
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: hasil/draf/video.mp4
+          retention-days: 3

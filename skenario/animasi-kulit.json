@@ -1,0 +1,47 @@
+{
+  "hook": [
+    "ADA APA DI",
+    "BAWAH KULIT?"
+  ],
+  "langkah": [
+    {
+      "judul": [
+        "EPIDERMIS"
+      ],
+      "dalam": "0,1"
+    },
+    {
+      "judul": [
+        "DERMIS"
+      ],
+      "dalam": "1",
+      "tanda": [
+        "PEMBULUH DARAH",
+        "KOLAGEN"
+      ]
+    },
+    {
+      "judul": [
+        "HYALURONIC",
+        "ACID"
+      ],
+      "dalam": "1"
+    },
+    {
+      "judul": [
+        "MENGIKAT AIR"
+      ],
+      "dalam": "1"
+    }
+  ],
+  "tutup": [
+    "SEBELUM PILIH PRODUK,",
+    "CEK KOMPOSISI",
+    "DAN IZIN EDARNYA"
+  ],
+  "merek": "KOREAL",
+  "catatan": [
+    "ILUSTRASI EDUKASI,",
+    "BUKAN HASIL PEMAKAIAN"
+  ]
+}

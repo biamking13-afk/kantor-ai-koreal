@@ -1,0 +1,11 @@
+{
+  "maskot": "keduanya",
+  "adegan": [
+    { "pakai": "orang", "judul": "Pengen glowing|ala Korea?", "ucap": "Muka kusam, pengen glowing kayak orang Korea?" },
+    { "pakai": "epidermis", "ucap": "Mulai dari sini dulu. Sel kulit mati yang menumpuk bikin cahaya tidak memantul rata.", "tanda": { "BASAL": "" } },
+    { "pakai": "dermis", "ucap": "Di bawahnya ada kolagen, yang menopang kulit." },
+    { "pakai": "ha", "ucap": "Halo! Aku hyaluronic acid. Aku sudah ada di kulitmu." },
+    { "pakai": "air", "ucap": "Tugasku menahan air, supaya kulit tetap lembap." },
+    { "pakai": "penutup", "ucap": "Jadi, kulitmu butuh yang mana? Tanya dokter dulu, ya." }
+  ]
+}

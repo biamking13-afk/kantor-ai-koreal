@@ -1,0 +1,387 @@
+{
+ "judul": "Rencana konten Koreal, 4–16 Januari 2027",
+ "halaman": [
+  {
+   "judul": "Jadwal minggu 1",
+   "jenis": "kalender",
+   "isi": [
+    [
+     "Sen 4",
+     "Entertainment",
+     "Stok habis di hari Sabtu",
+     "Reel maskot, 22 detik"
+    ],
+    [
+     "Sel 5",
+     "Engagement",
+     "Stok apa yang paling cepat habis?",
+     "Story, 3 layar"
+    ],
+    [
+     "Rab 6",
+     "Awareness",
+     "Perjalanan satu paket Koreal",
+     "Reel rekaman asli, 24 detik"
+    ],
+    [
+     "Kam 7",
+     "Engagement",
+     "Tebak, ini bagian kulit yang mana?",
+     "Reel 3D, 14 detik"
+    ],
+    [
+     "Jum 8",
+     "Product knowledge",
+     "Beda skin booster dan filler",
+     "Reel rekaman, 20 detik"
+    ],
+    [
+     "Sab 9",
+     "Sales",
+     "Ecer boleh, grosir boleh",
+     "Carousel, 5 gambar"
+    ]
+   ]
+  },
+  {
+   "judul": "Jadwal minggu 2",
+   "jenis": "kalender",
+   "isi": [
+    [
+     "Sen 11",
+     "Trend",
+     "Format yang sedang ramai",
+     "Reel, dipilih 9 Januari"
+    ],
+    [
+     "Sel 12",
+     "Engagement",
+     "Pilih A atau B",
+     "Story"
+    ],
+    [
+     "Rab 13",
+     "Edukasi",
+     "5 langkah injeksi intradermal",
+     "Reel 3D dengan maskot"
+    ],
+    [
+     "Kam 14",
+     "Entertainment",
+     "Isi kulkas klinik mengobrol",
+     "Reel animasi"
+    ],
+    [
+     "Jum 15",
+     "Bukti",
+     "Satu ulasan asli",
+     "Satu gambar"
+    ],
+    [
+     "Sab 16",
+     "Engagement",
+     "Tipe apa Anda saat belanja stok?",
+     "Carousel"
+    ]
+   ]
+  },
+  {
+   "judul": "Sabtu, 16.55. Stok klinik habis.",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Senin, 4 Januari",
+    "pilar": "Entertainment",
+    "format": "Reel maskot, 22 detik",
+    "rinci": [
+     [
+      "ISI",
+      "Dokter membuka lemari: kosong. Ia mencari di laci sampai ke vas bunga. Akhirnya sadar: pesan sebelum habis."
+     ],
+     [
+      "DESKRIPSI",
+      "Lemari sudah dicek. Laci sudah. Vas bunga juga sudah.\n\nSiapa yang tugasnya cek stok di klinik Anda? Kirim video ini ke orangnya."
+     ],
+     [
+      "HASHTAG",
+      "#klinikkecantikan #adminklinik #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Apa yang paling sering habis duluan di klinik Anda?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Selasa, 5 Januari",
+    "pilar": "Engagement",
+    "format": "Story, 3 layar",
+    "rinci": [
+     [
+      "ISI",
+      "Layar 1: polling skin booster atau filler.\nLayar 2: kotak pertanyaan, \"Ada produk lain yang cepat habis?\"\nLayar 3: \"Jawaban terbanyak kami bagikan besok.\""
+     ],
+     [
+      "CATATAN",
+      "Story tidak memakai deskripsi dan hashtag. Hasilnya dibagikan di story Rabu."
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Pesanan Anda masuk. Lalu apa yang terjadi?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Rabu, 6 Januari",
+    "pilar": "Awareness",
+    "format": "Reel rekaman asli, 24 detik",
+    "rinci": [
+     [
+      "ISI",
+      "Kotak diambil dari rak, dicek, dibungkus, diberi alamat, lalu diserahkan ke kurir."
+     ],
+     [
+      "DESKRIPSI",
+      "Diambil dari rak. Dicocokkan dengan catatan. Dibungkus rapat. Alamatnya dicek lagi. Baru berangkat.\n\nIkuti @koreal02 untuk melihat keseharian kami."
+     ],
+     [
+      "HASHTAG",
+      "#supplierklinik #packingorder #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Tebak: ini bagian kulit yang mana?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Kamis, 7 Januari",
+    "pilar": "Engagement",
+    "format": "Reel 3D, 14 detik",
+    "rinci": [
+     [
+      "ISI",
+      "Serat kolagen dari sangat dekat, lalu kamera mundur pelan dan muncul pilihan A, B, C.\nKunci: B, dermis."
+     ],
+     [
+      "DESKRIPSI",
+      "A. Epidermis\nB. Dermis\nC. Lemak bawah kulit\n\nTulis jawaban Anda di komentar. Kuncinya kami taruh besok pagi."
+     ],
+     [
+      "HASHTAG",
+      "#tebakgambar #anatomikulit #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Sama-sama bisa berisi HA. Lalu apa bedanya?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Jumat, 8 Januari",
+    "pilar": "Product knowledge",
+    "format": "Reel rekaman, 20 detik",
+    "rinci": [
+     [
+      "ISI",
+      "Dua kotak polos maju bergantian ke kamera. Penutupnya jari menunjuk label."
+     ],
+     [
+      "DESKRIPSI",
+      "Keduanya bisa berisi hyaluronic acid (HA), tetapi peruntukannya berbeda. Skin booster ditujukan untuk kualitas kulit, seperti kelembapan. Filler ditujukan untuk mengisi volume di area tertentu. Isi tiap produk bisa berbeda. Cek label dan petunjuk pakainya.\n\nSimpan untuk bahan penjelasan ke tim klinik. Hanya digunakan oleh tenaga medis terlatih."
+     ],
+     [
+      "HASHTAG",
+      "#skinbooster #fillerwajah #klinikkecantikan"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Butuh satu atau banyak? Dua-duanya bisa.",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Sabtu, 9 Januari",
+    "pilar": "Sales",
+    "format": "Carousel, 5 gambar",
+    "rinci": [
+     [
+      "ISI",
+      "1. Judul.\n2. Ecer, untuk menambah stok yang kurang.\n3. Grosir, untuk kebutuhan rutin.\n4. Cara pesan.\n5. Nomor WhatsApp."
+     ],
+     [
+      "DESKRIPSI",
+      "Ecer bisa. Grosir juga bisa. Kami kirim ke seluruh Indonesia.\n\nMinta katalog lewat WhatsApp 0821-8723-754."
+     ],
+     [
+      "HASHTAG",
+      "#supplierklinik #produkestetika #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Resolusi klinik 2027: tidak panik soal stok.",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Senin, 11 Januari",
+    "pilar": "Trend",
+    "format": "Reel, format dipilih 9 Januari",
+    "rinci": [
+     [
+      "ISI",
+      "Ini cadangan. Kalau 9 Januari ada format ramai yang cocok, judul dan isinya mengikuti format itu dan saya kirim dulu ke Anda."
+     ],
+     [
+      "DESKRIPSI",
+      "Resolusi yang sederhana: cek stok tiap Senin, pesan sebelum habis.\n\nApa resolusi klinik Anda tahun ini? Tulis di komentar."
+     ],
+     [
+      "HASHTAG",
+      "#resolusi2027 #klinikkecantikan #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Belanja stok: tim A atau tim B?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Selasa, 12 Januari",
+    "pilar": "Engagement",
+    "format": "Story, 3 layar",
+    "rinci": [
+     [
+      "ISI",
+      "Layar 1: A. Sekali banyak, B. Sedikit tapi sering.\nLayar 2: A. Cek stok tiap minggu, B. Cek kalau ingat.\nLayar 3: \"Hasilnya kami bagikan besok.\""
+     ],
+     [
+      "CATATAN",
+      "Story tidak memakai deskripsi dan hashtag. Hasilnya dibagikan di story Rabu."
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Injeksi intradermal: apa yang terjadi di dalam kulit?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Rabu, 13 Januari",
+    "pilar": "Edukasi",
+    "format": "Reel 3D dengan maskot",
+    "rinci": [
+     [
+      "ISI",
+      "Bevel ke atas, sudut 10–15°, bevel masuk ke dermis, tekan plunger perlahan, lalu timbul wheal."
+     ],
+     [
+      "DESKRIPSI",
+      "5 langkah teknik injeksi intradermal, dari permukaan sampai ke dalam kulit.\n\nSimpan untuk bahan diskusi tim medis.\n\nIlustrasi edukasi untuk tenaga medis terlatih, bukan pengganti pelatihan. Ikuti petunjuk produk dan penilaian dokter."
+     ],
+     [
+      "HASHTAG",
+      "#injeksiintradermal #dokterestetika #klinikestetika"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Pintu kulkas klinik ditutup. Rapat dimulai.",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Kamis, 14 Januari",
+    "pilar": "Entertainment",
+    "format": "Reel animasi",
+    "rinci": [
+     [
+      "ISI",
+      "Kotak-kotak polos berdebat siapa yang harus dipakai duluan. Pemenangnya yang paling dekat kedaluwarsa. Pintu dibuka, semua diam."
+     ],
+     [
+      "DESKRIPSI",
+      "Aturan di kulkas ini cuma satu: yang kedaluwarsanya paling dekat, maju ke depan.\n\nKirim ke orang yang menata kulkas di klinik Anda."
+     ],
+     [
+      "HASHTAG",
+      "#klinikkecantikan #adminklinik #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Bukan kata kami. Ini kata pembeli.",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Jumat, 15 Januari",
+    "pilar": "Bukti",
+    "format": "Satu gambar",
+    "rinci": [
+     [
+      "ISI",
+      "Satu ulasan asli dicetak besar, nama disamarkan. Ulasannya tidak diubah."
+     ],
+     [
+      "DESKRIPSI",
+      "Ulasan asli dari toko Koreal. Nama pembeli kami samarkan.\n\nMau tanya dulu sebelum memesan? Chat WhatsApp 0821-8723-754."
+     ],
+     [
+      "HASHTAG",
+      "#ulasanpembeli #supplierklinik #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Belanja stok klinik: Anda tipe yang mana?",
+   "jenis": "konten",
+   "isi": {
+    "tanggal": "Sabtu, 16 Januari",
+    "pilar": "Engagement",
+    "format": "Carousel, 5 gambar",
+    "rinci": [
+     [
+      "ISI",
+      "1. Judul.\n2. Si Jauh Hari: pesan saat stok masih ada.\n3. Si Mepet: ingat saat rak kosong.\n4. Si Borongan: sekali pesan banyak.\n5. \"Tulis tipe Anda.\""
+     ],
+     [
+      "DESKRIPSI",
+      "Si Jauh Hari, Si Mepet, atau Si Borongan?\n\nTulis tipe Anda di komentar. Jujur saja, Dok."
+     ],
+     [
+      "HASHTAG",
+      "#klinikkecantikan #pemilikklinik #koreal"
+     ]
+    ]
+   }
+  },
+  {
+   "judul": "Yang saya perlukan dari Anda",
+   "jenis": "poin",
+   "isi": [
+    [
+     "Secepatnya, sebelum 4 Januari",
+     "Setujui video injeksi, supaya maskot bisa mulai dibuat. Kirim juga rekaman suara untuk 4 dan 8 Januari, karena suara AI belum terpasang. Suara untuk 13 dan 14 Januari menyusul setelah naskahnya jadi."
+    ],
+    [
+     "Paling lambat 4 Januari",
+     "Rekaman packing, dan rekaman tangan memegang dua kotak polos. Merek produk jangan terlihat. Satu dokter juga perlu melihat naskah 8 Januari."
+    ],
+    [
+     "Paling lambat 8 Januari",
+     "Cek alur pemesanan di naskah 9 Januari."
+    ],
+    [
+     "Paling lambat 11 Januari",
+     "Satu dokter melihat video injeksi."
+    ],
+    [
+     "Paling lambat 13 Januari",
+     "Satu atau dua ulasan toko yang boleh dipakai."
+    ],
+    [
+     "Kapan saja",
+     "Tangkapan layar Insights, supaya hasil simpan dan bagikan ikut dihitung."
+    ]
+   ]
+  }
+ ]
+}
