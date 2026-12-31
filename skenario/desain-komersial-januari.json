@@ -1,0 +1,39 @@
+{
+ "sasaran": "klinik",
+ "topik": "Untuk klinik",
+ "halaman": [
+  {
+   "tata": "gambar",
+   "judul": "Rejuran *HB+*",
+   "sub": "Skin booster dengan PN",
+   "gambar": "studio/aset-konten/klinik-kom-rejuran-hb.png",
+   "topik": "Skin booster"
+  },
+  {
+   "tata": "gambar",
+   "judul": "Juvelook",
+   "sub": "PLA dan HA, 50 mg per vial",
+   "gambar": "studio/aset-konten/klinik-kom-juvelook.png",
+   "topik": "Skin booster"
+  },
+  {
+   "tata": "gambar",
+   "judul": "Gouri",
+   "sub": "Polycaprolactone injectable",
+   "gambar": "studio/aset-konten/klinik-kom-gouri.png",
+   "topik": "Skin booster"
+  },
+  {
+   "tata": "gambar",
+   "judul": "Elasty *D*",
+   "sub": "Filler, 1 ml per syringe",
+   "gambar": "studio/aset-konten/klinik-kom-elasty-d.png",
+   "topik": "Filler"
+  },
+  {
+   "tata": "gambar",
+   "judul": "Produk Korea *untuk klinik*",
+   "gambar": "studio/aset-konten/klinik-kom-tiga.png"
+  }
+ ]
+}

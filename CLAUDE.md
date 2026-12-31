@@ -71,7 +71,7 @@ Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "
 
 - Cari dulu dengan `node alat/studio.mjs daftar KATA`. Aset yang cocok tidak dibuat ulang. Wajah selalu baru di tiap konten.
 - Satu gambar sekitar 2 menit. Beri tahu pemilik, lalu kerjakan bagian lain sambil menunggu. Jalankan paling banyak dua sekaligus.
-- **Kemasan tidak pernah digambar AI**, karena huruf kecilnya salah. Produk selalu foto asli: `alat/desain.mjs` memasangnya otomatis lengkap dengan bayangan aslinya. `node alat/studio.mjs tempel` hanya bila pemilik meminta produk di atas latar tertentu.
+- **Kemasan tidak pernah digambar AI**, karena huruf kecilnya salah. Produk selalu foto asli: `alat/desain.mjs` memasangnya otomatis lengkap dengan bayangan aslinya. Untuk foto komersial produk di meja batu atau kaca: `node alat/studio.mjs tempel`, caranya di `gaya-desain.md`.
 - Lihat setiap hasilnya sebelum dikirim. Penilaian ChatGPT adalah bahan, bukan keputusan.
 - Berkas berawalan `klinik-` memperlihatkan merek, jadi hanya untuk materi klinik.
 - Judul, logo, harga, dan klaim dipasang Anda, tidak pernah oleh AI gambar.
@@ -82,6 +82,7 @@ Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "
 Gayanya disetujui pemilik 31 Des 2026 dan tidak diganti-ganti. Story tidak dibuat, kecuali pemilik meminta.
 
 1. Baca isi kontennya di `pengetahuan/instagram/plan.json`.
+   **Carousel baru: cari acuannya di Pinterest dulu** (pelan, paling banyak 5 halaman, berhenti bila ada peringatan). Kirim tiga acuan bernomor dengan saran Anda, tunggu angkanya, baru mendesain. Dilewati bila pemilik sudah memberi acuan atau hanya merevisi. Hindari foto penuh berjudul besar yang serba biru pucat di setiap halaman; itu ditolak pemilik 1 Jan 2027.
 2. Baca `pengetahuan/gaya-desain.md`: gaya foto, huruf, warna, jenis kotak, dan contoh perintah untuk ChatGPT.
 3. Tentukan gambar yang dibutuhkan per halaman. Foto produk dari `aset/produk` (`node alat/produk.mjs KATA`) jadi pusatnya untuk materi klinik. Untuk foto kulit, wajah, dan bahan: buat lewat `alat/studio.mjs` dengan permintaan yang ditulis khusus untuk konten itu, lalu pakai di `"gambar"`. Bila pemilik lebih suka foto Canva, beri kata kuncinya dan tunggu kirimannya.
 4. Salin `skenario/desain-stok-skin-booster.json`, ubah isinya, lalu `node alat/desain.mjs skenario/NAMA.json hasil/FOLDER`.

@@ -46,12 +46,20 @@ Putih `#f9fbfe` selalu paling banyak, lalu biru muda `#dfe8f3`, biru `#b4c3dc`, 
 |---|---|
 | **Foto produk** | `node alat/produk.mjs rejuran` untuk nama fotonya. Lihat gambarnya: `node alat/produk.mjs lembar hasil/draf/produk.jpg rejuran` |
 | Foto produk baru dari pemilik | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"`, lalu lihat hasilnya |
-| **Bahan dasar** | `"foto:serum"`, `air`, `kertas`, `kain`, `cawan`, `jendela`, `nampan`. Untuk konten penting, minta foto baru ke ChatGPT supaya tidak berulang |
+| **Bahan dasar** | `"foto:serum"`, `air`, `kertas`, `kain`, `cawan`, `jendela`, `nampan`, `tetes`, `laut`, dan meja `batu`, `kaca`. Untuk konten penting, minta foto baru ke ChatGPT supaya tidak berulang |
 | **Kulit dan wajah** | ChatGPT, `node alat/studio.mjs gambar`. Selalu orang baru di tiap konten |
 | Lapisan kulit | `"bank:lapisan@2"` (3D sendiri) |
 | Kiriman pemilik | Simpan di `hasil/FOLDER/aset/`, lalu pakai lewat `"gambar"` |
 
 **Foto bermerek hanya untuk materi klinik** (`"sasaran": "klinik"`). Foto yang memperlihatkan nomor lot atau tanggal ditolak otomatis. Atur potongan foto dengan `fokus` dan `zoom`; mata, hidung, dan bibir tidak tertutup judul.
+
+### Foto komersial produk
+Diminta pemilik 1 Jan 2027. Produk asli berdiri di meja batu atau kaca, bayangannya diambil dari foto studio aslinya. Contoh: `skenario/desain-komersial-januari.json`.
+1. `node alat/studio.mjs tempel NAMA foto:batu juvelook-kotak 44 88 43` (atau `foto:kaca`). Angkanya: titik tengah, garis bawah, dan tinggi produk dalam persen. Kotak lebar tingginya 22 sampai 26, kotak tegak 40 sampai 48.
+2. Beberapa produk: ulangi dengan hasil sebelumnya sebagai latar, dari kiri ke kanan.
+3. Pakai di tata `gambar`. Lihat hasilnya: tulisan tidak menyentuh kotak, bayangan jatuh ke kanan.
+
+Ini bukan podium: mejanya rata dan memenuhi lebar foto.
 
 ### Perintah ke ChatGPT
 Satu foto, satu subjek. Tidak pernah meminta poster, tulisan, atau kemasan.

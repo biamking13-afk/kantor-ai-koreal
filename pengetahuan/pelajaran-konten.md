@@ -99,3 +99,8 @@ Menggantikan angka Ads Manager di atas sebagai patokan terbaru.
 - Yang dibaca: 68 reel terbaru dan 7 reel tersemat dari 5 akun kulit dan kecantikan Indonesia. Angkanya di `instagram/hook-instagram.tsv`.
 - Temuan: pertanyaan penonton soal benda sehari-hari paling jauh melampaui angka biasa akunnya (batu tawas 69x, baby oil 15x, niacinamide 14x). Tiga kebiasaan atau tiga cara menyusul (10x). Judul "masalah" yang berdiri sendiri biasa saja.
 - Batasnya: 5 akun dan satu hari pengamatan. Reel yang baru sehari tayang angkanya masih naik. Akun itu jauh lebih besar dari Koreal, jadi polanya petunjuk, bukan jaminan.
+
+## 1 Jan 2027: carousel 16 Januari ditolak
+- Kata pemilik: "kamu ga nanya dulu ke pinterest design yg bagus buat content yg saya inginkan ... ini jelek banget".
+- Yang ditolak: foto satu halaman penuh dengan judul besar di atasnya, serba biru pucat, isi tiap halaman hampir sama.
+- Tindakan: cari acuan Pinterest dulu (pelan, paling banyak 5 halaman), baru mendesain.
