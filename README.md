@@ -62,7 +62,7 @@ Pilihan maskot: **1** Dokter Koreal, **2** Maskot tetesan, **3** Keduanya, **4**
 
 Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, aplikasi ChatGPT yang sudah login (untuk gambar), dan ruang kosong 15 GB.
 
-1. Ambil isinya dari GitHub. Repositori ini privat, jadi masuk dulu dengan akun yang punya akses.
+1. Ambil isinya dari GitHub. Bila repositorinya sedang privat, masuk dulu dengan akun yang punya akses.
 
    ```bash
    brew install gh
@@ -91,6 +91,20 @@ Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, a
    ```
 
 3. Sambungkan Claude, Telegram, dan Meta Ads. Langkahnya ada di [BACA-DULU.md](BACA-DULU.md) bagian 2. Dilakukan sekali untuk tiap laptop.
+
+## Pindah ke laptop lain
+
+Isi kantor, foto produk, gaya desain, dan rencana konten ikut dari GitHub. Yang berikut **tidak ikut**, supaya rahasia tidak tersebar, jadi disambungkan lagi di laptop baru:
+
+| Yang tidak ikut | Yang dilakukan di laptop baru |
+|---|---|
+| Token bot Telegram | Diisi sendiri lewat `./sambung-telegram.sh` |
+| Login Claude dan Meta Ads | Masuk lagi, langkahnya di [BACA-DULU.md](BACA-DULU.md) |
+| Login ChatGPT | Pasang aplikasi ChatGPT di Mac, lalu masuk dengan akun yang berlangganan |
+| Suara AI | Diunduh otomatis oleh `./pasang.sh` |
+| Video mentah dan foto buatan ChatGPT | Bila perlu, salin sendiri folder `hasil/` dan `studio/aset-konten/` |
+
+Matikan bot di laptop lama dulu (`/exit`). Satu bot Telegram hanya bisa menyala di satu laptop.
 
 ## Upgrade
 
