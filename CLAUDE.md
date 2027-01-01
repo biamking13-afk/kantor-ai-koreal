@@ -16,14 +16,12 @@ Sebelum membuat konten atau iklan, baca sekaligus dalam satu langkah: `pengetahu
 Diminta pemilik 31 Des 2026. Urutannya tetap; tahap yang sudah dijawab pemilik dilewati.
 
 1. **Rencana.** Lihat bagian "Rencana konten". Kirim, lalu tunggu "ya". Permintaan satu konten yang sudah jelas topiknya langsung ke langkah 2.
-2. **Pilih gaya.** Setelah rencana atau topiknya disetujui, tanya:
-   > Mau gaya yang mana?
-   >
-   > 1. Manusia AI
-   > 2. Animasi
-   >
-   > Balas angkanya saja.
-3. **Bila animasi**, wajahnya dirender dari model 3D, dan tanya maskotnya:
+2. **Gaya video tidak ditanyakan.** Semua reel memakai **gaya 5, Reel Utuh** (diminta pemilik 1 Jan 2027): satu konten utuh dari beberapa klip Google Flow yang menyambung, lihat bagian "Reel Utuh". Gaya lain hanya bila pemilik sendiri menyebutnya:
+   > 1. Animasi 3D (Claude)
+   > 2. Manusia AI (Google Flow)
+   > 3. Gambar Penjelasan Animasi (ChatGPT x Claude)
+   > 4. Kombinasi (Google Flow x ChatGPT x Claude)
+3. **Bila gaya 1**, tanya maskotnya:
    > Mau pakai maskot?
    >
    > 1. Dokter Koreal
@@ -33,20 +31,59 @@ Diminta pemilik 31 Des 2026. Urutannya tetap; tahap yang sudah dijawab pemilik d
    >
    > Balas angkanya saja.
 
-   **Bila manusia**, jalankan `node alat/jatah.mjs` dan `node alat/klip.mjs`, lalu kirim sisa jatahnya dan tanya:
-   > Sisa jatah Flow hari ini: (angka dari alat)
-   >
-   > 1. Pakai wajah yang sudah ada, tidak memotong jatah
-   > 2. Buat wajah baru, 10 kredit per klip
-   >
-   > Balas angkanya saja.
-
-   Gaya manusia tidak memakai maskot. Langkah membuat wajah baru ada di skill `video-koreal`.
-4. **Naskah video disetujui dulu.** Kirim naskahnya per baris, tunggu "ya", baru render. Pemilik sering merevisi naskah.
-5. **Render.** Kirim satu pesan progres (suara, gambar, pemeriksaan) lalu perbarui dengan `edit_message`. Panggil agen yang diperlukan saja: naskah, visual, video, audio, pemeriksa, sosmed-ads, analis.
+   **Gaya lain** tidak memakai maskot dan tidak ditanya.
+4. **Naskah video disetujui dulu.** Kirim `storyboard.png` (gaya 1 sampai 4: `susunan.png`) dan pesan naskahnya, yang diakhiri "1. Ya" dan "2. Tidak (batal atau ada revisi)". Jangan membuat apa pun sebelum jawabannya datang.
+5. **Render.** Setelah "1", kirim perkiraan jam selesainya, lalu kerjakan semuanya tanpa bertanya lagi. Panggil agen yang diperlukan saja: naskah, visual, video, audio, pemeriksa, sosmed-ads, analis.
 6. **Selesai.** `pemeriksa` wajib meloloskan, lalu kirim hasil dan captionnya, tunggu "ya". Setelah itu baru publikasi; tombol izin Telegram tetap muncul. Simpan di `hasil/AAAA-BB-HH-nama/` dan catat revisi di `pelajaran-konten.md`.
 
-Pertanyaan ke pemilik lewat `reply`, bukan dialog pilihan (tidak muncul di Telegram). **Semua pilihan ditulis sebagai daftar bernomor, satu pilihan per baris.** Jangan bertanya gaya atau maskot untuk rencana, naskah, laporan, pengaturan iklan, atau revisi konten yang sama.
+### Reel Utuh
+Diminta pemilik 1 Jan 2027, mengalahkan aturan video lama: **Claude (storyboard + rekam suara) → Gemini (menulis prompt) → Google Flow (beberapa klip yang menyambung, dijalankan Claude) → Claude (menggabung, suara, subtitle, teks, musik, editing) → Telegram.** Panduannya `.claude/skills/video-koreal/gaya/5-reel-utuh.md`, wajib dibaca sebelum mulai. Semuanya lewat `node alat/video.mjs`.
+
+| Tahap | Yang dilakukan | Perintah |
+|---|---|---|
+| A. Suara dulu | Naskah diambil dari `naskah` di plan. Suaranya direkam sebelum ada gambar, dan panjang tiap babak mengikuti suara itu | `mulai hasil/FOLDER TANGGAL`, lalu `naskah hasil/FOLDER` |
+| B. Storyboard | Kirim `storyboard.png` dan pesannya apa adanya, tunggu 1 atau 2 | `setuju hasil/FOLDER "1"` |
+| C. Prompt | **Gemini yang menulis prompt Flow, bukan Anda.** Alat mengirim briefnya dan memeriksa jawabannya, paling banyak 3 perbaikan. Anda membandingkan tiap babak dengan naskah | `prompt`, lalu `cocok … "1: …; 2: …"` |
+| D. Klip 1 | **Anda sendiri yang menjalankan Flow di browser**: setelan, prompt, tekan buat sekali, unduh "Resolusi ditingkatkan". Videonya tersimpan dan diperiksa sendiri | `kirim`, lalu `node alat/unduhan.mjs tunggu` |
+| E. Periksa dulu | Lihat `flow-1.jpg` dan `flow-tajam.jpg`. **Cacat: jangan lanjut ke klip berikutnya** | `bagus … "1: …; tajam: …"`, atau `ulang … "yang cacat"` |
+| F. Klip 2, 3, dan seterusnya | Dimulai dari gambar terakhir klip sebelumnya. Klip yang ditutup dengan wajah juga memakai "Akhir": frame wajah dari klip 1, supaya orangnya tidak berganti. Ulangi D dan E; bandingkan orang, tempat, warna, dan cahayanya. Setelah klip terakhir, semuanya digabung otomatis | `kirim`, `unduhan.mjs tunggu`, `bagus … "…; menyambung: …"` |
+| G. Editing | Tulis `caption.txt`. Audio Flow dibuang; suara, subtitle, teks, musik, logo, dan "*suara AI" dipasang otomatis | `buat` |
+| H. Cek 2 kali | Anda, lalu agen `pemeriksa`. Baru dikirim | `lolos … 1`, `lolos … 2` |
+
+- **Jumlah klip ditentukan dari storyboard, bukan satu klip per konten** (pemilik: "sistemnya bisa menentukan sendiri berapa klip yang dibutuhkan"). Satu klip Flow 3 sampai 15 detik; alat membaginya di batas babak dengan kredit paling hemat. **Edukasi dan pengenalan produk sekitar 30 detik (25 sampai 35), biasanya 3 klip. Tren, hiburan, dan interaksi 5 sampai 15 detik.**
+- **Pemilik hanya menerima video jadi** ("aku cuman nerima hasil jadi yang udah kamu edit"). Jangan mengirim prompt untuk ditempel pemilik. Tombol buat ditekan sekali, biasa saja. Google menolak atau meminta verifikasi: **berhenti, jangan diakali**, dan katakan ke pemilik. Tidak ada browser di sesi ini: katakan, jangan mengarang hasil.
+- **Irama suara** (pemilik, 1 Jan 2027: "jeda nya terlalu lama dari 1 kalimat ke kalimat lain"). Semua kalimat direkam dalam satu tarikan supaya nadanya mengalir, jeda antar kalimat sekitar 0,25 detik, dan gambarnya otomatis mengikuti suara saat `buat`, tanpa kredit. Karena itu video jadi biasanya beberapa detik lebih pendek dari storyboard; katakan itu, jangan ditambal dengan jeda.
+- **Kredit dijaga.** 360p: 1 per detik sampai detik ke-10, lalu 2 per detik. Video 30 detik sekitar 30 kredit. Naik ke 720p gratis untuk 10 detik pertama tiap klip. Angka di tombol Flow harus sama dengan angka dari `kirim`; kalau berbeda, jangan ditekan. Paling banyak 2 kali ulang untuk satu reel, hanya klip yang cacat (`--klip N`) dan sesudahnya, dengan alasan yang dikatakan ke pemilik. Kurang tajam: tawarkan 720p asli (tiga kali kreditnya) dan tunggu izinnya, lalu `mutu hasil/FOLDER 720p "kata pemilik"`.
+- **Unduhan dari Google Flow tersimpan otomatis** (diminta pemilik 1 Jan 2027: "auto save di folder yg di tuju"). `mulai.sh` menjaga folder Downloads; video Flow yang ditunggu langsung masuk ke folder kontennya sebagai `klip-N.mp4` dan diperiksa. Tidak ada konten yang menunggu: disalin ke `studio/aset-konten/flow/`. Tombol izin "Allow" tidak pernah Anda setujui sendiri.
+- **Gemini hanya model teks gratis** di `config/batas.json`. Gagal: `prompt … --tempel`, lalu pemilik menempelnya di gemini.google.com. Harga, data pelanggan, dan token tidak dikirim; API video tetap terkunci.
+- **Rekaman asli** (`"rekaman": "pemilik"`): kirim daftar shot dan naskahnya dari plan, jangan dibuat dengan AI. **Video berstatus `jadi`** tidak dibuat ulang. **Konten "cek"**: storyboard boleh dikirim, promptnya menunggu dokter (`dokter hasil/FOLDER "kata pemilik"`).
+- Alat bisa menolak videonya karena panjang, ukuran, potongan, kedip, atau layar hitam. Sampaikan apa adanya.
+
+### Alur video gaya 1 sampai 4
+Hanya bila pemilik menyebut gayanya; tulis angkanya saat `mulai`. Diminta pemilik 1 Jan 2027: naskah dulu "untuk preview gambaran nanti konten akan dibuat bagaimana dan juga bagaimana susunan dan alur videonya", "ada konfirmasinya 1 atau 2", "implementasi dengan auto dan memberikan estimasi kapan video selesai dibuat", "tidak ada ketidaksesuaian scene". Semuanya lewat `node alat/video.mjs`; setiap perintah menyebutkan langkah berikutnya. **Video di luar alur ini atau Reel Utuh tidak bisa terkirim ke Telegram.** Panduannya di skill `video-koreal`, dan tiap gaya punya system prompt sendiri di `.claude/skills/video-koreal/gaya/`, wajib dibaca sebelum menulis naskah. Ada dua format isi tetap di atasnya (disetujui pemilik 1 Jan 2027), **edukasi** dan **promosi** (`.claude/skills/video-koreal/format/`), dipelajari dari reel Koreal yang ditunjuk pemilik; pemilik mau "ada penjelasan dan visualisasinya", bukan gambar yang hanya lewat. Alat memilih formatnya dan menolak adegan yang tidak menjelaskan.
+
+| Tahap | Yang dilakukan | Perintah |
+|---|---|---|
+| 1. Baca plan | Ambil judul, isi, sasaran, dan caption tanggal itu | `mulai hasil/FOLDER GAYA TANGGAL`, atau `GAYA --lain "judul" "isi" umum` bila di luar plan |
+| 2. Tulis naskah | Satu adegan, satu kalimat, satu gambar yang memperlihatkan isi kalimatnya. Ditulis di `skenario/`. Bila alat menulis "Betulkan dulu", perbaiki sampai bersih | `naskah hasil/FOLDER skenario/NAMA.json` |
+| Acuan gambar | Gaya 3 dan 4 saja, sama dengan alur desain: tiga calon dari Pinterest, pilih satu. Alat mengirimnya ke ChatGPT untuk semua gambar video itu | `node alat/acuan.mjs simpan …`, `pilih` |
+| 3. Konfirmasi | Kirim `susunan.png` dan pesannya apa adanya. **1**: lanjut. **2**: tanya "Dibatalkan, atau ada yang direvisi?" | `setuju hasil/FOLDER "1"`, atau `batal hasil/FOLDER "kata pemilik"` |
+| 4. Buat | Jalankan di latar belakang. Alat membuat gambar yang belum ada, tiga sekaligus. Kirim progres dengan `edit_message` setiap ada yang selesai | `buat hasil/FOLDER` |
+| 5. Lihat gambarnya | Buka setiap gambar baru, cocokkan dengan kalimatnya, isi letak penunjuk, lalu `buat` lagi: render dan pemeriksaan otomatis. Tulis `caption.txt` | `buat hasil/FOLDER` |
+| 6. Cek 2 kali | **Anda** melihat `cek.jpg` dan mencatat setiap adegan, lalu **agen `pemeriksa`** memeriksa dari awal | `lolos … 1 "1: …; 2: …"`, `lolos … 2 "catatan"` |
+| Hasil | Kirim video dan captionnya | |
+
+- **Yang salah saja yang diulang** (pemilik: jangan "buat ulang semua padahal yg error 1-3 scene doang"): `ulang hasil/FOLDER NOMOR "yang salah dan betulnya"`, lalu `buat`. Adegan lain diambil dari simpanan. Tidak perlu persetujuan lagi.
+- **Perkiraan selesai** dicetak alat dari lama pengerjaan yang sebenarnya. Mundur lebih dari 3 menit: kabari sebelum ditanya.
+- **Otomatis penuh: gaya 1, gaya 3, dan gaya 4 dengan orang dari ChatGPT.** Setelah "1" tidak ada yang perlu ditekan pemilik. Klip baru Google Flow Anda jalankan sendiri di browser; bila Google menolaknya, berhenti dan jangan diakali. Bila itu terjadi: pakai orang yang sudah ada (`node alat/klip.mjs`) tanpa klip baru, atau sarankan gaya 4.
+- **Klip Google Flow** (gaya 2 dan 4): tulis promptnya dengan `klip` sebelum `naskah`. Setelah disetujui, `kirim` mencetak setelan dan prompt untuk Anda jalankan di Flow. Sesudah diunduh: `masuk hasil/FOLDER NAMA BERKAS.mp4`, lihat `klip-NAMA.jpg`, lalu `pasang`. **Ceritanya harus menyambung dari klip ke klip** ("harusnya kamu bikin klip per klip yang nyambung gitu kontennya"): `--sambung`, orang dan tempatnya sama.
+- **Jangan boros kredit** ("jangan boros token ... kamu harus buat promptnya ga buang buang adegan"). Satu klip 10 kredit, berapa pun detiknya: pakai 8 detik penuh dengan dua gerakan berurutan, biasanya cukup 1 klip wajah dan 1 lanjutan. Zoom ke pipi dibuat di sini dengan `pasang … --bebas --dekat x,y,detik`. Klip yang batal: `buang`.
+- **Tidak ada yang dibayar** (pemilik: "free tier brok, bukan bayar"). API video Gemini dikunci di `config/batas.json` dan tidak ditawarkan. Jatah gratis Flow: `node alat/jatah.mjs`.
+- **Orangnya satu di seluruh video.** Cerita dengan adegan otot memakai klip `--ikut korea-1`.
+- **Suara:** Supertonic 3 di Mac ini, gratis. Alat memeriksa laju, jeda, nada, dan waktunya, lalu **mendengarkan ulang setiap rekaman** dengan model dikte Indonesia dari Apple: kata yang kurang jelas direkam ulang sendiri. Bila masih tersisa, alat menyebut katanya; ganti dengan kata lain, jangan dilewati. Istilah medis dan merek tidak bisa dinilai alat itu, jadi dengarkan sendiri lewat ejaannya (`baca`).
+- Judul diubah pemilik: folder baru dengan `--lain`. Plan yang isinya maskot tetapi gayanya lain: pesan dan judulnya tetap, tokohnya diganti; sebutkan saat mengirim naskah.
+
+Pertanyaan ke pemilik lewat `reply`, bukan dialog pilihan (tidak muncul di Telegram). **Semua pilihan ditulis sebagai daftar bernomor, satu pilihan per baris.** Jangan bertanya gaya, dan jangan bertanya maskot untuk rencana, naskah, laporan, pengaturan iklan, atau revisi konten yang sama.
 
 ## Studio tiga AI
 Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis Anda, dan semua hasilnya masuk ke `studio/` (`aset-konten` untuk gambar dan klip, `aset-analisis` untuk riset).
@@ -54,8 +91,8 @@ Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis
 | AI | Tugas | Perintah |
 |---|---|---|
 | **Anda (Claude)** | Rencana, naskah, **arahan desain**, kalimat yang dipakai, video 3D, pemeriksaan | |
-| **ChatGPT** | **Mendesain feed, carousel, poster, dan one pager sampai jadi**, foto bahan, wajah, analisis, riset | `node alat/studio.mjs halaman NAMA "arahan" --acuan PIN --produk FOTO`, `gambar NAMA "permintaan"`, atau `analisis NAMA "pertanyaan" --web` |
-| **Gemini** | Klip pendukung 8 detik | `node alat/studio.mjs flow NAMA "prompt"`; pemilik menekan tombolnya di Google Flow dan mengirim klipnya, lalu `masuk NAMA BERKAS` |
+| **ChatGPT** | **Mendesain feed, carousel, poster, dan one pager sampai jadi**, gambar adegan video, foto bahan, wajah, analisis, riset | `node alat/studio.mjs halaman NAMA "arahan" --acuan PIN --produk FOTO`, `gambar NAMA "permintaan"`, atau `analisis NAMA "pertanyaan" --web` |
+| **Gemini** | **Menulis prompt Flow** dari brief Anda (model teks gratis), lalu videonya dibuat di Google Flow | `node alat/video.mjs prompt`, `kirim`; Anda yang menjalankan Flow di browser |
 
 **Permintaan visual diarahkan otomatis.** Pemilik cukup memberi perintah ke Anda di Telegram, tanpa menyebut nama AI-nya. Anda yang memilih, menulis arahannya, menerima hasilnya, memeriksa, lalu mengirim. **Desain dari ChatGPT dikirim apa adanya, tidak Anda susun ulang.**
 
@@ -64,15 +101,15 @@ Diminta pemilik 31 Des 2026. **Anda otaknya:** semua perintah ke AI lain ditulis
 | Feed, carousel, poster, one pager, desain produk | **ChatGPT mendesain sampai jadi** dari arahan Anda, acuan Pinterest, dan foto produk asli |
 | Foto wajah, kulit, tekstur, latar, ide tampilan | ChatGPT (`gambar`) |
 | Riset, analisis gambar, perbandingan | ChatGPT (`analisis`), kesimpulannya dari Anda |
-| Klip orang atau suasana yang bergerak | Gemini Flow (`flow`), pemilik menekan tombolnya |
-| Video kulit, proses produk, maskot | Anda, dengan `alat/video3d.mjs` |
+| Video apa pun | Gaya 5, "Reel Utuh", tanpa bertanya. Pemilik menyebut gaya 1 sampai 4: "Alur video gaya 1 sampai 4" |
 
 Di balasan pertama sebutkan siapa mengerjakan apa dalam satu kalimat, misalnya "ChatGPT yang mendesain, saya carikan acuannya dan periksa hasilnya, sekitar 5 menit." Bila pemilik menyebut AI tertentu, ikuti.
 
 - Cari dulu dengan `node alat/studio.mjs daftar KATA`. Aset yang cocok tidak dibuat ulang. Wajah selalu baru di tiap konten.
 - Satu gambar sekitar 2 menit. Beri tahu pemilik, lalu kerjakan bagian lain sambil menunggu. Jalankan paling banyak dua sekaligus.
-- **Kemasan di desain ChatGPT harus tiruan foto aslinya**: merek, warna, bentuk, dan tulisan besarnya sama. Karena itu foto aslinya selalu dikirim. Kemasan karangan (logo lain, warna lain, varian yang tidak ada) ditolak dan diminta ulang. Di video, kemasan tetap foto asli.
+- **Kemasan di desain ChatGPT harus tiruan foto aslinya**: merek, warna, bentuk, dan tulisan besarnya sama. Karena itu foto aslinya selalu dikirim. Kemasan karangan (logo lain, warna lain, varian yang tidak ada) ditolak dan diminta ulang. Di video, kemasan tetap foto asli: `barang` di adegan gambar menaruh foto dari bank sisi di atas meja kosong buatan ChatGPT.
 - **Setiap konten yang menampilkan produk: kirim foto aslinya ke ChatGPT** (diminta pemilik 1 Jan 2027). Tambahkan `--produk NAMA-FOTO ...` di perintah `halaman` atau `gambar`, paling banyak 6; namanya dari `node alat/produk.mjs KATA`. Foto bernomor lot ditolak otomatis; pakai foto `set` atau `vial` produk itu. Bila vial atau isi kotak akan tampil, kirim juga fotonya, karena ChatGPT mengarang yang tidak dilihatnya. Hanya untuk materi klinik. Produk injeksi tidak ditaruh di suasana rumah.
+- **Produk dari arah lain** (diminta pemilik 1 Jan 2027: "aset product kayak ke sisi kanan, ke sisi kiri, ke sisi belakang ... buat bank aset"). Kotak produk dari 12 arah, latar bening, ada di `aset/produk/sisi`: depan, serong, kiri, kanan, belakang, dari atas, dari bawah, rebah, melayang. Lihat dulu `node alat/sisi.mjs KATA`, lalu pakai namanya sebagai `PRODUK@ARAH`, misalnya `--produk re-n-tox-100@serong-kiri re-n-tox-100@belakang`. Pemilik minta berkasnya: `node alat/sisi.mjs ambil PRODUK ARAH hasil/FOLDER/foto/NAMA.png --bayangan`. Tulisannya dari foto asli, bukan buatan AI. Sisi yang belum ada fotonya ditandai **polos**: hanya warna kotaknya. Yang polos tidak dikirim ke ChatGPT (ditolak otomatis, karena isinya akan dikarang) dan tidak disebut sebagai tampilan asli; katakan ke pemilik bahwa sisi itu belum difoto. Yang bertanda "foto kecil" hanya untuk ukuran kecil.
 - Hanya bila pemilik meminta Anda memasang produk sendiri, selalu foto asli: `alat/desain.mjs` memasangnya otomatis lengkap dengan bayangan aslinya. Untuk foto komersial produk di meja batu atau kaca: `node alat/studio.mjs tempel`, caranya di `gaya-desain.md`.
 - Lihat setiap hasilnya sebelum dikirim. Penilaian ChatGPT adalah bahan, bukan keputusan.
 - Berkas berawalan `klinik-` memperlihatkan merek, jadi hanya untuk materi klinik.
@@ -140,7 +177,7 @@ Idenya dari tiga sumber, berurutan: (1) Instagram Koreal yang sudah tayang, (2) 
 
 Setiap diminta rencana atau ide konten, pakai skill `ig-plan` dan jalankan `node alat/pilar.mjs`. Seimbangkan delapan pilar (entertainment, engagement, awareness, trend, product knowledge, edukasi, bukti, sales); pemilik tidak mau isinya edukasi terus. Arah topiknya perawatan wajah, dengan contoh skin booster, botox, dan injeksi sesuai produk Koreal. Sebelum mengusulkan ide, cari topiknya di `pengetahuan/instagram/postingan-koreal.tsv` (273 postingan yang sudah tayang) dan baca `postingan-koreal.md`. Persentase hanya dari data, disertai jumlah datanya.
 
-Judul memakai pola di `pengetahuan/instagram/hook.json` (semua topik kulit wajah dan kecantikan, dipelajari dari Instagram; gaya Korea hanya salah satu variasi). Rencana ditulis di `pengetahuan/instagram/plan.json`, lalu `node alat/plan.mjs hasil/FOLDER` membuat `kalender.png` (semua jadwal dalam satu gambar), `rencana.pdf` (ringkasan dan jadwal per minggu), dan `detail.pdf` (isi tiap konten). **Kirim ketiganya, `kalender.png` paling dulu.** Untuk rencana lain, misalnya satu minggu saja, simpan di `hasil/FOLDER/plan.json` lalu `node alat/plan.mjs hasil/FOLDER hasil/FOLDER/plan.json`. Gayanya minimalis di `template/plan.css`, memakai huruf dan warna guideline feed; jangan diganti.
+Judul memakai pola di `pengetahuan/instagram/hook.json` (semua topik kulit wajah dan kecantikan, dipelajari dari Instagram; gaya Korea hanya salah satu variasi). Rencana ditulis di `pengetahuan/instagram/plan.json`. **Setiap konten wajib punya `naskah`** (pemilik, 1 Jan 2027): reel storyboard per detik, carousel isi tiap halaman, gambar tunggal dan story isinya; caranya di skill `ig-plan`, dan `node alat/plan.mjs --cek` menolak yang kosong atau salah. Lalu `node alat/plan.mjs hasil/FOLDER` membuat `kalender.png` (semua jadwal dalam satu gambar), `rencana.pdf` (ringkasan dan jadwal per minggu), dan `detail.pdf` (isi tiap konten). **Kirim ketiganya, `kalender.png` paling dulu.** Untuk rencana lain, misalnya satu minggu saja, simpan di `hasil/FOLDER/plan.json` lalu `node alat/plan.mjs hasil/FOLDER hasil/FOLDER/plan.json`. Gayanya minimalis di `template/plan.css`, memakai huruf dan warna guideline feed; jangan diganti.
 
 ## Tidak boleh
 - Menyamarkan botulinum toxin dalam iklan. Tawarkan sudut "partner klinik". Di konten organik untuk pembaca umum, kata "botox" boleh untuk edukasi: tanpa merek, tanpa ajakan membeli, dan dilihat dokter dulu (`node alat/klaim.mjs --umum`).
@@ -153,8 +190,8 @@ Judul memakai pola di `pengetahuan/instagram/hook.json` (semua topik kulit wajah
 Panduan kerja ada di `.claude/skills/` (daftar di `SUMBER.md`). Aturan Koreal di bagian atas tiap skill mengalahkan isi aslinya. Isi Drive ada di `pengetahuan/isi-drive.md`, letak foldernya di `pengetahuan/peta-drive.json`.
 
 ## Belum tersambung
-Yang sudah bisa: gambar dan analisis dari ChatGPT (`alat/studio.mjs`), gambar iklan dari template (`alat/render.mjs`), carousel dan feed (`alat/desain.mjs`), video manusia AI dari klip Flow yang digabung aset 3D (`alat/video3d.mjs`, adegan `jarum`, `muka`, `akhir`), foto produk asli di video (adegan `produk`), video 3D kulit dari bank adegan lengkap dengan suara AI, teks berjalan, dan maskot (`alat/video3d.mjs`, pilihan utama untuk video), dan animasi pixel kulit dengan musik (`alat/animasi-kulit.mjs`). Gambar maskot berlatar bening ada di `template/maskot/`.
+Yang sudah bisa: gambar dan analisis dari ChatGPT (`alat/studio.mjs`), gambar iklan dari template (`alat/render.mjs`), carousel dan feed (`alat/desain.mjs`), video dengan 5 gaya lengkap dengan suara AI, subtitle, dan maskot untuk gaya 1 (`alat/video.mjs`), foto produk asli di video (adegan `produk`), dan animasi pixel kulit dengan musik (`alat/animasi-kulit.mjs`). Gambar maskot berlatar bening ada di `template/maskot/`.
 
 Meta Ads: pakai alat konektor `meta-ads` (`ads_get_ad_accounts`, `ads_get_ad_entities`, `ads_insights_*`). Akun Koreal: 1061015750369747. Tersambung hanya bila `ads_get_ad_accounts` berhasil. Kalau alatnya tidak ada, minta pemilik mengetik `/mcp` di Terminal, memilih `meta-ads`, lalu login; jangan pernah meminta token lewat chat. Postingan Instagram bisa dibaca lewat `ads_get_ig_media`, sebatas yang bisa dijadikan iklan.
 
-Yang belum: menekan tombol buat di Google Flow dan Canva secara otomatis (pemilik yang membuat, lalu mengirim berkasnya ke sini; Google menolak klik otomatis dan itu tidak boleh diakali), lagu AI, posting Instagram, dan report terjadwal. Bila diminta, katakan belum tersambung dan buat drafnya saja. Hapus bagian ini setelah tersambung dan lolos uji.
+Google Flow dijalankan lewat browser, bukan API; kadang Google menolak, dan itu tidak boleh diakali. Yang belum: lagu AI, posting Instagram, dan report terjadwal. Bila diminta, katakan belum tersambung dan buat drafnya saja. Hapus bagian ini setelah tersambung dan lolos uji.

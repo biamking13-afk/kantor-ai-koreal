@@ -44,3 +44,10 @@ h3 { font-size: 32px; font-weight: 500; color: var(--navy) } dl + h3 { margin-to
 .kal article .tg { align-self: start } .kal header h1 { font-size: 96px } .kal article .tg b { font-size: 46px } .kal article .tg span { font-size: 27px }
 .kal article h2 { font-size: 32px; line-height: 1.24 } .kal article p { font-size: 26px; margin-top: 8px; align-items: center } .kal i { font-size: 24px }
 .kal footer { padding-top: 34px }
+
+/* naskah per babak, halaman, atau layar */
+.naskah { margin-top: 26px } .naskah.lanjut { margin-top: 0 } .naskah h3 { margin-bottom: 12px }
+.babak { display: grid; grid-template-columns: 116px 1fr; padding: 16px 0 18px; border-top: 2px solid var(--biru) }
+.babak > b { font-weight: 400; font-size: 34px; color: var(--birutua) } .babak p { font-size: 27px; line-height: 1.38; color: var(--birutua) }
+.babak .ucap { font-size: 32px; line-height: 1.32; font-weight: 500; color: var(--navy); margin-bottom: 4px } .babak em { font-style: normal; color: var(--navy) }
+.sambung header h1 { font-size: 40px; letter-spacing: -.02em; margin-left: 0 } /* halaman lanjutan: judulnya kecil, tempatnya untuk isi */

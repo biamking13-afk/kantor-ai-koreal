@@ -23,15 +23,34 @@ Baca sebelum membuat konten apa pun. Kalau berkas lain berbeda soal gaya, durasi
 ## Desain gambar
 Gaya feed disetujui 31 Des 2026: foto nyata seperti majalah kecantikan, putih kebiruan, produk asli, judul Poppins tebal dengan satu bagian Playfair Display miring (menggantikan Bodoni, pemilik 1 Jan 2027). Tidak suka tampilan "AI slop", podium dengan gapura dan bola, serta gaya yang berganti-ganti. Bahasanya sopan, memakai "Anda". Aturannya di `gaya-desain.md`.
 
-## Dua gaya video
-| | Manusia AI | Animasi |
-|---|---|---|
-| Wajah | Klip Google Flow, tampak nyata | Model 3D |
-| Dalam kulit | Aset 3D sendiri | Aset 3D sendiri |
-| Tempo | 15 sampai 21 detik. Wajah sekitar 2 detik di awal dan 3 detik di akhir, perpindahan 0,3 detik | 20 sampai 30 detik, kamera pelan |
-| Maskot | Tidak dipakai | Ditanyakan dulu |
+## Reel Utuh, gaya bawaan
+Diminta pemilik 1 Jan 2027 sebagai revisi tetap, mengalahkan aturan video lama. Panduannya `.claude/skills/video-koreal/gaya/5-reel-utuh.md`.
+- **Satu konten dibagi menjadi beberapa klip Google Flow sesuai content plan**, lalu digabung Claude: "bukan membatasi satu konten hanya menjadi satu klip". Klipnya harus terasa satu video: orang, tempat, warna, dan cahaya sama.
+- **Edukasi dan pengenalan produk sekitar 30 detik.** 5 sampai 15 detik hanya untuk tren, hiburan, atau video singkat.
+- Pemilik hanya menerima video yang sudah diedit. Claude yang menjalankan Flow. Gaya tidak ditanyakan lagi, kecuali pemilik menyebut gaya 1 sampai 4.
+- Suara direkam sebelum gambar. Prompt Flow ditulis Gemini dari brief Claude. Setiap klip diperiksa sebelum klip berikutnya dibuat.
+- Setiap konten di rencana wajib punya naskah.
+- Minimalis, estetik, bersih: putih murni dan biru debu, sedikit mawar, cahaya siang dari kiri, tidak silau, kulit nyata dengan pori, kamera tenang. Tidak ada kedip, fade hitam, atau ganti scene mendadak.
+- Subtitle dan teks layar bersih: Poppins, navy atau putih sesuai latar, tanpa garis tepi tebal.
+
+## Empat gaya video lain
+Hanya bila pemilik menyebutnya. Diminta pemilik 1 Jan 2027. Panduan lengkap tiap gaya: `.claude/skills/video-koreal/gaya/`.
+
+| | 1. Animasi 3D | 2. Manusia AI | 3. Gambar Penjelasan Animasi | 4. Kombinasi |
+|---|---|---|---|---|
+| Dibuat oleh | Claude | Google Flow, disatukan Claude | ChatGPT, digerakkan Claude | Ketiganya |
+| Orang | Model 3D | Klip, tampak nyata | Foto ChatGPT | Klip atau foto ChatGPT, satu orang |
+| Dalam kulit | Bank 3D | Bank 3D | Gambar yang berubah keadaan | Bank 3D dan gambar |
+| Panjang | 15 sampai 30 detik | 12 sampai 21 detik | 12 sampai 30 detik | 15 sampai 30 detik |
+| Maskot | Ditanyakan dulu | Tidak | Tidak | Tidak |
+| Otomatis | Penuh | Klip baru lewat Flow di browser, dijalankan Claude | Penuh | Penuh bila orangnya dari ChatGPT |
 
 Gaya manusia harus banyak adegan. Versi yang isinya hanya klip wajah ditolak: "scene nya dikit bgt". Gabungkan dengan jarum, lapisan kulit, dan efek produk. Jangan memakai pembuka kedip atau kulit yang berubah perlahan.
+
+## Dua format video
+**Disetujui pemilik sebagai format tetap, 1 Jan 2027** ("Ya, jadikan tetap"). Contoh acuannya `hasil/2027-01-01-contoh-edukasi` dan `hasil/2027-01-01-contoh-promosi`. Yang disetujui gayanya; kedua video itu sendiri belum disetujui untuk tayang.
+
+Pemilik menunjuk empat reel Koreal (1 Jan 2027): tiga edukasi otot dan botox, satu promosi produk. Katanya: "di video itu kan jelek banget cuman gitu, kalo kamu ada penjelasan dan visualisasinya gitu lebih bagus". Gambarnya disukai (kulit bening sampai otot, garis menyala, orang profesional, produk asli), yang kurang penjelasannya: label Inggris, kecil, tidak diucapkan, dan produk hanya lewat. Panduannya di `.claude/skills/video-koreal/format/`.
 
 ## Alur video proses produk atau injeksi (gaya animasi)
 Satu gerakan kamera, **tanpa transisi potong**:
@@ -45,11 +64,13 @@ Durasi 20 sampai 30 detik. Boleh lebih, bahkan di atas 1 menit, kalau ceritanya 
 ## Suara dan teks
 - Wajib ada narasi yang menjelaskan prosesnya.
 - Teks dan label tidak boleh menutupi jarum, cairan, wajah, atau bagian yang sedang dijelaskan.
-- Suara AI sudah aktif lewat isian `ucap` di `alat/video3d.mjs`. Keterangan "*suara AI" kecil di kiri bawah terpasang sendiri (bentuknya pilihan pemilik, 1 Jan 2027) dan tidak dihapus karena syarat lisensi suaranya.
+- Suara AI sudah aktif lewat isian `ucap` di skenario. Tanpa maskot, suaranya `narator` (F3, perempuan, nada paling hidup dari lima suara yang diukur 1 Jan 2027); maskot memakai suaranya sendiri. Keterangan "*suara AI" kecil di kiri bawah terpasang sendiri (bentuknya pilihan pemilik, 1 Jan 2027) dan tidak dihapus karena syarat lisensi suaranya.
 - Lajunya 25% lebih cepat dari video injeksi pertama. Kata pemilik 31 Des 2026: "cepatin lagi deh suaranya biar ga terlalu lambat". Bila pemilik minta lebih cepat atau lebih pelan, ubah isian `laju`.
 
+- 1 Jan 2027: suaranya "tidak boleh telat, tidak boleh kecepetan, tidak boleh terlalu lama, harus pas dan tidak ada cacat perkataan dan nadanya, tidak ada suara robot". Alat mengukurnya dan mengulang sendiri rekaman yang cacat; jeda antar kalimat sekitar 0,25 detik.
+
 ## Naskah sebelum video
-Jangan merender video sebelum naskahnya disetujui (31 Des 2026: "gausah render video ... naskah nya ada yg mau saya revisi").
+Jangan merender video sebelum naskahnya disetujui (31 Des 2026: "gausah render video ... naskah nya ada yg mau saya revisi"). Sejak 1 Jan 2027 naskahnya dikirim sebagai gambaran video lengkap dengan perkiraan selesai, dan dijawab "1. Ya" atau "2. Tidak". Untuk Reel Utuh, yang dikirim storyboard dengan waktu dari suara yang sudah direkam.
 
 ## Arah topik
 Lebih ke perawatan wajah. Kata pemilik 31 Des 2026: "kontennya itu lebih ke perawatan wajah tapi contoh salah satunya skin booster, botox, atau injeksi sesuai dengan produk koreal". Skincare harian cukup selingan. Fakta bersumber ada di `instagram/hook.json`.
@@ -63,7 +84,7 @@ Pemilik mau judul yang menarik orang yang ingin perawatan. Topiknya semua hal so
 Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 - Pilihan: 1 Dokter Koreal, 2 Maskot tetesan, 3 Keduanya, 4 Tanpa maskot.
 - Dokternya lucu dan menerangkan berbarengan dengan animasi kulit, bukan bergantian.
-- Ditanyakan sekali, hanya setelah pemilik memilih gaya animasi (31 Des 2026). Jangan tanya bila permintaannya sudah menyebut pakai atau tanpa maskot.
+- Ditanyakan sekali, hanya setelah pemilik memilih gaya 1, Animasi 3D (31 Des 2026). Jangan tanya bila permintaannya sudah menyebut pakai atau tanpa maskot.
 - Bila keduanya dipakai: dokter menerangkan, tetesan bicara di bagian cairan dan air, lalu keduanya pamit bersama.
 
 ## Penutup

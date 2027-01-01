@@ -12,14 +12,13 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 |---|---|
 | Rencana konten | Kalender satu gambar, ringkasan PDF, dan detail tiap konten |
 | Naskah dan caption | Judul, isi, deskripsi, hashtag, dan ajakan |
-| Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
-| Video manusia AI | Klip wajah dari Google Flow digabung dengan adegan 3D dan foto produk |
+| Video | Semua reel memakai **Reel Utuh**: Claude menulis storyboard dan merekam suaranya, Gemini menulis prompt, Google Flow membuat beberapa klip yang menyambung sesuai storyboard, Claude menggabung dan mengedit. Edukasi dan produk sekitar 30 detik; tren dan hiburan 5 sampai 15 detik. Sebut gaya lain bila mau: 1. Animasi 3D (Claude) · 2. Manusia AI (Google Flow) · 3. Gambar Penjelasan Animasi (ChatGPT x Claude) · 4. Kombinasi. Naskah dan gambarannya dikirim dulu; setelah Anda balas 1, dikerjakan sampai dua kali dicek. Ada dua format isi: edukasi (kulit dibuka, bagiannya disorot) dan promosi (foto produk asli, kerjanya di lapisan kulit, WhatsApp) |
 | Desain feed dan carousel | Foto produk asli, foto bahan dari ChatGPT, huruf Poppins yang tebal-tipisnya mengikuti peran, Playfair Display tebal miring untuk penekanan, putih kebiruan (aturannya di `pengetahuan/gaya-desain.md`) |
 | Gambar dari ChatGPT | Desain feed, carousel, dan one pager sampai jadi, juga wajah dan tekstur. Claude memberi arahan, acuan, dan foto produk asli, lalu memeriksa |
 | Analisis dari ChatGPT | Pendapat kedua dan riset web, disimpan di `studio/aset-analisis` |
 | Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
 
-**Belum bisa:** posting otomatis ke Instagram dan laporan terjadwal. Foto Canva dan klip Google Flow dibuat Anda, lalu dikirim ke bot; bot menyiapkan prompt dan kata kuncinya.
+**Belum bisa:** posting otomatis ke Instagram dan laporan terjadwal. Foto Canva dibuat Anda, lalu dikirim ke bot; bot menyiapkan kata kuncinya.
 
 ![Contoh video 3D dengan maskot](template/readme/video.jpg)
 
@@ -36,8 +35,8 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 
 ### Alur konten
 1. **Rencana.** Idenya dari Instagram Koreal, tren, dan usulan Claude. Anda setujui dulu.
-2. **Gaya.** Bot bertanya: manusia AI atau animasi. Untuk animasi, bot juga bertanya soal maskot. Untuk manusia AI, bot menampilkan sisa jatah harian Google Flow.
-3. **Naskah.** Anda setujui sebelum video dibuat.
+2. **Gaya.** Bot langsung memakai gaya 5, Reel Utuh. Sebut gaya 1 sampai 4 bila mau yang lain; maskot hanya untuk gaya 1.
+3. **Naskah.** Setiap konten di rencana sudah punya naskah. Untuk reel, suaranya direkam dulu, jadi waktunya pasti. Bot mengirim susunan tiap adegan (apa yang terlihat, apa yang diucapkan, detik ke berapa) dan perkiraan selesainya. Balas **1** untuk lanjut, **2** untuk batal atau revisi. Sesudah itu Anda tinggal menunggu video jadinya: Claude yang menjalankan Google Flow di browser, sekitar 30 kredit untuk 30 detik. Unduhan dari Flow tersimpan sendiri ke folder kontennya selama kantor buka. Bila Google menolak, Claude berhenti dan memberi tahu Anda.
 4. **Render, periksa, kirim.**
 
 ### Contoh perintah
@@ -45,7 +44,7 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | Yang Anda tulis di Telegram | Yang terjadi |
 |---|---|
 | "buatkan rencana konten Februari" | Dikirim `kalender.png`, `rencana.pdf`, dan `detail.pdf` |
-| "buat video beda botox, filler, skin booster" | Bot bertanya soal maskot, mengirim naskah, lalu merender setelah Anda setuju |
+| "buat video beda botox, filler, skin booster" | Bot mengirim storyboard dengan waktu suaranya, lalu mengerjakan videonya setelah Anda balas 1 |
 | "revisi baris 2, suaranya lebih cepat" | Hanya bagian itu yang diubah |
 | "buat desain untuk konten 9 Januari" | Carousel sesuai isi rencana, dengan foto produknya |
 | "produk rejuran ada foto apa saja?" | Lembar foto Rejuran yang tersimpan |
@@ -91,6 +90,14 @@ Yang dibutuhkan: Mac, [Homebrew](https://brew.sh), akun Claude, akun Telegram, a
    ```
 
 3. Sambungkan Claude, Telegram, dan Meta Ads. Langkahnya ada di [BACA-DULU.md](BACA-DULU.md) bagian 2. Dilakukan sekali untuk tiap laptop.
+
+4. Untuk video Reel Utuh, pasang kunci Gemini gratis dari [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Ketikannya tidak terlihat dan kuncinya tersimpan di Keychain Mac, bukan di folder ini. Lalu masuk ke [Google Flow](https://flow.google.com) di browser yang dipakai Claude.
+
+   ```bash
+   ./sambung-gemini.sh
+   ```
+
+Video yang diunduh dari Google Flow tersimpan sendiri ke folder kontennya selama `./mulai.sh` berjalan. Bila Mac meminta izin membuka folder Downloads, tekan "Allow" sekali.
 
 ## Upgrade
 
@@ -162,6 +169,7 @@ Token, login, dan riwayat chat tidak ikut pindah, supaya rahasia tidak tersebar:
 | Login Claude dan Meta Ads | Masuk lagi, langkahnya di [BACA-DULU.md](BACA-DULU.md) |
 | Login ChatGPT | Pasang aplikasi ChatGPT di Mac, lalu masuk dengan akun yang berlangganan |
 | Suara AI | Diunduh otomatis oleh `./pasang.sh` |
+| Pemeriksa salah ucap | Model dikte Indonesia dari Apple, sekitar 330 MB, diunduh oleh `./alat/suara/pasang-suara.sh`. Butuh macOS 26; tanpa itu suaranya tetap jadi, hanya tidak didengar ulang |
 | Video mentah dan foto buatan ChatGPT | Bila perlu, salin sendiri folder `hasil/` dan `studio/aset-konten/` |
 
 Matikan bot di laptop lama dulu (`/exit`). Satu bot Telegram hanya bisa menyala di satu laptop.
@@ -196,9 +204,13 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Lihat langkah desain yang belum lengkap | `node alat/acuan.mjs cek hasil/FOLDER`. Desain tanpa acuan Pinterest dan hasil ChatGPT yang tercatat tidak bisa terkirim ke Telegram |
 | Lihat titik tetap logo dan WhatsApp | `node alat/tata-letak.mjs` |
 | Cari foto produk | `node alat/produk.mjs KATA` |
+| Lihat kotak produk dari 12 arah | `node alat/sisi.mjs KATA`, atau gambarnya: `node alat/sisi.mjs lembar hasil/draf/sisi.jpg KATA` |
+| Ambil satu arah sebagai PNG | `node alat/sisi.mjs ambil re-n-tox-100 belakang hasil/FOLDER/foto/NAMA.png --bayangan` |
+| Buat ulang setelah ada foto sisi baru | tulis sudutnya di `aset/produk/sisi/muka.json`, lalu `node alat/sisi.mjs buat NAMA` (perlu Blender) |
 | Tambah foto produk | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"` |
-| Lihat klip Google Flow | `node alat/klip.mjs` |
-| Lihat sisa jatah Flow | `node alat/jatah.mjs` |
+| Video, 5 gaya | `node alat/video.mjs` (langkah gaya 5 di baris atas `alat/utuh.mjs`, gaya lain di `alat/video.mjs`) |
+| Lihat klip wajah | `node alat/klip.mjs` |
+| Lihat sisa jatah Flow (harian dan bulanan Plus) | `node alat/jatah.mjs` |
 | Cek ChatGPT tersambung | `node alat/studio.mjs cek` |
 | Minta gambar ke ChatGPT | `node alat/studio.mjs gambar NAMA "permintaan"` |
 | Tempel foto produk di panggung | `node alat/studio.mjs tempel NAMA PANGGUNG NAMA-FOTO 50 78 45` |
@@ -252,7 +264,7 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | `skenario/` | Resep tiap video dan gambar |
 | `aset/` | Foto produk berlatar bening untuk desain dan video |
 | `studio/` | Aset dan analisis dari ChatGPT dan Google Flow. Aturan gayanya ikut ke GitHub, gambarnya hanya di laptop |
-| `klip/` | Klip wajah dari Google Flow |
+| `klip/` | Klip wajah dari Gemini dan Google Flow |
 | `template/` | Tampilan rencana, gambar iklan, dan maskot |
 | `hasil/` | Hasil jadi. Berkas video hanya ada di laptop |
 | `dashboard/` | Gedung kantor di http://localhost:4173 |

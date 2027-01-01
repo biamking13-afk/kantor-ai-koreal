@@ -13,6 +13,9 @@ else
   sleep 1
 fi
 if kantor; then open "http://localhost:$PORT"; else echo "Dashboard belum menyala: alamat $PORT dipakai program lain. Coba: PORT=4180 ./mulai.sh"; fi
+# Video yang diunduh dari Google Flow langsung tersimpan di folder kontennya. Ikut mati saat kantor ditutup
+mkdir -p data; node alat/unduhan.mjs jaga >>data/unduhan.log 2>&1 & U=$!
+trap 'kill ${D:-} $U 2>/dev/null || true' EXIT
 # Bot kantor memakai folder sendiri, supaya sesi Claude dari proyek lain tidak merebut botnya
 export TELEGRAM_STATE_DIR="$HOME/.claude/channels/telegram-koreal"
 if ! claude plugin list 2>/dev/null | grep -q 'telegram@claude-plugins-official'; then

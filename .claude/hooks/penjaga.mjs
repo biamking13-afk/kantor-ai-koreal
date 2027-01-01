@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { dirname, join, resolve } from 'node:path'
 import { periksa } from '../../alat/klaim.mjs'
 import { cekKirim } from '../../alat/acuan.mjs'
+import { cekVideo, tagihan } from '../../alat/video.mjs'
 import { catat } from './status.mjs'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -11,6 +12,13 @@ export function putuskan(cmd, batas, cwd = ROOT) {
   const tolak = r => ({ keputusan: 'deny', alasan: r })
   if (/(^|[\s/'"=<])\.env(?!\.contoh)\b/.test(cmd)) return tolak('Berkas .env berisi rahasia dan tidak boleh dibaca atau diubah Claude.')
   if (/facebook[_-]business|(graph|mcp)\.facebook\.com/i.test(cmd)) return tolak('Akses langsung ke API Meta tidak lewat pengaman budget. Pakai perintah meta ads.')
+  // API video Gemini berbayar. Pemilik, 1 Jan 2027: "free tier brok, bukan bayar". Terkunci; bila dibuka pemilik, tetap lewat tombol izin
+  if (/\b(manusia|video)\.mjs\b[\s\S]*--api\b/.test(cmd) || /\bgemini\.mjs\b[\s\S]*--bayar/.test(cmd)) { const v = r => ({ ...tolak(r), tim: 'video' })
+    if (batas.gemini_berbayar !== true) return v('Jalur API Gemini berbayar dan dikunci pemilik. Pakai Google Flow yang gratis: node alat/video.mjs kirim hasil/FOLDER')
+    const m = /^\s*node\s+(?:\.\/)?alat\/(?:manusia|video)\.mjs\s+kirim\s+(['"]?)(hasil\/[\w-]+)\/?\1\s+--api(?:\s+--ulang\s+([a-z0-9-]+)\s+(?:"[^"$`]*"|'[^']*'))?\s*(?:2>&1)?\s*$/.exec(cmd)
+    if (!m) return v('Klip berbayar hanya lewat satu perintah: node alat/video.mjs kirim hasil/FOLDER --api, tanpa gabungan perintah, supaya biayanya bisa ditunjukkan ke pemilik.')
+    try { const t = tagihan(m[2], m[3]); return t ? { keputusan: 'ask', alasan: t, tim: 'video' } : null } catch (e) { return v(e.message) }
+  }
   if (!/\bmeta\b[\s\S]*\b(ads|auth)\b/.test(cmd)) return null
   const tulis = /\b(create|update|delete)\b/.test(cmd)
   if (!tulis) return null
@@ -49,11 +57,11 @@ export function putuskan(cmd, batas, cwd = ROOT) {
 const BACA = /^ads_(get_\w+|insights_\w+|library_search|account_get_activity_logs|experiment_(list_tests|check_eligibility|(abtest|lift)_get_test)|catalog_(list|get)_\w+|catalog_event_source_get\w*|pixel_(event|parameter)_read)$/
 const TULIS = ['ads_create_campaign', 'ads_create_ad_set', 'ads_create_ad', 'ads_create_creative', 'ads_creative_update', 'ads_creative_upload_media', 'ads_update_entity', 'ads_activate_entity', 'ads_boost_ig_post']
 const UANG = /budget|spend_?cap|spend_?limit/i
-export function putuskanMcp(nama, masukan, batas, desain = cekKirim) {
+export function putuskanMcp(nama, masukan, batas, desain = cekKirim, video = cekVideo) {
   const tolak = r => ({ keputusan: 'deny', alasan: r })
   const [, server = '', alat = ''] = nama.match(/^mcp__(.+?)__(.+)$/) ?? []
   // Pemilik, 1 Jan 2027: desain di Telegram jelek karena dibuat tanpa acuan
-  if (/telegram/i.test(server)) { const r = alat === 'reply' && masukan?.files?.length ? desain([].concat(masukan.files).map(String)) : null; return r ? { ...tolak(r), tim: 'visual' } : null }
+  if (/telegram/i.test(server)) { const r = alat === 'reply' && masukan?.files?.length ? [].concat(masukan.files).map(String) : null; if (!r) return null; const d = desain(r), v = d ? null : video(r); return d ? { ...tolak(d), tim: 'visual' } : v ? { ...tolak(v), tim: 'video' } : null }
   if (!/^ads_/.test(alat) && !/meta|facebook/i.test(server)) return null
   if (BACA.test(alat)) return null
   if (!TULIS.includes(alat)) return tolak(`Alat ${alat} belum dibuka untuk kantor ini.`)

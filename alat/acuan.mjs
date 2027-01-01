@@ -10,6 +10,7 @@
 //   node alat/acuan.mjs nilai hasil/FOLDER "yang sudah setara" "yang masih kalah dari acuan, dan perbaikannya"
 //   node alat/acuan.mjs lewati hasil/FOLDER "alasan"             -> hanya bila pemilik memintanya, Pinterest memberi peringatan, atau desain lama yang sudah pernah dikirim. Alasannya disebutkan ke pemilik
 //   node alat/acuan.mjs cek hasil/FOLDER
+//   Video gaya 3 dan 4: simpan dan pilih saja, lalu alat/video.mjs yang mengirim acuannya ke ChatGPT
 // Gambar pin milik orang lain: hanya untuk dilihat, tersimpan di laptop (hasil/*/acuan/ tidak ikut ke GitHub) dan tidak pernah dipakai di hasil jadi
 import { existsSync, readFileSync, writeFileSync, mkdirSync, copyFileSync, readdirSync, statSync, realpathSync } from 'node:fs'; import { join, dirname, resolve, basename, extname, relative } from 'node:path'; import { fileURLToPath } from 'node:url'; import { spawnSync } from 'node:child_process'; import { periksa } from './klaim.mjs'; import { ukuranPng } from './studio.mjs'; import { pasangLogo } from './tata-letak.mjs'
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..'), HASIL = join(AKAR, 'hasil'), GAMBAR = /\.(png|jpe?g|webp|pdf)$/i
@@ -23,8 +24,10 @@ export function kurang(d, waktu = 0, nama) { if (d.lewati) return null
   if (!d.nilai) return 'perbandingannya belum dinilai (nilai)'; if (d.nilai.waktu < d.banding) return 'ada perbandingan baru yang belum dinilai (nilai)'; if (waktu > d.nilai.waktu + 1000) return 'gambarnya berubah sesudah dinilai, bandingkan dan nilai sekali lagi (banding, nilai)'; return null }
 // Dipakai penjaga sebelum mengirim ke Telegram. Rencana konten, video, dan hasil/draf tidak dihitung desain
 export function cekKirim(daftar, hasil = HASIL) { for (const f of daftar) { const p = resolve(f), r = relative(hasil, p); if (r.startsWith('..') || !GAMBAR.test(p)) continue; const [folder, ...sisa] = r.split('/'); if (!sisa.length || folder === 'draf') continue; const D = join(hasil, folder)
-  if (/^(kalender|rencana|detail|ringkasan|laporan)/i.test(basename(p)) || (existsSync(D) && readdirSync(D).some(x => /\.mp4$/i.test(x)))) continue; const k = kurang(baca(D), existsSync(p) ? statSync(p).mtimeMs : 0, basename(p))
+  if (/^(kalender|rencana|detail|ringkasan|laporan)/i.test(basename(p)) || (basename(p) === 'susunan.png' && existsSync(join(D, 'video.json'))) || (existsSync(D) && readdirSync(D).some(x => /\.mp4$/i.test(x)))) continue; const k = kurang(baca(D), existsSync(p) ? statSync(p).mtimeMs : 0, basename(p))
   if (k) return `Desain di hasil/${folder} belum boleh dikirim: ${k}. Baca ulang bagian "Desain feed dan carousel" di CLAUDE.md (diperbarui 1 Jan 2027), alatnya node alat/acuan.mjs. Desain lama yang sudah pernah dikirim: node alat/acuan.mjs lewati hasil/${folder} "alasan".` } return null }
+// Video bergambar ChatGPT: acuan gayanya dari Pinterest juga, tiga calon lalu satu dipilih. null = tidak ada yang kurang
+export function acuanVideo(D) { const d = baca(D); if (d.pilih && existsSync(join(D, 'acuan', d.calon[d.pilih - 1].gambar))) return { gambar: join(D, 'acuan', d.calon[d.pilih - 1].gambar) }; if (d.lewati) return {}; return { kurang: kurang(d) } }
 const dipakaiDi = (t, kecuali) => readdirSync(HASIL).find(n => n !== kecuali && baca(join(HASIL, n)).calon.some((c, i) => c.tautan === t && baca(join(HASIL, n)).pilih === i + 1))
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) try { const [apa, folder, ...a] = process.argv.slice(2); if (!folder) throw Error('caranya ada di baris atas alat/acuan.mjs'); const D = resolve(folder); if (dirname(D) !== HASIL) throw Error('foldernya hasil/NAMA'); const d = baca(D), lanjut = () => { const k = kurang(d); console.log(k ? 'Berikutnya: ' + k : 'Lengkap, boleh diperiksa lalu dikirim.') }
   const isi = (s, n, apa) => { if (!(s?.trim().length >= n)) throw Error(`${apa}: tulis dengan jelas, paling sedikit ${n} huruf`); return s.trim() }

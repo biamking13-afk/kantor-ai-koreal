@@ -20,3 +20,6 @@ aset/feed/
 hasil/*/foto/
 # gambar pin Pinterest milik orang lain, hanya untuk dilihat
 hasil/*/acuan/
+alat/suara/telinga
+# klip Reel Utuh dari Google Flow, besar dan bisa dibuat lagi
+klip/*-u[0-9]*/

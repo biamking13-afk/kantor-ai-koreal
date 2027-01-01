@@ -1,0 +1,213 @@
+{
+ "sasaran": "klinik",
+ "maskot": "tanpa",
+ "adegan": [
+  {
+   "pakai": "gambar",
+   "gambar": "dokter",
+   "foto": true,
+   "gambaran": "Dokter klinik berdiri di ruangannya, kedua tangannya seperti menimbang dua pilihan",
+   "lihat": "Dokter perempuan Korea dewasa sekitar 38 tahun dengan jas dokter putih di atas kemeja biru muda, berdiri di klinik kecantikan yang terang dengan meja resepsionis batu putih di belakangnya yang buram. Ia melihat ke kamera dengan wajah bertanya yang ramah, satu alis sedikit terangkat, bibir tertutup. Kedua tangannya kosong dan terbuka setinggi dada seperti sedang menimbang dua pilihan, masing-masing lima jari yang wajar. Rambut hitam disanggul rendah, kulit nyata dengan pori.",
+   "gerak": "diam",
+   "ucap": "Filler atau skin booster, apa bedanya?",
+   "fokus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "meja",
+   "foto": true,
+   "gambaran": "Kotak Neuramis dan Elasty asli di meja klinik",
+   "lihat": "Meja klinik dari batu putih kebiruan yang KOSONG, difoto lurus dari depan setinggi benda di atas meja, sedikit dari atas. Permukaan mejanya luas dan rata, tepi belakang mejanya di 46% dari atas, mengisi seluruh bagian bawah gambar. Di belakangnya dinding klinik putih kebiruan yang polos dan buram dengan cahaya siang dari jendela di kiri. Tidak ada benda apa pun di atas meja, tidak ada podium, bunga, atau botol.",
+   "gerak": "diam",
+   "barang": [
+    {
+     "foto": "neuramis-deep@serong-kanan",
+     "saat": "Neuramis",
+     "di": [
+      0.33,
+      0.61
+     ],
+     "tinggi": 0.26
+    },
+    {
+     "foto": "elasty-d@serong-kiri",
+     "saat": "Elasty",
+     "di": [
+      0.66,
+      0.61
+     ],
+     "tinggi": 0.255
+    }
+   ],
+   "tanda": [
+    {
+     "teks": "Filler",
+     "saat": "filler",
+     "di": [
+      0.5,
+      0.26
+     ],
+     "polos": true
+    }
+   ],
+   "ucap": "Neuramis dan Elasty, ini contoh filler.",
+   "fokus": [
+    0.5,
+    0.44
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "lapis",
+   "gambaran": "Potongan kulit: filler mengisi satu titik di lapisan dalam, permukaannya terangkat",
+   "lihat": "Potongan kulit dari samping, sangat dekat, dengan tiga lapisan yang jelas berbeda: di atas epidermis tipis berwarna peach, di tengah dermis merah muda yang tebal dengan serat halus, di bawah jaringan lemak kuning pucat yang membulat. Permukaan kulitnya sedikit cekung di tengah. Udara putih kebiruan di atasnya.",
+   "jadi": "isi",
+   "saat_jadi": "mengisi",
+   "berubah": "Di tengah gambar, tepat di bawah dermis, sekarang ada satu gumpalan gel bening kebiruan yang besar dan membulat. Gel itu mendorong lapisan di atasnya, sehingga cekungan di permukaan kulit terangkat menjadi rata. Lapisan lain tetap.",
+   "gerak": "dekat",
+   "tanda": [
+    {
+     "teks": "Volume terisi",
+     "saat": "volume",
+     "di": [
+      0.5,
+      0.56
+     ],
+     "ke": [
+      0.6,
+      0.25
+     ]
+    }
+   ],
+   "ucap": "Filler mengisi volume di satu titik yang lebih dalam.",
+   "fokus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "meja",
+   "gambaran": "Kotak Rejuran dan Hyaron asli di meja yang sama",
+   "gerak": "diam",
+   "barang": [
+    {
+     "foto": "rejuran-hb-plus@serong-kanan",
+     "saat": "Rejuran",
+     "di": [
+      0.29,
+      0.6
+     ],
+     "tinggi": 0.12
+    },
+    {
+     "foto": "hyaron@serong-kiri",
+     "saat": "Hyaron",
+     "di": [
+      0.71,
+      0.61
+     ],
+     "tinggi": 0.15
+    }
+   ],
+   "tanda": [
+    {
+     "teks": "Skin booster",
+     "saat": "skin booster",
+     "di": [
+      0.5,
+      0.33
+     ],
+     "polos": true
+    }
+   ],
+   "ucap": "Rejuran dan Hyaron, ini contoh skin booster.",
+   "fokus": [
+    0.5,
+    0.44
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "lapis",
+   "gambaran": "Skin booster menyebar tipis di dermis, bukan di satu titik",
+   "jadi": "sebar",
+   "saat_jadi": "disebar",
+   "berubah": "Di dalam lapisan dermis merah muda sekarang ada banyak titik gel kecil bening kebiruan, sekitar lima belas, tersebar merata mendatar dari kiri ke kanan. Tidak ada gumpalan besar. Bentuk permukaan kulit dan lapisan lain tetap.",
+   "gerak": "dekat",
+   "tanda": [
+    {
+     "teks": "Dermis",
+     "saat": "dermis",
+     "di": [
+      0.5,
+      0.5
+     ],
+     "ke": [
+      0.66,
+      0.25
+     ]
+    }
+   ],
+   "ucap": "Skin booster disebar tipis merata di dalam dermis.",
+   "fokus": [
+    0.5,
+    0.48
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "meja",
+   "gambaran": "Keempat produknya berjajar, lalu nama Koreal dan nomor WhatsApp",
+   "gerak": "diam",
+   "barang": [
+    {
+     "foto": "neuramis-deep@serong-kanan",
+     "tetap": true,
+     "di": [
+      0.35,
+      0.545
+     ],
+     "tinggi": 0.2
+    },
+    {
+     "foto": "elasty-d@serong-kanan",
+     "tetap": true,
+     "di": [
+      0.62,
+      0.545
+     ],
+     "tinggi": 0.195
+    },
+    {
+     "foto": "rejuran-hb-plus@serong-kiri",
+     "tetap": true,
+     "di": [
+      0.28,
+      0.665
+     ],
+     "tinggi": 0.1
+    },
+    {
+     "foto": "hyaron@serong-kiri",
+     "tetap": true,
+     "di": [
+      0.7,
+      0.668
+     ],
+     "tinggi": 0.115
+    }
+   ],
+   "merek": "Koreal",
+   "kontak": true,
+   "ucap": "Butuh stoknya? Ecer atau grosir, chat tim Koreal.",
+   "fokus": [
+    0.5,
+    0.46
+   ]
+  }
+ ]
+}

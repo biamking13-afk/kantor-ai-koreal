@@ -1,0 +1,6334 @@
+{
+ "ami-eyes": {
+  "produk": "AMI Eyes",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     454,
+     1218
+    ],
+    "bayangan": [
+     866,
+     1250
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     462,
+     1217
+    ],
+    "bayangan": [
+     945,
+     1243
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     462,
+     1217
+    ],
+    "bayangan": [
+     888,
+     1241
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     194,
+     1196
+    ],
+    "bayangan": [
+     737,
+     1201
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     194,
+     1196
+    ],
+    "bayangan": [
+     946,
+     1206
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     454,
+     1218
+    ],
+    "bayangan": [
+     885,
+     1224
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     462,
+     1217
+    ],
+    "bayangan": [
+     892,
+     1221
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     462,
+     1217
+    ],
+    "bayangan": [
+     995,
+     1222
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     550,
+     1152
+    ],
+    "bayangan": [
+     995,
+     1236
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     465,
+     1204
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1061,
+     1132
+    ],
+    "bayangan": [
+     1237,
+     1159
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     707,
+     1217
+    ],
+    "bayangan": [
+     991,
+     1274
+    ]
+   }
+  }
+ },
+ "asce-plus": {
+  "produk": "ASCE Plus",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     878
+    ],
+    "bayangan": [
+     1270,
+     972
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1202,
+     1026
+    ],
+    "bayangan": [
+     1261,
+     1074
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1202,
+     1026
+    ],
+    "bayangan": [
+     1249,
+     1062
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     790,
+     1108
+    ],
+    "bayangan": [
+     1051,
+     1113
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     790,
+     1108
+    ],
+    "bayangan": [
+     1152,
+     1127
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     878
+    ],
+    "bayangan": [
+     1268,
+     893
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1202,
+     1026
+    ],
+    "bayangan": [
+     1246,
+     1038
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1202,
+     1026
+    ],
+    "bayangan": [
+     1259,
+     1038
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1218,
+     1188
+    ],
+    "bayangan": [
+     1262,
+     1209
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1217,
+     928
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1195,
+     1027
+    ],
+    "bayangan": [
+     1262,
+     1096
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1216,
+     992
+    ],
+    "bayangan": [
+     1252,
+     1117
+    ]
+   }
+  }
+ },
+ "cindella": {
+  "produk": "Cindela Set",
+  "asli": [
+   "depan",
+   "kiri"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     537
+    ],
+    "bayangan": [
+     1260,
+     581
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1161,
+     771
+    ],
+    "bayangan": [
+     1251,
+     847
+    ],
+    "polos": [
+     "atas"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1161,
+     771
+    ],
+    "bayangan": [
+     1203,
+     800
+    ],
+    "polos": [
+     "kanan",
+     "atas"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     264,
+     1106
+    ],
+    "bayangan": [
+     788,
+     1111
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     264,
+     1106
+    ],
+    "bayangan": [
+     907,
+     1111
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     537
+    ],
+    "bayangan": [
+     1261,
+     542
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1161,
+     771
+    ],
+    "bayangan": [
+     1206,
+     777
+    ],
+    "polos": [
+     "belakang",
+     "atas"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1161,
+     771
+    ],
+    "bayangan": [
+     1252,
+     776
+    ],
+    "polos": [
+     "belakang",
+     "kanan",
+     "atas"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1186,
+     867
+    ],
+    "bayangan": [
+     1254,
+     978
+    ],
+    "polos": [
+     "atas"
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1172,
+     651
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1219,
+     667
+    ],
+    "bayangan": [
+     1258,
+     704
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1174,
+     812
+    ],
+    "bayangan": [
+     1250,
+     937
+    ]
+   }
+  }
+ },
+ "curenex": {
+  "produk": "Curenex",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     480,
+     1219
+    ],
+    "bayangan": [
+     987,
+     1253
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     460,
+     1220
+    ],
+    "bayangan": [
+     1132,
+     1252
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     460,
+     1220
+    ],
+    "bayangan": [
+     1022,
+     1238
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     146,
+     1194
+    ],
+    "bayangan": [
+     1107,
+     1215
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     146,
+     1194
+    ],
+    "bayangan": [
+     916,
+     1220
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     480,
+     1219
+    ],
+    "bayangan": [
+     962,
+     1260
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     460,
+     1220
+    ],
+    "bayangan": [
+     1096,
+     1254
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     460,
+     1220
+    ],
+    "bayangan": [
+     904,
+     1257
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     560,
+     1150
+    ],
+    "bayangan": [
+     1176,
+     1241
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     467,
+     1207
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1115,
+     1128
+    ],
+    "bayangan": [
+     1258,
+     1161
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     707,
+     1217
+    ],
+    "bayangan": [
+     992,
+     1274
+    ]
+   }
+  }
+ },
+ "dermalax-biru": {
+  "produk": "Dermalax (biru)",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     464,
+     1219
+    ],
+    "bayangan": [
+     868,
+     1224
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     463,
+     1218
+    ],
+    "bayangan": [
+     860,
+     1222
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     463,
+     1218
+    ],
+    "bayangan": [
+     866,
+     1224
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     182,
+     1196
+    ],
+    "bayangan": [
+     727,
+     1200
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     182,
+     1196
+    ],
+    "bayangan": [
+     727,
+     1201
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     464,
+     1219
+    ],
+    "bayangan": [
+     868,
+     1223
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     463,
+     1218
+    ],
+    "bayangan": [
+     868,
+     1222
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     463,
+     1218
+    ],
+    "bayangan": [
+     860,
+     1223
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     555,
+     1151
+    ],
+    "bayangan": [
+     914,
+     1168
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     467,
+     1205
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1075,
+     1131
+    ],
+    "bayangan": [
+     1155,
+     1138
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     708,
+     1216
+    ],
+    "bayangan": [
+     988,
+     1263
+    ]
+   }
+  }
+ },
+ "dermalax-oren": {
+  "produk": "Dermalax (oren)",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     462,
+     1219
+    ],
+    "bayangan": [
+     866,
+     1224
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     464,
+     1218
+    ],
+    "bayangan": [
+     860,
+     1223
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     464,
+     1218
+    ],
+    "bayangan": [
+     867,
+     1223
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     186,
+     1196
+    ],
+    "bayangan": [
+     729,
+     1200
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     186,
+     1196
+    ],
+    "bayangan": [
+     728,
+     1200
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     462,
+     1219
+    ],
+    "bayangan": [
+     867,
+     1223
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     464,
+     1218
+    ],
+    "bayangan": [
+     869,
+     1222
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     464,
+     1218
+    ],
+    "bayangan": [
+     860,
+     1222
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     554,
+     1151
+    ],
+    "bayangan": [
+     913,
+     1161
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     467,
+     1204
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1073,
+     1131
+    ],
+    "bayangan": [
+     1153,
+     1137
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     708,
+     1216
+    ],
+    "bayangan": [
+     987,
+     1262
+    ]
+   }
+  }
+ },
+ "dermalax-ungu": {
+  "produk": "Dermalax (ungu)",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     466,
+     1209
+    ],
+    "bayangan": [
+     870,
+     1214
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     515,
+     1208
+    ],
+    "bayangan": [
+     893,
+     1212
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     515,
+     1208
+    ],
+    "bayangan": [
+     896,
+     1212
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     292,
+     1195
+    ],
+    "bayangan": [
+     784,
+     1199
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     292,
+     1195
+    ],
+    "bayangan": [
+     782,
+     1200
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     466,
+     1209
+    ],
+    "bayangan": [
+     870,
+     1213
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     515,
+     1208
+    ],
+    "bayangan": [
+     896,
+     1212
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     515,
+     1208
+    ],
+    "bayangan": [
+     893,
+     1213
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     585,
+     1158
+    ],
+    "bayangan": [
+     932,
+     1170
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     512,
+     1194
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1006,
+     1138
+    ],
+    "bayangan": [
+     1121,
+     1144
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     746,
+     1214
+    ],
+    "bayangan": [
+     1006,
+     1266
+    ]
+   }
+  }
+ },
+ "elasty-d": {
+  "produk": "Elasty D",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "belakang",
+   "bawah"
+  ],
+  "sama": {
+   "kanan": "kiri"
+  },
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     482,
+     1208
+    ],
+    "bayangan": [
+     880,
+     1218
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     533,
+     1205
+    ],
+    "bayangan": [
+     913,
+     1213
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     533,
+     1205
+    ],
+    "bayangan": [
+     914,
+     1212
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     308,
+     1194
+    ],
+    "bayangan": [
+     796,
+     1202
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     308,
+     1194
+    ],
+    "bayangan": [
+     799,
+     1203
+    ]
+   },
+   "belakang": {
+    "ukuran": [
+     482,
+     1208
+    ],
+    "bayangan": [
+     879,
+     1218
+    ]
+   },
+   "belakang-serong-kiri": {
+    "ukuran": [
+     533,
+     1205
+    ],
+    "bayangan": [
+     918,
+     1213
+    ]
+   },
+   "belakang-serong-kanan": {
+    "ukuran": [
+     533,
+     1205
+    ],
+    "bayangan": [
+     910,
+     1217
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     602,
+     1159
+    ],
+    "bayangan": [
+     941,
+     1189
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     531,
+     1192
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1009,
+     1138
+    ],
+    "bayangan": [
+     1133,
+     1150
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     762,
+     1212
+    ],
+    "bayangan": [
+     1015,
+     1266
+    ]
+   }
+  }
+ },
+ "elasty-f": {
+  "produk": "Elasty F",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "belakang",
+   "bawah"
+  ],
+  "sama": {
+   "kanan": "kiri"
+  },
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     482,
+     1207
+    ],
+    "bayangan": [
+     880,
+     1216
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     538,
+     1204
+    ],
+    "bayangan": [
+     930,
+     1214
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     538,
+     1204
+    ],
+    "bayangan": [
+     920,
+     1210
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     320,
+     1194
+    ],
+    "bayangan": [
+     826,
+     1201
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     320,
+     1194
+    ],
+    "bayangan": [
+     813,
+     1202
+    ]
+   },
+   "belakang": {
+    "ukuran": [
+     482,
+     1207
+    ],
+    "bayangan": [
+     879,
+     1219
+    ]
+   },
+   "belakang-serong-kiri": {
+    "ukuran": [
+     538,
+     1204
+    ],
+    "bayangan": [
+     923,
+     1212
+    ]
+   },
+   "belakang-serong-kanan": {
+    "ukuran": [
+     538,
+     1204
+    ],
+    "bayangan": [
+     914,
+     1216
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     604,
+     1160
+    ],
+    "bayangan": [
+     955,
+     1200
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     536,
+     1190
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1002,
+     1139
+    ],
+    "bayangan": [
+     1129,
+     1155
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     765,
+     1212
+    ],
+    "bayangan": [
+     1016,
+     1269
+    ]
+   }
+  }
+ },
+ "elasty-g": {
+  "produk": "Elasty G",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "belakang",
+   "bawah"
+  ],
+  "sama": {
+   "kanan": "kiri"
+  },
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     474,
+     1207
+    ],
+    "bayangan": [
+     894,
+     1222
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     532,
+     1205
+    ],
+    "bayangan": [
+     935,
+     1221
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     532,
+     1205
+    ],
+    "bayangan": [
+     947,
+     1220
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     318,
+     1194
+    ],
+    "bayangan": [
+     834,
+     1208
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     318,
+     1194
+    ],
+    "bayangan": [
+     824,
+     1210
+    ]
+   },
+   "belakang": {
+    "ukuran": [
+     474,
+     1207
+    ],
+    "bayangan": [
+     888,
+     1225
+    ]
+   },
+   "belakang-serong-kiri": {
+    "ukuran": [
+     532,
+     1205
+    ],
+    "bayangan": [
+     954,
+     1219
+    ]
+   },
+   "belakang-serong-kanan": {
+    "ukuran": [
+     532,
+     1205
+    ],
+    "bayangan": [
+     930,
+     1221
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     598,
+     1160
+    ],
+    "bayangan": [
+     968,
+     1205
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     529,
+     1191
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     998,
+     1139
+    ],
+    "bayangan": [
+     1154,
+     1158
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     760,
+     1213
+    ],
+    "bayangan": [
+     1014,
+     1267
+    ]
+   }
+  }
+ },
+ "gouri": {
+  "produk": "Gouri",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     450,
+     1218
+    ],
+    "bayangan": [
+     861,
+     1224
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     456,
+     1218
+    ],
+    "bayangan": [
+     858,
+     1222
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     456,
+     1218
+    ],
+    "bayangan": [
+     863,
+     1223
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     188,
+     1197
+    ],
+    "bayangan": [
+     731,
+     1201
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     188,
+     1197
+    ],
+    "bayangan": [
+     737,
+     1201
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     450,
+     1218
+    ],
+    "bayangan": [
+     862,
+     1223
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     456,
+     1218
+    ],
+    "bayangan": [
+     865,
+     1222
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     456,
+     1218
+    ],
+    "bayangan": [
+     858,
+     1222
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     546,
+     1151
+    ],
+    "bayangan": [
+     909,
+     1196
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     460,
+     1205
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1063,
+     1132
+    ],
+    "bayangan": [
+     1149,
+     1141
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     702,
+     1217
+    ],
+    "bayangan": [
+     985,
+     1266
+    ]
+   }
+  }
+ },
+ "guthione": {
+  "produk": "Guthione",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     683
+    ],
+    "bayangan": [
+     1268,
+     773
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1186,
+     875
+    ],
+    "bayangan": [
+     1261,
+     966
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1186,
+     875
+    ],
+    "bayangan": [
+     1231,
+     934
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     696,
+     1107
+    ],
+    "bayangan": [
+     1006,
+     1112
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     696,
+     1107
+    ],
+    "bayangan": [
+     1001,
+     1113
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     683
+    ],
+    "bayangan": [
+     1263,
+     688
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1186,
+     875
+    ],
+    "bayangan": [
+     1229,
+     881
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1186,
+     875
+    ],
+    "bayangan": [
+     1257,
+     879
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1205,
+     1039
+    ],
+    "bayangan": [
+     1262,
+     1108
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1199,
+     764
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1211,
+     891
+    ],
+    "bayangan": [
+     1255,
+     929
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1201,
+     877
+    ],
+    "bayangan": [
+     1256,
+     1008
+    ]
+   }
+  }
+ },
+ "hyaron": {
+  "produk": "Hyaron",
+  "asli": [
+   "depan",
+   "bawah"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     711
+    ],
+    "bayangan": [
+     1268,
+     840
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1160,
+     951
+    ],
+    "bayangan": [
+     1264,
+     1047
+    ],
+    "polos": [
+     "kiri",
+     "atas"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1160,
+     951
+    ],
+    "bayangan": [
+     1209,
+     1043
+    ],
+    "polos": [
+     "kanan",
+     "atas"
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     186,
+     1107
+    ],
+    "bayangan": [
+     1145,
+     1112
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     186,
+     1107
+    ],
+    "bayangan": [
+     1113,
+     1132
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     711
+    ],
+    "bayangan": [
+     1275,
+     848
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1160,
+     951
+    ],
+    "bayangan": [
+     1245,
+     1043
+    ],
+    "polos": [
+     "belakang",
+     "kiri",
+     "atas"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1160,
+     951
+    ],
+    "bayangan": [
+     1258,
+     1052
+    ],
+    "polos": [
+     "belakang",
+     "kanan",
+     "atas"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1184,
+     970
+    ],
+    "bayangan": [
+     1259,
+     1087
+    ],
+    "polos": [
+     "atas",
+     "kiri"
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1170,
+     830
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1208,
+     708
+    ],
+    "bayangan": [
+     1251,
+     723
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1170,
+     941
+    ],
+    "bayangan": [
+     1250,
+     1048
+    ],
+    "polos": [
+     "kiri"
+    ]
+   }
+  }
+ },
+ "innotox": {
+  "produk": "Innotox",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "kanan"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     806,
+     1187
+    ],
+    "bayangan": [
+     1202,
+     1209
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     828,
+     1166
+    ],
+    "bayangan": [
+     1206,
+     1192
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     828,
+     1166
+    ],
+    "bayangan": [
+     1210,
+     1178
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     540,
+     1167
+    ],
+    "bayangan": [
+     1214,
+     1175
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     540,
+     1167
+    ],
+    "bayangan": [
+     1230,
+     1185
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     806,
+     1187
+    ],
+    "bayangan": [
+     1186,
+     1193
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     828,
+     1166
+    ],
+    "bayangan": [
+     1198,
+     1180
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     828,
+     1166
+    ],
+    "bayangan": [
+     1208,
+     1188
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     866,
+     1185
+    ],
+    "bayangan": [
+     1217,
+     1244
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     852,
+     1154
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1086,
+     1143
+    ],
+    "bayangan": [
+     1267,
+     1151
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1008,
+     1193
+    ],
+    "bayangan": [
+     1141,
+     1253
+    ]
+   }
+  }
+ },
+ "juvelook": {
+  "produk": "Juvelook",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     620,
+     1191
+    ],
+    "bayangan": [
+     951,
+     1212
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     700,
+     1180
+    ],
+    "bayangan": [
+     987,
+     1196
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     700,
+     1180
+    ],
+    "bayangan": [
+     996,
+     1192
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     502,
+     1182
+    ],
+    "bayangan": [
+     897,
+     1188
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     502,
+     1182
+    ],
+    "bayangan": [
+     1019,
+     1187
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     620,
+     1191
+    ],
+    "bayangan": [
+     952,
+     1196
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     700,
+     1180
+    ],
+    "bayangan": [
+     996,
+     1185
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     700,
+     1180
+    ],
+    "bayangan": [
+     1054,
+     1185
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     741,
+     1176
+    ],
+    "bayangan": [
+     1008,
+     1228
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     704,
+     1167
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     996,
+     1146
+    ],
+    "bayangan": [
+     1119,
+     1166
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     900,
+     1202
+    ],
+    "bayangan": [
+     1081,
+     1265
+    ]
+   }
+  }
+ },
+ "kabelline": {
+  "produk": "Kabelline",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     597
+    ],
+    "bayangan": [
+     1260,
+     639
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1163,
+     828
+    ],
+    "bayangan": [
+     1252,
+     902
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1163,
+     828
+    ],
+    "bayangan": [
+     1215,
+     871
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     284,
+     1106
+    ],
+    "bayangan": [
+     796,
+     1112
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     284,
+     1106
+    ],
+    "bayangan": [
+     934,
+     1112
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     597
+    ],
+    "bayangan": [
+     1262,
+     601
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1163,
+     828
+    ],
+    "bayangan": [
+     1208,
+     834
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1163,
+     828
+    ],
+    "bayangan": [
+     1252,
+     836
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1187,
+     911
+    ],
+    "bayangan": [
+     1254,
+     1004
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1174,
+     709
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1217,
+     699
+    ],
+    "bayangan": [
+     1256,
+     794
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1175,
+     853
+    ],
+    "bayangan": [
+     1252,
+     1000
+    ]
+   }
+  }
+ },
+ "kiara-reju": {
+  "produk": "Kiara Reju",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     488,
+     1203
+    ],
+    "bayangan": [
+     882,
+     1209
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     564,
+     1199
+    ],
+    "bayangan": [
+     917,
+     1203
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     564,
+     1199
+    ],
+    "bayangan": [
+     922,
+     1204
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     372,
+     1193
+    ],
+    "bayangan": [
+     826,
+     1197
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     372,
+     1193
+    ],
+    "bayangan": [
+     825,
+     1198
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     488,
+     1203
+    ],
+    "bayangan": [
+     883,
+     1208
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     564,
+     1199
+    ],
+    "bayangan": [
+     924,
+     1203
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     564,
+     1199
+    ],
+    "bayangan": [
+     917,
+     1203
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     622,
+     1163
+    ],
+    "bayangan": [
+     949,
+     1180
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     560,
+     1185
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     977,
+     1142
+    ],
+    "bayangan": [
+     1108,
+     1147
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     786,
+     1211
+    ],
+    "bayangan": [
+     1025,
+     1265
+    ]
+   }
+  }
+ },
+ "linetox": {
+  "produk": "Linetox",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "kanan"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     828,
+     1182
+    ],
+    "bayangan": [
+     1058,
+     1195
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     859,
+     1159
+    ],
+    "bayangan": [
+     1071,
+     1167
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     859,
+     1159
+    ],
+    "bayangan": [
+     1076,
+     1164
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     602,
+     1165
+    ],
+    "bayangan": [
+     950,
+     1170
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     602,
+     1165
+    ],
+    "bayangan": [
+     1030,
+     1171
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     828,
+     1182
+    ],
+    "bayangan": [
+     1056,
+     1187
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     859,
+     1159
+    ],
+    "bayangan": [
+     1078,
+     1163
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     859,
+     1159
+    ],
+    "bayangan": [
+     1120,
+     1164
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     886,
+     1190
+    ],
+    "bayangan": [
+     1082,
+     1228
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     884,
+     1147
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1069,
+     1147
+    ],
+    "bayangan": [
+     1156,
+     1156
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1034,
+     1190
+    ],
+    "bayangan": [
+     1150,
+     1251
+    ]
+   }
+  }
+ },
+ "lipolab-body": {
+  "produk": "Lipolab Body",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "kanan"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     606
+    ],
+    "bayangan": [
+     1268,
+     840
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1186,
+     803
+    ],
+    "bayangan": [
+     1259,
+     962
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1186,
+     803
+    ],
+    "bayangan": [
+     1246,
+     954
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     778,
+     1106
+    ],
+    "bayangan": [
+     1052,
+     1111
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     778,
+     1106
+    ],
+    "bayangan": [
+     1260,
+     1112
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     606
+    ],
+    "bayangan": [
+     1267,
+     626
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1186,
+     803
+    ],
+    "bayangan": [
+     1232,
+     838
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1186,
+     803
+    ],
+    "bayangan": [
+     1260,
+     838
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1205,
+     997
+    ],
+    "bayangan": [
+     1261,
+     1111
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1199,
+     690
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1217,
+     875
+    ],
+    "bayangan": [
+     1260,
+     881
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1202,
+     821
+    ],
+    "bayangan": [
+     1254,
+     986
+    ]
+   }
+  }
+ },
+ "lipolab-v-line": {
+  "produk": "Lipolab V Line",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "kanan"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     613
+    ],
+    "bayangan": [
+     1289,
+     837
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1179,
+     820
+    ],
+    "bayangan": [
+     1272,
+     973
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1179,
+     820
+    ],
+    "bayangan": [
+     1246,
+     952
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     612,
+     1106
+    ],
+    "bayangan": [
+     1276,
+     1139
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     612,
+     1106
+    ],
+    "bayangan": [
+     1256,
+     1144
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     613
+    ],
+    "bayangan": [
+     1305,
+     821
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1179,
+     820
+    ],
+    "bayangan": [
+     1273,
+     960
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1179,
+     820
+    ],
+    "bayangan": [
+     1264,
+     973
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1200,
+     976
+    ],
+    "bayangan": [
+     1275,
+     1100
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1191,
+     705
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1216,
+     822
+    ],
+    "bayangan": [
+     1289,
+     876
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1193,
+     837
+    ],
+    "bayangan": [
+     1253,
+     986
+    ]
+   }
+  }
+ },
+ "liporase": {
+  "produk": "Liporase",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     615
+    ],
+    "bayangan": [
+     1269,
+     702
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1190,
+     806
+    ],
+    "bayangan": [
+     1260,
+     900
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1190,
+     806
+    ],
+    "bayangan": [
+     1238,
+     898
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     858,
+     1106
+    ],
+    "bayangan": [
+     1090,
+     1112
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     858,
+     1106
+    ],
+    "bayangan": [
+     1240,
+     1117
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     615
+    ],
+    "bayangan": [
+     1264,
+     620
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1190,
+     806
+    ],
+    "bayangan": [
+     1234,
+     817
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1190,
+     806
+    ],
+    "bayangan": [
+     1261,
+     812
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1209,
+     1015
+    ],
+    "bayangan": [
+     1252,
+     1096
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1204,
+     694
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1216,
+     907
+    ],
+    "bayangan": [
+     1274,
+     1054
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1207,
+     820
+    ],
+    "bayangan": [
+     1267,
+     1005
+    ]
+   }
+  }
+ },
+ "lipovela": {
+  "produk": "Lipovela",
+  "asli": [
+   "depan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     597
+    ],
+    "bayangan": [
+     1265,
+     601
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1186,
+     796
+    ],
+    "bayangan": [
+     1257,
+     800
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1186,
+     796
+    ],
+    "bayangan": [
+     1228,
+     804
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     780,
+     1106
+    ],
+    "bayangan": [
+     1045,
+     1111
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     780,
+     1106
+    ],
+    "bayangan": [
+     1045,
+     1111
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     597
+    ],
+    "bayangan": [
+     1264,
+     601
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1186,
+     796
+    ],
+    "bayangan": [
+     1228,
+     803
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1186,
+     796
+    ],
+    "bayangan": [
+     1258,
+     801
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1205,
+     990
+    ],
+    "bayangan": [
+     1258,
+     997
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1199,
+     682
+    ],
+    "polos": [
+     "kiri",
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1218,
+     871
+    ],
+    "bayangan": [
+     1258,
+     877
+    ],
+    "polos": [
+     "kiri",
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1202,
+     815
+    ],
+    "bayangan": [
+     1253,
+     943
+    ],
+    "polos": [
+     "kiri"
+    ]
+   }
+  }
+ },
+ "lipstar": {
+  "produk": "Lipstar",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     458,
+     1220
+    ],
+    "bayangan": [
+     934,
+     1225
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     449,
+     1220
+    ],
+    "bayangan": [
+     1050,
+     1230
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     449,
+     1220
+    ],
+    "bayangan": [
+     940,
+     1234
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     160,
+     1196
+    ],
+    "bayangan": [
+     1011,
+     1215
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     160,
+     1196
+    ],
+    "bayangan": [
+     723,
+     1217
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     458,
+     1220
+    ],
+    "bayangan": [
+     937,
+     1254
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     449,
+     1220
+    ],
+    "bayangan": [
+     1019,
+     1245
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     449,
+     1220
+    ],
+    "bayangan": [
+     886,
+     1251
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     545,
+     1150
+    ],
+    "bayangan": [
+     1125,
+     1194
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     455,
+     1207
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1089,
+     1130
+    ],
+    "bayangan": [
+     1234,
+     1139
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     699,
+     1217
+    ],
+    "bayangan": [
+     986,
+     1266
+    ]
+   }
+  }
+ },
+ "liztox-100": {
+  "produk": "Liztox",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     786,
+     1187
+    ],
+    "bayangan": [
+     1041,
+     1218
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     817,
+     1167
+    ],
+    "bayangan": [
+     1052,
+     1194
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     817,
+     1167
+    ],
+    "bayangan": [
+     1112,
+     1188
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     544,
+     1168
+    ],
+    "bayangan": [
+     922,
+     1173
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     544,
+     1168
+    ],
+    "bayangan": [
+     1165,
+     1200
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     786,
+     1187
+    ],
+    "bayangan": [
+     1196,
+     1192
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     817,
+     1167
+    ],
+    "bayangan": [
+     1181,
+     1172
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     817,
+     1167
+    ],
+    "bayangan": [
+     1168,
+     1181
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     854,
+     1185
+    ],
+    "bayangan": [
+     1070,
+     1242
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     838,
+     1154
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1074,
+     1144
+    ],
+    "bayangan": [
+     1204,
+     1174
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     998,
+     1194
+    ],
+    "bayangan": [
+     1137,
+     1259
+    ]
+   }
+  }
+ },
+ "liztox-200": {
+  "produk": "Liztox",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     796,
+     1186
+    ],
+    "bayangan": [
+     1039,
+     1218
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     827,
+     1165
+    ],
+    "bayangan": [
+     1053,
+     1189
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     827,
+     1165
+    ],
+    "bayangan": [
+     1105,
+     1187
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     554,
+     1167
+    ],
+    "bayangan": [
+     929,
+     1172
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     554,
+     1167
+    ],
+    "bayangan": [
+     1193,
+     1171
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     796,
+     1186
+    ],
+    "bayangan": [
+     1060,
+     1191
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     827,
+     1165
+    ],
+    "bayangan": [
+     1061,
+     1169
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     827,
+     1165
+    ],
+    "bayangan": [
+     1178,
+     1169
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     862,
+     1186
+    ],
+    "bayangan": [
+     1069,
+     1241
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     849,
+     1153
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1074,
+     1145
+    ],
+    "bayangan": [
+     1207,
+     1168
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1006,
+     1193
+    ],
+    "bayangan": [
+     1136,
+     1257
+    ]
+   }
+  }
+ },
+ "nabota-100": {
+  "produk": "Nabota",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     712,
+     1178
+    ],
+    "bayangan": [
+     1135,
+     1204
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     810,
+     1161
+    ],
+    "bayangan": [
+     1092,
+     1187
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     810,
+     1161
+    ],
+    "bayangan": [
+     1143,
+     1177
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     658,
+     1174
+    ],
+    "bayangan": [
+     1087,
+     1193
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     658,
+     1174
+    ],
+    "bayangan": [
+     1170,
+     1190
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     712,
+     1178
+    ],
+    "bayangan": [
+     1108,
+     1194
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     810,
+     1161
+    ],
+    "bayangan": [
+     1125,
+     1175
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     810,
+     1161
+    ],
+    "bayangan": [
+     1129,
+     1177
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     823,
+     1189
+    ],
+    "bayangan": [
+     1105,
+     1244
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     820,
+     1148
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     983,
+     1154
+    ],
+    "bayangan": [
+     1195,
+     1160
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     993,
+     1194
+    ],
+    "bayangan": [
+     1126,
+     1254
+    ]
+   }
+  }
+ },
+ "nabota-150": {
+  "produk": "Nabota",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     708,
+     1178
+    ],
+    "bayangan": [
+     1074,
+     1199
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     807,
+     1162
+    ],
+    "bayangan": [
+     1063,
+     1184
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     807,
+     1162
+    ],
+    "bayangan": [
+     1111,
+     1180
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     656,
+     1174
+    ],
+    "bayangan": [
+     1055,
+     1180
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     656,
+     1174
+    ],
+    "bayangan": [
+     1149,
+     1199
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     708,
+     1178
+    ],
+    "bayangan": [
+     1169,
+     1184
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     807,
+     1162
+    ],
+    "bayangan": [
+     1174,
+     1170
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     807,
+     1162
+    ],
+    "bayangan": [
+     1132,
+     1174
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     819,
+     1189
+    ],
+    "bayangan": [
+     1068,
+     1241
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     816,
+     1148
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     981,
+     1154
+    ],
+    "bayangan": [
+     1164,
+     1162
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     990,
+     1194
+    ],
+    "bayangan": [
+     1126,
+     1255
+    ]
+   }
+  }
+ },
+ "nabota-200": {
+  "produk": "Nabota",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     714,
+     1180
+    ],
+    "bayangan": [
+     1087,
+     1201
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     802,
+     1164
+    ],
+    "bayangan": [
+     1052,
+     1186
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     802,
+     1164
+    ],
+    "bayangan": [
+     1122,
+     1176
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     626,
+     1174
+    ],
+    "bayangan": [
+     962,
+     1182
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     626,
+     1174
+    ],
+    "bayangan": [
+     1139,
+     1179
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     714,
+     1180
+    ],
+    "bayangan": [
+     1002,
+     1186
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     802,
+     1164
+    ],
+    "bayangan": [
+     1093,
+     1172
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     802,
+     1164
+    ],
+    "bayangan": [
+     1116,
+     1172
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     820,
+     1187
+    ],
+    "bayangan": [
+     1077,
+     1239
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     812,
+     1150
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     997,
+     1152
+    ],
+    "bayangan": [
+     1182,
+     1159
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     985,
+     1195
+    ],
+    "bayangan": [
+     1123,
+     1256
+    ]
+   }
+  }
+ },
+ "neuramis-deep": {
+  "produk": "Neuramis Deep",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     488,
+     1212
+    ],
+    "bayangan": [
+     1148,
+     1257
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     516,
+     1209
+    ],
+    "bayangan": [
+     1200,
+     1250
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     516,
+     1209
+    ],
+    "bayangan": [
+     1194,
+     1249
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     260,
+     1193
+    ],
+    "bayangan": [
+     1190,
+     1232
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     260,
+     1193
+    ],
+    "bayangan": [
+     1191,
+     1231
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     488,
+     1212
+    ],
+    "bayangan": [
+     1143,
+     1257
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     516,
+     1209
+    ],
+    "bayangan": [
+     1197,
+     1248
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     516,
+     1209
+    ],
+    "bayangan": [
+     1199,
+     1250
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     595,
+     1157
+    ],
+    "bayangan": [
+     1225,
+     1256
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     517,
+     1196
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1041,
+     1135
+    ],
+    "bayangan": [
+     1270,
+     1174
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     749,
+     1213
+    ],
+    "bayangan": [
+     1058,
+     1277
+    ]
+   }
+  }
+ },
+ "neuramis-lidocaine": {
+  "produk": "Neuramis Lidocaine",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     508,
+     1218
+    ],
+    "bayangan": [
+     892,
+     1230
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     923,
+     1220
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     889,
+     1223
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     190,
+     1192
+    ],
+    "bayangan": [
+     789,
+     1197
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     190,
+     1192
+    ],
+    "bayangan": [
+     764,
+     1198
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     508,
+     1218
+    ],
+    "bayangan": [
+     892,
+     1230
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     888,
+     1220
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     902,
+     1224
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     595,
+     1153
+    ],
+    "bayangan": [
+     959,
+     1205
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     506,
+     1202
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1104,
+     1130
+    ],
+    "bayangan": [
+     1176,
+     1142
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     739,
+     1214
+    ],
+    "bayangan": [
+     1007,
+     1267
+    ]
+   }
+  }
+ },
+ "neuramis-volume": {
+  "produk": "Neuramis Volume",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     516,
+     1219
+    ],
+    "bayangan": [
+     979,
+     1259
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     1104,
+     1252
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     1115,
+     1248
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     178,
+     1191
+    ],
+    "bayangan": [
+     1068,
+     1213
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     178,
+     1191
+    ],
+    "bayangan": [
+     1140,
+     1215
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     516,
+     1219
+    ],
+    "bayangan": [
+     1008,
+     1255
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     1071,
+     1242
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     500,
+     1215
+    ],
+    "bayangan": [
+     1156,
+     1247
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     598,
+     1153
+    ],
+    "bayangan": [
+     1167,
+     1251
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     508,
+     1202
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1117,
+     1129
+    ],
+    "bayangan": [
+     1254,
+     1162
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     740,
+     1214
+    ],
+    "bayangan": [
+     1010,
+     1274
+    ]
+   }
+  }
+ },
+ "onetox": {
+  "produk": "OneTox",
+  "asli": [
+   "depan"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     822,
+     1183
+    ],
+    "bayangan": [
+     1130,
+     1214
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     855,
+     1160
+    ],
+    "bayangan": [
+     1079,
+     1189
+    ],
+    "polos": [
+     "kiri",
+     "atas"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     855,
+     1160
+    ],
+    "bayangan": [
+     1165,
+     1178
+    ],
+    "polos": [
+     "kanan",
+     "atas"
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     598,
+     1165
+    ],
+    "bayangan": [
+     949,
+     1179
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     598,
+     1165
+    ],
+    "bayangan": [
+     1149,
+     1194
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     822,
+     1183
+    ],
+    "bayangan": [
+     1178,
+     1190
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     855,
+     1160
+    ],
+    "bayangan": [
+     1155,
+     1168
+    ],
+    "polos": [
+     "belakang",
+     "kiri",
+     "atas"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     855,
+     1160
+    ],
+    "bayangan": [
+     1131,
+     1170
+    ],
+    "polos": [
+     "belakang",
+     "kanan",
+     "atas"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     882,
+     1189
+    ],
+    "bayangan": [
+     1079,
+     1244
+    ],
+    "polos": [
+     "atas",
+     "kiri"
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     879,
+     1148
+    ],
+    "polos": [
+     "kiri",
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1068,
+     1147
+    ],
+    "bayangan": [
+     1156,
+     1174
+    ],
+    "polos": [
+     "kiri",
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1031,
+     1191
+    ],
+    "bayangan": [
+     1149,
+     1256
+    ],
+    "polos": [
+     "kiri"
+    ]
+   }
+  }
+ },
+ "power-coltra": {
+  "produk": "Power Coltra",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     552,
+     1189
+    ],
+    "bayangan": [
+     1213,
+     1234
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     667,
+     1182
+    ],
+    "bayangan": [
+     1227,
+     1223
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     667,
+     1182
+    ],
+    "bayangan": [
+     1230,
+     1221
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     526,
+     1187
+    ],
+    "bayangan": [
+     1244,
+     1226
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     526,
+     1187
+    ],
+    "bayangan": [
+     1238,
+     1232
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     552,
+     1189
+    ],
+    "bayangan": [
+     1239,
+     1234
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     667,
+     1182
+    ],
+    "bayangan": [
+     1243,
+     1221
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     667,
+     1182
+    ],
+    "bayangan": [
+     1234,
+     1223
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     699,
+     1175
+    ],
+    "bayangan": [
+     1230,
+     1257
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     662,
+     1168
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     945,
+     1150
+    ],
+    "bayangan": [
+     1270,
+     1194
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     870,
+     1204
+    ],
+    "bayangan": [
+     1179,
+     1272
+    ]
+   }
+  }
+ },
+ "re-n-tox-100": {
+  "produk": "Re N Tox",
+  "asli": [
+   "depan",
+   "kiri",
+   "kanan",
+   "belakang",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     800,
+     1177
+    ],
+    "bayangan": [
+     1235,
+     1216
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1208,
+     1187
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1221,
+     1181
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     668,
+     1167
+    ],
+    "bayangan": [
+     1239,
+     1199
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     668,
+     1167
+    ],
+    "bayangan": [
+     1243,
+     1192
+    ]
+   },
+   "belakang": {
+    "ukuran": [
+     800,
+     1177
+    ],
+    "bayangan": [
+     1214,
+     1212
+    ]
+   },
+   "belakang-serong-kiri": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1211,
+     1176
+    ]
+   },
+   "belakang-serong-kanan": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1209,
+     1186
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     876,
+     1193
+    ],
+    "bayangan": [
+     1211,
+     1252
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     885,
+     1142
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1027,
+     1152
+    ],
+    "bayangan": [
+     1225,
+     1188
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1038,
+     1190
+    ],
+    "bayangan": [
+     1155,
+     1256
+    ]
+   }
+  }
+ },
+ "re-n-tox-200": {
+  "produk": "Re N Tox",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas",
+   "belakang",
+   "kanan"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     800,
+     1177
+    ],
+    "bayangan": [
+     1206,
+     1205
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1165,
+     1179
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1196,
+     1169
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     668,
+     1167
+    ],
+    "bayangan": [
+     1178,
+     1193
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     668,
+     1167
+    ],
+    "bayangan": [
+     1203,
+     1189
+    ]
+   },
+   "belakang": {
+    "ukuran": [
+     800,
+     1177
+    ],
+    "bayangan": [
+     1204,
+     1198
+    ]
+   },
+   "belakang-serong-kiri": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1199,
+     1171
+    ]
+   },
+   "belakang-serong-kanan": {
+    "ukuran": [
+     864,
+     1155
+    ],
+    "bayangan": [
+     1175,
+     1176
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     876,
+     1193
+    ],
+    "bayangan": [
+     1182,
+     1242
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     885,
+     1142
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1027,
+     1152
+    ],
+    "bayangan": [
+     1197,
+     1180
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1038,
+     1190
+    ],
+    "bayangan": [
+     1154,
+     1255
+    ]
+   }
+  }
+ },
+ "rejuran-hb-plus": {
+  "produk": "Rejuran HB+",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     440
+    ],
+    "bayangan": [
+     1287,
+     608
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1163,
+     670
+    ],
+    "bayangan": [
+     1270,
+     862
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1163,
+     670
+    ],
+    "bayangan": [
+     1262,
+     863
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     360,
+     1105
+    ],
+    "bayangan": [
+     1278,
+     1137
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     360,
+     1105
+    ],
+    "bayangan": [
+     1279,
+     1141
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     440
+    ],
+    "bayangan": [
+     1296,
+     604
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1163,
+     670
+    ],
+    "bayangan": [
+     1262,
+     854
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1163,
+     670
+    ],
+    "bayangan": [
+     1277,
+     858
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1187,
+     812
+    ],
+    "bayangan": [
+     1266,
+     995
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1174,
+     549
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1211,
+     641
+    ],
+    "bayangan": [
+     1277,
+     738
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1177,
+     733
+    ],
+    "bayangan": [
+     1223,
+     946
+    ]
+   }
+  }
+ },
+ "rejuran-healer": {
+  "produk": "Rejuran Healer",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     478
+    ],
+    "bayangan": [
+     1314,
+     720
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1175,
+     694
+    ],
+    "bayangan": [
+     1294,
+     902
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1175,
+     694
+    ],
+    "bayangan": [
+     1285,
+     908
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     646,
+     1105
+    ],
+    "bayangan": [
+     1308,
+     1148
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     646,
+     1105
+    ],
+    "bayangan": [
+     1309,
+     1149
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     478
+    ],
+    "bayangan": [
+     1313,
+     720
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1175,
+     694
+    ],
+    "bayangan": [
+     1286,
+     902
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1175,
+     694
+    ],
+    "bayangan": [
+     1295,
+     902
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1196,
+     881
+    ],
+    "bayangan": [
+     1291,
+     1054
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1186,
+     576
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1213,
+     746
+    ],
+    "bayangan": [
+     1299,
+     926
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1190,
+     742
+    ],
+    "bayangan": [
+     1266,
+     974
+    ]
+   }
+  }
+ },
+ "rejuran-i": {
+  "produk": "Rejuran i",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     451
+    ],
+    "bayangan": [
+     1267,
+     455
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1165,
+     679
+    ],
+    "bayangan": [
+     1256,
+     684
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1165,
+     679
+    ],
+    "bayangan": [
+     1211,
+     707
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     400,
+     1105
+    ],
+    "bayangan": [
+     977,
+     1110
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     400,
+     1105
+    ],
+    "bayangan": [
+     857,
+     1119
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     451
+    ],
+    "bayangan": [
+     1263,
+     488
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1165,
+     679
+    ],
+    "bayangan": [
+     1219,
+     709
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1165,
+     679
+    ],
+    "bayangan": [
+     1254,
+     738
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1189,
+     826
+    ],
+    "bayangan": [
+     1233,
+     857
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1175,
+     559
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1212,
+     659
+    ],
+    "bayangan": [
+     1254,
+     686
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1179,
+     739
+    ],
+    "bayangan": [
+     1219,
+     847
+    ]
+   }
+  }
+ },
+ "rejuran-s": {
+  "produk": "Rejuran S",
+  "asli": [
+   "depan",
+   "kanan",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     448
+    ],
+    "bayangan": [
+     1296,
+     640
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1163,
+     677
+    ],
+    "bayangan": [
+     1278,
+     866
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1163,
+     677
+    ],
+    "bayangan": [
+     1267,
+     879
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     366,
+     1105
+    ],
+    "bayangan": [
+     1285,
+     1140
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     366,
+     1105
+    ],
+    "bayangan": [
+     1285,
+     1142
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     448
+    ],
+    "bayangan": [
+     1305,
+     640
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1163,
+     677
+    ],
+    "bayangan": [
+     1270,
+     879
+    ],
+    "polos": [
+     "belakang",
+     "kiri"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1163,
+     677
+    ],
+    "bayangan": [
+     1280,
+     877
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1188,
+     819
+    ],
+    "bayangan": [
+     1269,
+     1007
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1174,
+     557
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1211,
+     647
+    ],
+    "bayangan": [
+     1281,
+     749
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1178,
+     739
+    ],
+    "bayangan": [
+     1227,
+     957
+    ]
+   }
+  }
+ },
+ "super-v-line": {
+  "produk": "Super V Line",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     590,
+     1215
+    ],
+    "bayangan": [
+     1135,
+     1258
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     572,
+     1207
+    ],
+    "bayangan": [
+     1207,
+     1245
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     572,
+     1207
+    ],
+    "bayangan": [
+     1186,
+     1244
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     222,
+     1185
+    ],
+    "bayangan": [
+     1217,
+     1211
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     222,
+     1185
+    ],
+    "bayangan": [
+     1196,
+     1222
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     590,
+     1215
+    ],
+    "bayangan": [
+     1154,
+     1262
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     572,
+     1207
+    ],
+    "bayangan": [
+     1213,
+     1248
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     572,
+     1207
+    ],
+    "bayangan": [
+     1198,
+     1249
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     668,
+     1158
+    ],
+    "bayangan": [
+     1223,
+     1253
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     583,
+     1194
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1137,
+     1130
+    ],
+    "bayangan": [
+     1258,
+     1169
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     799,
+     1210
+    ],
+    "bayangan": [
+     1123,
+     1274
+    ]
+   }
+  }
+ },
+ "vitamin-c": {
+  "produk": "Vitamin C Injection (Daehan Nupharm)",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     560
+    ],
+    "bayangan": [
+     1264,
+     636
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1189,
+     758
+    ],
+    "bayangan": [
+     1257,
+     840
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1189,
+     758
+    ],
+    "bayangan": [
+     1232,
+     820
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     892,
+     1106
+    ],
+    "bayangan": [
+     1107,
+     1111
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     892,
+     1106
+    ],
+    "bayangan": [
+     1218,
+     1111
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     560
+    ],
+    "bayangan": [
+     1264,
+     565
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1189,
+     758
+    ],
+    "bayangan": [
+     1233,
+     770
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1189,
+     758
+    ],
+    "bayangan": [
+     1256,
+     763
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1207,
+     979
+    ],
+    "bayangan": [
+     1258,
+     1060
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1202,
+     643
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1219,
+     882
+    ],
+    "bayangan": [
+     1260,
+     1007
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1206,
+     783
+    ],
+    "bayangan": [
+     1261,
+     966
+    ]
+   }
+  }
+ },
+ "yellow-shot": {
+  "produk": "Yellow Shot",
+  "asli": [
+   "depan",
+   "kiri",
+   "atas"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     686,
+     1201
+    ],
+    "bayangan": [
+     1078,
+     1234
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     700,
+     1187
+    ],
+    "bayangan": [
+     1088,
+     1215
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     700,
+     1187
+    ],
+    "bayangan": [
+     1113,
+     1208
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "kiri": {
+    "ukuran": [
+     382,
+     1177
+    ],
+    "bayangan": [
+     1041,
+     1195
+    ]
+   },
+   "kanan-polos": {
+    "ukuran": [
+     382,
+     1177
+    ],
+    "bayangan": [
+     1132,
+     1197
+    ],
+    "polos": [
+     "kanan"
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     686,
+     1201
+    ],
+    "bayangan": [
+     1094,
+     1222
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     700,
+     1187
+    ],
+    "bayangan": [
+     1105,
+     1199
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     700,
+     1187
+    ],
+    "bayangan": [
+     1143,
+     1206
+    ],
+    "polos": [
+     "belakang",
+     "kanan"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     767,
+     1171
+    ],
+    "bayangan": [
+     1127,
+     1241
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     713,
+     1174
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1098,
+     1137
+    ],
+    "bayangan": [
+     1223,
+     1163
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     902,
+     1202
+    ],
+    "bayangan": [
+     1090,
+     1265
+    ]
+   }
+  }
+ },
+ "yellow-shot-5": {
+  "produk": "Yellow Shot",
+  "asli": [
+   "depan",
+   "kanan"
+  ],
+  "kecil": true,
+  "sudut": {
+   "depan": {
+    "ukuran": [
+     1220,
+     714
+    ],
+    "bayangan": [
+     1274,
+     832
+    ]
+   },
+   "serong-kiri": {
+    "ukuran": [
+     1184,
+     906
+    ],
+    "bayangan": [
+     1264,
+     1006
+    ],
+    "polos": [
+     "kiri",
+     "atas"
+    ]
+   },
+   "serong-kanan": {
+    "ukuran": [
+     1184,
+     906
+    ],
+    "bayangan": [
+     1255,
+     1000
+    ],
+    "polos": [
+     "atas"
+    ]
+   },
+   "kiri-polos": {
+    "ukuran": [
+     638,
+     1107
+    ],
+    "bayangan": [
+     1229,
+     1128
+    ],
+    "polos": [
+     "kiri"
+    ]
+   },
+   "kanan": {
+    "ukuran": [
+     638,
+     1107
+    ],
+    "bayangan": [
+     1193,
+     1137
+    ]
+   },
+   "belakang-polos": {
+    "ukuran": [
+     1220,
+     714
+    ],
+    "bayangan": [
+     1287,
+     860
+    ],
+    "polos": [
+     "belakang"
+    ]
+   },
+   "belakang-serong-kiri-polos": {
+    "ukuran": [
+     1184,
+     906
+    ],
+    "bayangan": [
+     1266,
+     992
+    ],
+    "polos": [
+     "belakang",
+     "kiri",
+     "atas"
+    ]
+   },
+   "belakang-serong-kanan-polos": {
+    "ukuran": [
+     1184,
+     906
+    ],
+    "bayangan": [
+     1263,
+     1012
+    ],
+    "polos": [
+     "belakang",
+     "atas"
+    ]
+   },
+   "dari-atas": {
+    "ukuran": [
+     1204,
+     1052
+    ],
+    "bayangan": [
+     1258,
+     1120
+    ],
+    "polos": [
+     "atas"
+    ]
+   },
+   "dari-bawah": {
+    "ukuran": [
+     1197,
+     796
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "rebah": {
+    "ukuran": [
+     1208,
+     884
+    ],
+    "bayangan": [
+     1270,
+     984
+    ],
+    "polos": [
+     "bawah"
+    ]
+   },
+   "melayang": {
+    "ukuran": [
+     1198,
+     902
+    ],
+    "bayangan": [
+     1241,
+     1047
+    ]
+   }
+  }
+ }
+}

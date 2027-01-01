@@ -1,0 +1,60 @@
+{
+  "maskot": "tanpa",
+  "sasaran": "umum",
+  "adegan": [
+    {
+      "pakai": "klip",
+      "klip": "mimpi-gemini-wajah",
+      "potong": [
+        2.05,
+        4.1
+      ],
+      "ucap": "Mimpi punya kulit kayak orang Korea?"
+    },
+    {
+      "pakai": "klip",
+      "klip": "mimpi-gemini-wajah",
+      "potong": [
+        4.1,
+        7.3
+      ],
+      "ucap": "Bangun dulu! Pelembapnya aja belum dipakai."
+    },
+    {
+      "pakai": "klip",
+      "klip": "mimpi-gemini-duduk",
+      "potong": [
+        3.8,
+        5.92
+      ],
+      "ucap": "Habis cuci muka, langsung pakai pelembap."
+    },
+    {
+      "pakai": "klip",
+      "klip": "mimpi-gemini-duduk",
+      "potong": [
+        5.92,
+        7.95
+      ],
+      "ucap": "Pelembap bantu menahan air,"
+    },
+    {
+      "pakai": "ikat",
+      "ucap": "supaya kulit Anda tidak gampang kering."
+    },
+    {
+      "pakai": "lapisan",
+      "judul": "",
+      "tanda": {
+        "EPIDERMIS": "",
+        "FOLIKEL": "",
+        "DERMIS": ""
+      },
+      "ucap": "Kulit bagus itu kebiasaan, bukan mimpi semalam."
+    },
+    {
+      "pakai": "akhir",
+      "klip": "mimpi-gemini-wajah"
+    }
+  ]
+}

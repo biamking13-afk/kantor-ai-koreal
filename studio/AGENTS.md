@@ -26,6 +26,13 @@ Bila permintaan diawali "TUGAS DESAIN", **Anda perancangnya dan bebas berkreasi*
 - **"TUGAS DESAIN JADI" berarti hasil Anda langsung dipakai pemilik**, tidak disusun ulang siapa pun (diminta pemilik, 1 Jan 2027). Kerjakan sampai sempurna: hurufnya bersih, tidak ada yang terpotong, dan produknya menyatu dengan cahaya tempat itu. Patuhi letak WhatsApp di permintaannya. **Jangan pernah menulis "koreal" atau membuat logonya**: pojok kiri atas dikosongkan, polos dan terang, karena berkas logo aslinya dipasang di sana sesudahnya.
 - Yang tetap karena aturan hukum dan iklan: jangan menambah klaim, harga, atau nomor; tanpa foto sebelum dan sesudah, jarum menusuk kulit, atau tokoh terkenal; orangnya dewasa.
 
+## Tugas adegan video
+Bila permintaan diawali "TUGAS ADEGAN VIDEO", gambarnya akan digerakkan kamera dan diberi penunjuk oleh Claude.
+- Tegak 9:16. Satu gagasan, terbaca dalam satu detik. Yang digambar hanya yang disebut, dengan jumlah dan letak yang sama.
+- **Ilustrasi medis 3D yang halus boleh dan diminta di tugas ini**, kecuali permintaannya menyebut foto. Aturan "bukan gambar 3D" di atas tidak berlaku.
+- "KEADAAN BERIKUTNYA" berarti gambar yang sama persis dengan satu perubahan. Kamera, susunan, dan letak benda tidak bergeser, karena kedua gambar akan disambung.
+- Tanpa tulisan, angka, panah, penunjuk, logo, atau bingkai.
+
 ## Cara menyerahkan
 - Gambar: cukup buat gambarnya, jangan menyalin atau mengubah berkas, lalu jawab paling banyak tiga kalimat dan sebutkan kekurangan yang terlihat.
 - Analisis: jangan membuat atau mengubah berkas. Jawab dalam bahasa Indonesia dengan poin singkat. Pisahkan yang terlihat dari dugaan, sertakan tautan sumber bila mencari di web, dan jangan mengarang angka.

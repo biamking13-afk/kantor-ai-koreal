@@ -3,5 +3,7 @@
   "budget_harian_maks_rp": 0,
   "budget_total_maks_rp": 0,
   "unit_per_rupiah": 1,
-  "umur_minimum": 18
+  "umur_minimum": 18,
+  "gemini_berbayar": false,
+  "gemini_teks": { "model": ["gemini-4-hydrogen", "gemini-3.8-flash"], "gratis_dicek": "2027-01-01", "catatan": "Hanya menulis prompt video. Kuncinya ada di proyek tanpa penagihan, jadi tidak bisa menagih. Bila penagihan dinyalakan di AI Studio, kosongkan daftar modelnya" }
 }

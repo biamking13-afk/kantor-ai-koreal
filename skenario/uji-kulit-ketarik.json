@@ -1,0 +1,128 @@
+{
+ "sasaran": "umum",
+ "maskot": "tanpa",
+ "adegan": [
+  {
+   "pakai": "gambar",
+   "gambaran": "Perempuan yang baru cuci muka menyentuh pipinya yang terasa kencang",
+   "gambar": "wajah",
+   "foto": true,
+   "lihat": "Perempuan Korea dewasa sekitar 30 tahun baru selesai mencuci muka di kamar mandi putih yang terang. Wajahnya menghadap kamera dari dekat, kulitnya masih agak lembap dengan beberapa titik air kecil di dahi dan dagu, pori terlihat. Satu tangannya, lima jari yang wajar, menyentuh pipi kanannya dengan ujung jari dan ekspresinya sedikit heran karena kulitnya terasa kencang. Rambut hitam diikat ke belakang, kaus putih polos.",
+   "gerak": "dekat",
+   "fokus": [
+    0.5,
+    0.42
+   ],
+   "ucap": "Habis cuci muka, kulit Anda terasa ketarik?"
+  },
+  {
+   "pakai": "gambar",
+   "gambaran": "Kulit terluar dari dekat: sel tersusun rapat seperti bata, lemak di selanya",
+   "gambar": "rapat",
+   "lihat": "Potongan lapisan paling luar kulit dari samping, sangat dekat: lima baris sel kulit pipih berwarna peach tersusun rapat dan berselang-seling seperti dinding bata. Di sela setiap sel ada lapisan lemak tipis berwarna kuning madu pucat yang mengisi penuh celahnya. Permukaan kulit di atas, udara putih kebiruan di atasnya. Di bawah susunan sel ada jaringan lembap merah muda dengan beberapa butir air bening.",
+   "gerak": "dekat",
+   "fokus": [
+    0.5,
+    0.42
+   ],
+   "tanda": [
+    {
+     "teks": "Sel kulit",
+     "saat": "sel",
+     "di": [
+      0.43,
+      0.37
+     ],
+     "ke": [
+      0.3,
+      0.24
+     ]
+    },
+    {
+     "teks": "Lemak alami",
+     "saat": "lemak",
+     "di": [
+      0.585,
+      0.437
+     ],
+     "ke": [
+      0.7,
+      0.24
+     ]
+    }
+   ],
+   "ucap": "Di lapisan terluar, sel kulit direkatkan oleh lemak alami."
+  },
+  {
+   "pakai": "gambar",
+   "gambaran": "Lemaknya berkurang, celah terbuka, butir air naik keluar",
+   "gambar": "rapat",
+   "jadi": "renggang",
+   "saat_jadi": "berkurang",
+   "berubah": "Lemak kuning di sela sel sekarang sebagian besar hilang, sehingga celah antar sel terbuka lebar dan terlihat kosong, tepi sel sedikit kering dan terangkat. Beberapa butir air bening kecil naik keluar lewat celah itu ke udara di atas permukaan kulit.",
+   "gerak": "dekat",
+   "fokus": [
+    0.5,
+    0.38
+   ],
+   "efek": [
+    {
+     "jenis": "air",
+     "saat": "air",
+     "dari": [
+      0.61,
+      0.44
+     ],
+     "ke": [
+      0.74,
+      0.16
+     ]
+    }
+   ],
+   "ucap": "Kalau lemaknya berkurang, celahnya terbuka dan air gampang lepas."
+  },
+  {
+   "pakai": "gambar",
+   "gambaran": "Krim pelembap mengisi celahnya, air tertahan di dalam",
+   "gambar": "renggang",
+   "jadi": "terisi",
+   "saat_jadi": "menutup",
+   "berubah": "Lapisan krim pelembap putih lembut yang halus sekarang menutupi permukaan kulit dan masuk mengisi semua celah di antara sel, sehingga celahnya tertutup. Tidak ada lagi butir air di udara; butir air bening tertahan di bawah susunan sel. Tepi sel kembali halus dan lembap.",
+   "gerak": "jauh",
+   "fokus": [
+    0.5,
+    0.42
+   ],
+   "tanda": [
+    {
+     "teks": "Pelembap",
+     "saat": "menutup",
+     "di": [
+      0.5,
+      0.3
+     ],
+     "ke": [
+      0.62,
+      0.2
+     ]
+    }
+   ],
+   "ucap": "Pelembap membantu menutup celah itu, jadi airnya tertahan."
+  },
+  {
+   "pakai": "gambar",
+   "gambaran": "Perempuan yang sama mengoles pelembap, lalu nama Koreal",
+   "gambar": "oles",
+   "foto": true,
+   "seperti": "wajah",
+   "lihat": "Perempuan yang sama di kamar mandi putih yang sama, sekarang tersenyum tipis dan tenang dengan bibir tertutup, kedua matanya terbuka melihat ke kamera. Satu tangannya, lima jari yang wajar, meratakan sedikit krim putih di pipi kanannya. Kulitnya masih agak lembap dan nyata, pori terlihat.",
+   "gerak": "dekat",
+   "fokus": [
+    0.5,
+    0.37
+   ],
+   "merek": "Koreal",
+   "ucap": "Jadi, oleskan saat kulit masih sedikit lembap."
+  }
+ ]
+}

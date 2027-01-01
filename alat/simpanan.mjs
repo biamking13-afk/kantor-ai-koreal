@@ -1,0 +1,7 @@
+// Simpanan bingkai: saat satu adegan diperbaiki, bingkai adegan lain diambil dari simpanan, tidak digambar ulang (pemilik, 1 Jan 2027: "malah buat ulang semua padahal yg error 1-3 scene doang")
+import { createHash } from 'node:crypto'; import { mkdirSync, readdirSync, statSync, rmSync, utimesSync, existsSync, copyFileSync, renameSync } from 'node:fs'; import { join } from 'node:path'; import { tmpdir } from 'node:os'
+const D = join(tmpdir(), 'koreal-bingkai'), HARI = 864e5
+export const sidikBingkai = (...x) => { const h = createHash('sha1'); for (const v of x) h.update(typeof v === 'string' ? v : JSON.stringify(v) ?? '').update('\0'); return h.digest('hex') }
+export const simpanan = { ambil(k, ke) { const f = join(D, k + '.jpg'); if (!existsSync(f)) return false; copyFileSync(f, ke); utimesSync(f, new Date(), new Date()); return true }, taruh(k, dari) { mkdirSync(D, { recursive: true }); const t = join(D, `.${k}-${process.pid}`); copyFileSync(dari, t); renameSync(t, join(D, k + '.jpg')) } }
+// Dibuang setelah 3 hari, atau yang paling lama bila sudah lebih dari 2 GB
+export function sapu(maks = 2e9) { if (!existsSync(D)) return; let n = 0; const L = readdirSync(D).map(f => { const p = join(D, f), s = statSync(p); return { p, w: s.mtimeMs, b: s.size } }).sort((a, b) => b.w - a.w); for (const x of L) { n += x.b; if (n > maks || Date.now() - x.w > 3 * HARI) rmSync(x.p, { force: true }) } }

@@ -1,0 +1,247 @@
+{
+ "sasaran": "umum",
+ "maskot": "tanpa",
+ "adegan": [
+  {
+   "pakai": "gambar",
+   "gambar": "mata",
+   "foto": true,
+   "gambaran": "Mata perempuan dari dekat, lalu tersenyum dan sudut matanya berkerut",
+   "lihat": "Foto makro sangat dekat dari satu mata perempuan Korea dewasa sekitar 32 tahun, dilihat dari depan: alis di bagian atas, mata cokelat terbuka di tengah melihat ke kamera, sudut luar matanya dan pelipisnya terlihat jelas di sisi kanan gambar, sebagian tulang pipi di bawah. Wajahnya tenang, kulit sudut matanya halus tanpa kerutan. Pori, bulu halus, dan bulu mata terlihat nyata.",
+   "jadi": "senyum",
+   "saat_jadi": "berkerut",
+   "berubah": "Perempuan itu sekarang tersenyum: pipinya terangkat, matanya sedikit menyipit, dan di sudut luar mata di sisi kanan muncul tiga kerutan halus yang menyebar ke arah pelipis. Alis, bola mata, dan letak wajahnya tetap.",
+   "gerak": "dekat",
+   "ucap": "Kenapa sudut mata berkerut waktu senyum?",
+   "fokus": [
+    0.6,
+    0.47
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "mata",
+   "gambaran": "Kulitnya menjadi bening, terlihat otot yang melingkari mata",
+   "jadi": "otot",
+   "saat_jadi": "bawah",
+   "berubah": "Kulit di sekitar mata sekarang tembus pandang dan memperlihatkan otot di bawahnya dengan teliti seperti atlas anatomi: serat otot merah muda yang melingkari mata dalam cincin-cincin, di kelopak atas, kelopak bawah, sampai sudut luar. Mata, bulu mata, dan alisnya tetap terlihat seperti semula. Bersih, tanpa darah.",
+   "gerak": "diam",
+   "tanda": [
+    {
+     "teks": "Otot mata",
+     "saat": "otot",
+     "di": [
+      0.5,
+      0.395
+     ],
+     "ke": [
+      0.45,
+      0.23
+     ]
+    }
+   ],
+   "efek": [
+    {
+     "jenis": "sorot",
+     "saat": "melingkari",
+     "tutup": true,
+     "jalur": [
+      [
+       0.13,
+       0.54
+      ],
+      [
+       0.21,
+       0.4375
+      ],
+      [
+       0.417,
+       0.383
+      ],
+      [
+       0.61,
+       0.39
+      ],
+      [
+       0.78,
+       0.445
+      ],
+      [
+       0.86,
+       0.523
+      ],
+      [
+       0.805,
+       0.617
+      ],
+      [
+       0.6,
+       0.655
+      ],
+      [
+       0.417,
+       0.667
+      ],
+      [
+       0.21,
+       0.615
+      ]
+     ]
+    }
+   ],
+   "ucap": "Di bawah kulitnya, ada otot yang melingkari mata.",
+   "fokus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "otot",
+   "gambaran": "Otot itu mengencang dan menarik kulit ke arah mata",
+   "jadi": "kencang",
+   "saat_jadi": "mengencang",
+   "berubah": "Ototnya sekarang mengencang seperti saat tersenyum: cincin serat ototnya merapat dan menebal, mata sedikit menyipit, pipi terangkat, dan di sudut luar mata di sisi kanan serat ototnya berkumpul rapat ke arah mata.",
+   "gerak": "dekat",
+   "efek": [
+    {
+     "jenis": "panah",
+     "saat": "menarik",
+     "dari": [
+      0.94,
+      0.4
+     ],
+     "ke": [
+      0.85,
+      0.49
+     ]
+    },
+    {
+     "jenis": "panah",
+     "saat": "kulit",
+     "dari": [
+      0.82,
+      0.71
+     ],
+     "ke": [
+      0.78,
+      0.61
+     ]
+    }
+   ],
+   "ucap": "Saat senyum, otot ini mengencang dan menarik kulit.",
+   "fokus": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "tipis",
+   "gambaran": "Potongan kulit di sudut mata: tipis, lalu terlipat",
+   "lihat": "Potongan kulit sudut mata dari samping, sangat dekat: di atas ada kulit tipis berwarna peach yang permukaannya rata, di bawahnya lapisan jaringan merah muda yang lembap, dan paling bawah serat otot merah muda yang memanjang mendatar. Kulitnya jelas jauh lebih tipis daripada ototnya. Udara putih kebiruan di atas permukaannya.",
+   "jadi": "lipat",
+   "saat_jadi": "terlipat",
+   "berubah": "Serat ototnya sekarang memendek dan menebal, sehingga kulit tipis di atasnya terdorong dan terlipat menjadi tiga lipatan halus seperti akordeon. Warna, cahaya, dan sudut pandangnya tetap.",
+   "gerak": "dekat",
+   "tanda": [
+    {
+     "teks": "Kulit tipis",
+     "saat": "tipis",
+     "di": [
+      0.3,
+      0.49
+     ],
+     "ke": [
+      0.36,
+      0.28
+     ]
+    }
+   ],
+   "ucap": "Kulit di sini tipis, jadi ikut terlipat.",
+   "fokus": [
+    0.45,
+    0.46
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "senyum",
+   "gambaran": "Kembali ke matanya, garis senyumnya disorot satu per satu",
+   "gerak": "dekat",
+   "efek": [
+    {
+     "jenis": "sorot",
+     "saat": "lipatannya",
+     "jalur": [
+      [
+       0.725,
+       0.5185
+      ],
+      [
+       0.768,
+       0.5126
+      ],
+      [
+       0.809,
+       0.506
+      ]
+     ]
+    },
+    {
+     "jenis": "sorot",
+     "saat": "jadi",
+     "jalur": [
+      [
+       0.743,
+       0.535
+      ],
+      [
+       0.8,
+       0.5326
+      ],
+      [
+       0.855,
+       0.53
+      ]
+     ]
+    },
+    {
+     "jenis": "sorot",
+     "saat": "halus",
+     "jalur": [
+      [
+       0.737,
+       0.549
+      ],
+      [
+       0.8,
+       0.5557
+      ],
+      [
+       0.855,
+       0.5633
+      ]
+     ]
+    }
+   ],
+   "ucap": "Sering diulang, lipatannya pelan-pelan jadi garis halus.",
+   "fokus": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "pakai": "gambar",
+   "gambar": "senyum",
+   "gambaran": "Perempuan itu tetap tersenyum, lalu nama Koreal",
+   "gerak": "jauh",
+   "merek": "Koreal",
+   "ucap": "Wajar kok. Tandanya Anda sering senyum.",
+   "fokus": [
+    0.55,
+    0.48
+   ]
+  }
+ ]
+}

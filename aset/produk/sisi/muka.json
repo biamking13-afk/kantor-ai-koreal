@@ -1,0 +1,3653 @@
+{
+ "ami-eyes": {
+  "produk": "AMI Eyes",
+  "dim": [
+   0.361,
+   1,
+   0.151
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/ami-eyes/ami-eyes-1.webp",
+    "quad": [
+     [
+      510.5,
+      265.7
+     ],
+     [
+      733.1,
+      252.5
+     ],
+     [
+      728.0,
+      996.3
+     ],
+     [
+      510.2,
+      1023.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/ami-eyes/ami-eyes-1.webp",
+    "quad": [
+     [
+      442.5,
+      257.1
+     ],
+     [
+      510.5,
+      267.2
+     ],
+     [
+      510.2,
+      1020.1
+     ],
+     [
+      443.5,
+      999.2
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/ami-eyes/ami-eyes-1.webp",
+    "quad": [
+     [
+      447.4,
+      257.8
+     ],
+     [
+      688.8,
+      243.3
+     ],
+     [
+      724.8,
+      251.9
+     ],
+     [
+      509.7,
+      267.1
+     ]
+    ]
+   }
+  }
+ },
+ "asce-plus": {
+  "produk": "ASCE Plus",
+  "dim": [
+   1.387,
+   1,
+   0.707
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/asce-plus/asce-plus-3.webp",
+    "quad": [
+     [
+      475.3,
+      655
+     ],
+     [
+      898,
+      698
+     ],
+     [
+      895.3,
+      1045
+     ],
+     [
+      475.3,
+      980
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/asce-plus/asce-plus-3.webp",
+    "quad": [
+     [
+      903,
+      703
+     ],
+     [
+      1031,
+      656
+     ],
+     [
+      1023.5,
+      989
+     ],
+     [
+      901.5,
+      1044
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/asce-plus/asce-plus-3.webp",
+    "quad": [
+     [
+      603,
+      597
+     ],
+     [
+      1024.7,
+      651
+     ],
+     [
+      903,
+      695
+     ],
+     [
+      480,
+      645
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "kiri": [
+    221,
+    231,
+    222
+   ],
+   "belakang": [
+    221,
+    231,
+    222
+   ]
+  }
+ },
+ "curenex": {
+  "produk": "Curenex",
+  "dim": [
+   0.381,
+   1,
+   0.111
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/curenex/curenex-1.webp",
+    "quad": [
+     [
+      609.8,
+      261.4
+     ],
+     [
+      980.8,
+      226.7
+     ],
+     [
+      969.4,
+      1311.7
+     ],
+     [
+      608.3,
+      1370.3
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/curenex/curenex-1.webp",
+    "quad": [
+     [
+      546.9,
+      245.8
+     ],
+     [
+      609.7,
+      261.1
+     ],
+     [
+      608.2,
+      1369.0
+     ],
+     [
+      549.1,
+      1341.1
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/curenex/curenex-1.webp",
+    "quad": [
+     [
+      541.2,
+      244.4
+     ],
+     [
+      920.1,
+      213.6
+     ],
+     [
+      977.8,
+      226.9
+     ],
+     [
+      610.3,
+      261.3
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "bawah": [
+    72,
+    74,
+    80
+   ]
+  }
+ },
+ "dermalax-biru": {
+  "produk": "Dermalax (biru)",
+  "dim": [
+   0.368,
+   1,
+   0.141
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/dermalax-biru/dermalax-biru-1.webp",
+    "quad": [
+     [
+      619.3,
+      369.1
+     ],
+     [
+      921.5,
+      335.4
+     ],
+     [
+      916.3,
+      1226.6
+     ],
+     [
+      619.5,
+      1274.5
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/dermalax-biru/dermalax-biru-1.webp",
+    "quad": [
+     [
+      554.9,
+      338.1
+     ],
+     [
+      619.3,
+      369.2
+     ],
+     [
+      619.5,
+      1269.6
+     ],
+     [
+      558.4,
+      1231.5
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/dermalax-biru/dermalax-biru-1.webp",
+    "quad": [
+     [
+      560.5,
+      340.8
+     ],
+     [
+      883.6,
+      305.8
+     ],
+     [
+      922.5,
+      334.8
+     ],
+     [
+      621.7,
+      370.4
+     ]
+    ],
+    "tutup": [
+     [
+      0,
+      0,
+      0.05,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "elasty-d": {
+  "produk": "Elasty D",
+  "dim": [
+   0.387,
+   1,
+   0.246
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/elasty-d/elasty-d-6.webp",
+    "quad": [
+     [
+      413.0,
+      258.0
+     ],
+     [
+      626.1,
+      240.7
+     ],
+     [
+      623.0,
+      810.7
+     ],
+     [
+      411.5,
+      829.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/elasty-d/elasty-d-6.webp",
+    "quad": [
+     [
+      365.0,
+      233.0
+     ],
+     [
+      413.0,
+      258.0
+     ],
+     [
+      411.5,
+      829.0
+     ],
+     [
+      366.0,
+      788.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/elasty-d/elasty-d-6.webp",
+    "quad": [
+     [
+      365.0,
+      233.0
+     ],
+     [
+      581.2,
+      215.4
+     ],
+     [
+      626.1,
+      240.7
+     ],
+     [
+      413.0,
+      258.0
+     ]
+    ]
+   },
+   "belakang": {
+    "foto": "aset/produk/asli/elasty-d/elasty-d-1.webp",
+    "quad": [
+     [
+      781.2,
+      452.9
+     ],
+     [
+      779.0,
+      669.9
+     ],
+     [
+      219.8,
+      672.7
+     ],
+     [
+      217.9,
+      455.2
+     ]
+    ]
+   },
+   "kanan": {
+    "salin": "kiri"
+   },
+   "bawah": {
+    "foto": "aset/produk/asli/elasty-d/elasty-d-2.webp",
+    "quad": [
+     [
+      358.2,
+      488.5
+     ],
+     [
+      652.4,
+      487.5
+     ],
+     [
+      652.8,
+      686.9
+     ],
+     [
+      358.0,
+      687.4
+     ]
+    ],
+    "tutup": [
+     [
+      0.1,
+      0.14,
+      0.9,
+      0.72
+     ]
+    ]
+   }
+  }
+ },
+ "elasty-f": {
+  "produk": "Elasty F",
+  "dim": [
+   0.387,
+   1,
+   0.256
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/elasty-f/elasty-f-6.webp",
+    "quad": [
+     [
+      415.0,
+      262.0
+     ],
+     [
+      629.6,
+      241.9
+     ],
+     [
+      626.5,
+      813.3
+     ],
+     [
+      417.0,
+      832.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/elasty-f/elasty-f-6.webp",
+    "quad": [
+     [
+      366.0,
+      235.0
+     ],
+     [
+      415.0,
+      262.0
+     ],
+     [
+      417.0,
+      832.0
+     ],
+     [
+      369.0,
+      790.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/elasty-f/elasty-f-6.webp",
+    "quad": [
+     [
+      366.0,
+      235.0
+     ],
+     [
+      583.1,
+      218.4
+     ],
+     [
+      629.6,
+      241.9
+     ],
+     [
+      415.0,
+      262.0
+     ]
+    ]
+   },
+   "belakang": {
+    "foto": "aset/produk/asli/elasty-f/elasty-f-1.webp",
+    "quad": [
+     [
+      780.6,
+      448.1
+     ],
+     [
+      776.7,
+      667.6
+     ],
+     [
+      217.4,
+      669.4
+     ],
+     [
+      212.7,
+      449.4
+     ]
+    ]
+   },
+   "kanan": {
+    "salin": "kiri"
+   },
+   "bawah": {
+    "foto": "aset/produk/asli/elasty-f/elasty-f-2.webp",
+    "quad": [
+     [
+      351.1,
+      498.5
+     ],
+     [
+      650.5,
+      498.5
+     ],
+     [
+      651.0,
+      697.0
+     ],
+     [
+      347.0,
+      697.0
+     ]
+    ],
+    "tutup": [
+     [
+      0.1,
+      0.14,
+      0.9,
+      0.72
+     ]
+    ]
+   }
+  }
+ },
+ "elasty-g": {
+  "produk": "Elasty G",
+  "dim": [
+   0.381,
+   1,
+   0.254
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/elasty-g/elasty-g-6.webp",
+    "quad": [
+     [
+      419.0,
+      259.0
+     ],
+     [
+      629.2,
+      237.6
+     ],
+     [
+      624.9,
+      806.9
+     ],
+     [
+      421.0,
+      828.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/elasty-g/elasty-g-6.webp",
+    "quad": [
+     [
+      366.4,
+      233.0
+     ],
+     [
+      419.0,
+      259.0
+     ],
+     [
+      421.0,
+      828.0
+     ],
+     [
+      369.0,
+      786.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/elasty-g/elasty-g-6.webp",
+    "quad": [
+     [
+      366.4,
+      233.0
+     ],
+     [
+      572.8,
+      212.4
+     ],
+     [
+      629.2,
+      237.6
+     ],
+     [
+      419.0,
+      259.0
+     ]
+    ]
+   },
+   "belakang": {
+    "foto": "aset/produk/asli/elasty-g/elasty-g-1.webp",
+    "quad": [
+     [
+      778.9,
+      451.7
+     ],
+     [
+      774.4,
+      668.8
+     ],
+     [
+      209.6,
+      672.6
+     ],
+     [
+      209.4,
+      453.9
+     ]
+    ]
+   },
+   "kanan": {
+    "salin": "kiri"
+   },
+   "bawah": {
+    "foto": "aset/produk/asli/elasty-g/elasty-g-2.webp",
+    "quad": [
+     [
+      354.5,
+      487.0
+     ],
+     [
+      653.0,
+      487.0
+     ],
+     [
+      653.0,
+      685.5
+     ],
+     [
+      353.5,
+      685.5
+     ]
+    ],
+    "tutup": [
+     [
+      0.1,
+      0.14,
+      0.9,
+      0.72
+     ]
+    ]
+   }
+  }
+ },
+ "innotox": {
+  "produk": "Innotox",
+  "dim": [
+   0.666,
+   1,
+   0.45
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/innotox/innotox-1.webp",
+    "quad": [
+     [
+      467.9,
+      411.7
+     ],
+     [
+      793.4,
+      376.6
+     ],
+     [
+      784.8,
+      863.7
+     ],
+     [
+      475.1,
+      904.9
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/innotox/innotox-1.webp",
+    "quad": [
+     [
+      396.0,
+      345.6
+     ],
+     [
+      467.8,
+      408.4
+     ],
+     [
+      475.0,
+      899.4
+     ],
+     [
+      394.5,
+      819.9
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/innotox/innotox-1.webp",
+    "quad": [
+     [
+      404.1,
+      352.6
+     ],
+     [
+      714.9,
+      324.0
+     ],
+     [
+      791.1,
+      376.8
+     ],
+     [
+      471.2,
+      411.4
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/innotox/innotox-5.jpeg",
+    "quad": [
+     [
+      355.8,
+      130.9
+     ],
+     [
+      434.6,
+      96.4
+     ],
+     [
+      432.0,
+      453.1
+     ],
+     [
+      353.0,
+      501.6
+     ]
+    ],
+    "tutup": [
+     [
+      0.47,
+      0.1,
+      0.9,
+      0.507,
+      "LRA"
+     ],
+     [
+      0.47,
+      0.513,
+      0.94,
+      0.72,
+      "LRB"
+     ]
+    ]
+   }
+  }
+ },
+ "juvelook": {
+  "produk": "Juvelook",
+  "dim": [
+   0.507,
+   1,
+   0.412
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/juvelook/juvelook-1.webp",
+    "quad": [
+     [
+      670.5,
+      528.0
+     ],
+     [
+      915.1,
+      487.4
+     ],
+     [
+      909.6,
+      1035.3
+     ],
+     [
+      680.9,
+      1077.3
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/juvelook/juvelook-1.webp",
+    "quad": [
+     [
+      548.5,
+      480.4
+     ],
+     [
+      670.3,
+      519.1
+     ],
+     [
+      680.9,
+      1074.7
+     ],
+     [
+      548.5,
+      1019.1
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/juvelook/juvelook-1.webp",
+    "quad": [
+     [
+      557.5,
+      483.2
+     ],
+     [
+      798.0,
+      444.5
+     ],
+     [
+      923.7,
+      485.9
+     ],
+     [
+      673.9,
+      523.9
+     ]
+    ]
+   }
+  }
+ },
+ "lipolab-body": {
+  "produk": "Lipolab Body",
+  "dim": [
+   2.066,
+   1,
+   0.735
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/lipolab-body/lipolab-body-1.webp",
+    "quad": [
+     [
+      316.9,
+      609.4
+     ],
+     [
+      976.8,
+      560.8
+     ],
+     [
+      967.7,
+      890.8
+     ],
+     [
+      316.4,
+      955.8
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/lipolab-body/lipolab-body-1.webp",
+    "quad": [
+     [
+      226.2,
+      564.1
+     ],
+     [
+      316.9,
+      610.9
+     ],
+     [
+      316.4,
+      955.4
+     ],
+     [
+      226.5,
+      895.7
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/lipolab-body/lipolab-body-1.webp",
+    "quad": [
+     [
+      222.4,
+      562.1
+     ],
+     [
+      864.9,
+      514.5
+     ],
+     [
+      977.2,
+      560.8
+     ],
+     [
+      314.4,
+      609.6
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/lipolab-body/lipolab-body-5.png",
+    "quad": [
+     [
+      1189.5,
+      547
+     ],
+     [
+      1306,
+      518
+     ],
+     [
+      1304,
+      1030
+     ],
+     [
+      1190,
+      1093
+     ]
+    ],
+    "samakan_tengah": "kiri"
+   }
+  }
+ },
+ "lipolab-v-line": {
+  "produk": "Lipolab V Line",
+  "dim": [
+   2.03,
+   1,
+   0.575
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/lipolab-v-line/lipolab-v-line-1.webp",
+    "quad": [
+     [
+      320.4,
+      580.7
+     ],
+     [
+      940.4,
+      532.3
+     ],
+     [
+      933.6,
+      850.5
+     ],
+     [
+      320.4,
+      907.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/lipolab-v-line/lipolab-v-line-1.webp",
+    "quad": [
+     [
+      254.9,
+      546.0
+     ],
+     [
+      320.4,
+      580.7
+     ],
+     [
+      320.4,
+      907.0
+     ],
+     [
+      256.0,
+      862.4
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/lipolab-v-line/lipolab-v-line-1.webp",
+    "quad": [
+     [
+      254.9,
+      546.0
+     ],
+     [
+      861.4,
+      500.0
+     ],
+     [
+      940.4,
+      532.3
+     ],
+     [
+      320.4,
+      580.7
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/lipolab-v-line/lipolab-v-line-8.jpg",
+    "quad": [
+     [
+      896,
+      342
+     ],
+     [
+      934.5,
+      317
+     ],
+     [
+      927,
+      698
+     ],
+     [
+      888,
+      743
+     ]
+    ]
+   }
+  }
+ },
+ "liporase": {
+  "produk": "Liporase",
+  "dim": [
+   2.039,
+   1,
+   0.811
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/liporase/liporase-7.png",
+    "quad": [
+     [
+      741.4,
+      1484.8
+     ],
+     [
+      2928.1,
+      1710.7
+     ],
+     [
+      2928.9,
+      2830.8
+     ],
+     [
+      741.4,
+      2593.1
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/liporase/liporase-7.png",
+    "quad": [
+     [
+      2928.1,
+      1710.2
+     ],
+     [
+      3227.6,
+      1472.4
+     ],
+     [
+      3227.6,
+      2531.4
+     ],
+     [
+      2928.9,
+      2830.1
+     ]
+    ],
+    "tutup": [
+     [
+      0.08,
+      0.485,
+      0.97,
+      0.978
+     ]
+    ],
+    "tepi": [
+     0.035,
+     0.004,
+     0.004,
+     0.004
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/liporase/liporase-7.png",
+    "quad": [
+     [
+      1027.6,
+      1297.8
+     ],
+     [
+      3223.7,
+      1475.5
+     ],
+     [
+      2927.6,
+      1710.6
+     ],
+     [
+      746.3,
+      1485.3
+     ]
+    ]
+   }
+  }
+ },
+ "liztox-100": {
+  "produk": "Liztox",
+  "dim": [
+   0.648,
+   1,
+   0.452
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/liztox/liztox-3.webp",
+    "quad": [
+     [
+      634.0,
+      523.0
+     ],
+     [
+      1005.8,
+      462.6
+     ],
+     [
+      997.4,
+      1075.5
+     ],
+     [
+      637.4,
+      1141.7
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/liztox/liztox-3.webp",
+    "quad": [
+     [
+      495.0,
+      448.0
+     ],
+     [
+      634.0,
+      523.0
+     ],
+     [
+      637.4,
+      1141.7
+     ],
+     [
+      499.0,
+      1053.8
+     ]
+    ],
+    "tutup": [
+     [
+      0.03,
+      0.485,
+      0.92,
+      0.875
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/liztox/liztox-3.webp",
+    "quad": [
+     [
+      495.0,
+      448.0
+     ],
+     [
+      868.1,
+      389.5
+     ],
+     [
+      1005.8,
+      462.6
+     ],
+     [
+      634.0,
+      523.0
+     ]
+    ]
+   }
+  }
+ },
+ "liztox-200": {
+  "produk": "Liztox",
+  "dim": [
+   0.658,
+   1,
+   0.461
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/liztox/liztox-4.webp",
+    "quad": [
+     [
+      650.4,
+      508.0
+     ],
+     [
+      1025.1,
+      460.8
+     ],
+     [
+      1011.6,
+      1063.3
+     ],
+     [
+      646.5,
+      1128.4
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/liztox/liztox-4.webp",
+    "quad": [
+     [
+      510.8,
+      436.3
+     ],
+     [
+      650.4,
+      508.0
+     ],
+     [
+      646.5,
+      1128.4
+     ],
+     [
+      510.0,
+      1036.0
+     ]
+    ],
+    "tutup": [
+     [
+      0.03,
+      0.485,
+      0.92,
+      0.875
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/liztox/liztox-4.webp",
+    "quad": [
+     [
+      510.8,
+      436.3
+     ],
+     [
+      889.1,
+      379.8
+     ],
+     [
+      1025.1,
+      460.8
+     ],
+     [
+      650.4,
+      508.0
+     ]
+    ]
+   }
+  }
+ },
+ "nabota-100": {
+  "produk": "Nabota",
+  "dim": [
+   0.591,
+   1,
+   0.548
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/nabota/nabota-5.webp",
+    "quad": [
+     [
+      485.0,
+      387.2
+     ],
+     [
+      798.7,
+      355.5
+     ],
+     [
+      789.4,
+      898.9
+     ],
+     [
+      484.0,
+      926.4
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/nabota/nabota-5.webp",
+    "quad": [
+     [
+      379.2,
+      320.0
+     ],
+     [
+      485.0,
+      387.2
+     ],
+     [
+      484.0,
+      926.4
+     ],
+     [
+      376.0,
+      846.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/nabota/nabota-5.webp",
+    "quad": [
+     [
+      379.2,
+      320.0
+     ],
+     [
+      677.5,
+      285.8
+     ],
+     [
+      798.7,
+      355.5
+     ],
+     [
+      485.0,
+      387.2
+     ]
+    ]
+   }
+  }
+ },
+ "nabota-150": {
+  "produk": "Nabota",
+  "dim": [
+   0.587,
+   1,
+   0.546
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/nabota/nabota-8.webp",
+    "quad": [
+     [
+      423.5,
+      344.0
+     ],
+     [
+      667.9,
+      314.7
+     ],
+     [
+      660.7,
+      750.4
+     ],
+     [
+      422.0,
+      779.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/nabota/nabota-8.webp",
+    "quad": [
+     [
+      326.5,
+      292.0
+     ],
+     [
+      423.5,
+      344.0
+     ],
+     [
+      422.0,
+      779.0
+     ],
+     [
+      324.7,
+      713.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/nabota/nabota-8.webp",
+    "quad": [
+     [
+      326.5,
+      292.0
+     ],
+     [
+      557.2,
+      263.7
+     ],
+     [
+      667.9,
+      314.7
+     ],
+     [
+      423.5,
+      344.0
+     ]
+    ]
+   }
+  }
+ },
+ "nabota-200": {
+  "produk": "Nabota",
+  "dim": [
+   0.592,
+   1,
+   0.521
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/nabota/nabota-9.webp",
+    "quad": [
+     [
+      481.0,
+      398.4
+     ],
+     [
+      799.0,
+      364.1
+     ],
+     [
+      789.2,
+      909.0
+     ],
+     [
+      480.0,
+      940.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/nabota/nabota-9.webp",
+    "quad": [
+     [
+      377.6,
+      325.8
+     ],
+     [
+      481.0,
+      398.4
+     ],
+     [
+      480.0,
+      940.0
+     ],
+     [
+      376.0,
+      858.0
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/nabota/nabota-9.webp",
+    "quad": [
+     [
+      377.6,
+      325.8
+     ],
+     [
+      683.1,
+      289.3
+     ],
+     [
+      799.0,
+      364.1
+     ],
+     [
+      481.0,
+      398.4
+     ]
+    ]
+   }
+  }
+ },
+ "neuramis-deep": {
+  "produk": "Neuramis Deep",
+  "dim": [
+   0.39,
+   1,
+   0.206
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/neuramis-deep/neuramis-deep-1.webp",
+    "quad": [
+     [
+      477.4,
+      239.6
+     ],
+     [
+      775.3,
+      228.7
+     ],
+     [
+      764.6,
+      1003.0
+     ],
+     [
+      491.7,
+      1032.3
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/neuramis-deep/neuramis-deep-1.webp",
+    "quad": [
+     [
+      425.6,
+      225.7
+     ],
+     [
+      478.3,
+      238.7
+     ],
+     [
+      492.1,
+      1032.1
+     ],
+     [
+      429.6,
+      994.3
+     ]
+    ],
+    "samakan_tengah": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/neuramis-deep/neuramis-deep-1.webp",
+    "quad": [
+     [
+      421.3,
+      224.7
+     ],
+     [
+      718.7,
+      215.1
+     ],
+     [
+      771.2,
+      228.7
+     ],
+     [
+      482.7,
+      239.8
+     ]
+    ],
+    "samakan_tengah": "depan"
+   }
+  }
+ },
+ "neuramis-lidocaine": {
+  "produk": "Neuramis Lidocaine",
+  "dim": [
+   0.405,
+   1,
+   0.147
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/neuramis-lidocaine/neuramis-lidocaine-1.webp",
+    "quad": [
+     [
+      478.9,
+      243.7
+     ],
+     [
+      767.5,
+      216.4
+     ],
+     [
+      763.8,
+      984.2
+     ],
+     [
+      486.5,
+      1032.4
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/neuramis-lidocaine/neuramis-lidocaine-1.webp",
+    "quad": [
+     [
+      429.2,
+      225.1
+     ],
+     [
+      478.3,
+      241.0
+     ],
+     [
+      487.0,
+      1029.0
+     ],
+     [
+      431.8,
+      1004.7
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/neuramis-lidocaine/neuramis-lidocaine-1.webp",
+    "quad": [
+     [
+      419.7,
+      222.0
+     ],
+     [
+      715.8,
+      198.3
+     ],
+     [
+      769.2,
+      216.3
+     ],
+     [
+      484.8,
+      243.1
+     ]
+    ]
+   }
+  }
+ },
+ "neuramis-volume": {
+  "produk": "Neuramis Volume",
+  "dim": [
+   0.411,
+   1,
+   0.138
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/neuramis-volume/neuramis-volume-1.webp",
+    "quad": [
+     [
+      477.9,
+      231.6
+     ],
+     [
+      762.8,
+      204.8
+     ],
+     [
+      754.1,
+      977.0
+     ],
+     [
+      485.9,
+      1023.6
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/neuramis-volume/neuramis-volume-1.webp",
+    "quad": [
+     [
+      423.4,
+      220.1
+     ],
+     [
+      478.0,
+      233.3
+     ],
+     [
+      486.4,
+      1020.9
+     ],
+     [
+      423.9,
+      995.5
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/neuramis-volume/neuramis-volume-1.webp",
+    "quad": [
+     [
+      419.2,
+      219.1
+     ],
+     [
+      710.8,
+      192.6
+     ],
+     [
+      756.6,
+      205.4
+     ],
+     [
+      473.0,
+      232.1
+     ]
+    ],
+    "samakan_tengah": "depan"
+   }
+  }
+ },
+ "power-coltra": {
+  "produk": "Power Coltra",
+  "dim": [
+   0.452,
+   1,
+   0.43
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/power-coltra/power-coltra-1.webp",
+    "quad": [
+     [
+      688.7,
+      548.0
+     ],
+     [
+      896.9,
+      519.8
+     ],
+     [
+      890.5,
+      1025.7
+     ],
+     [
+      694.9,
+      1059.4
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/power-coltra/power-coltra-1.webp",
+    "quad": [
+     [
+      581.7,
+      495.3
+     ],
+     [
+      688.7,
+      545.5
+     ],
+     [
+      694.9,
+      1056.1
+     ],
+     [
+      577.3,
+      997.8
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/power-coltra/power-coltra-1.webp",
+    "quad": [
+     [
+      587.4,
+      498.0
+     ],
+     [
+      795.3,
+      470.1
+     ],
+     [
+      896.7,
+      519.8
+     ],
+     [
+      692.9,
+      547.5
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "kanan": [
+    50,
+    52,
+    59
+   ],
+   "belakang": [
+    50,
+    52,
+    59
+   ]
+  }
+ },
+ "re-n-tox-200": {
+  "produk": "Re N Tox",
+  "dim": [
+   0.666,
+   1,
+   0.56
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-11.webp",
+    "quad": [
+     [
+      624.5,
+      565
+     ],
+     [
+      994.7,
+      508.2
+     ],
+     [
+      986.8,
+      1095.0
+     ],
+     [
+      626.5,
+      1141
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-11.webp",
+    "quad": [
+     [
+      487,
+      482
+     ],
+     [
+      617,
+      567
+     ],
+     [
+      617.3,
+      1135
+     ],
+     [
+      486.5,
+      1041
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-10.webp",
+    "quad": [
+     [
+      412.5,
+      670.8333333333334
+     ],
+     [
+      760.0,
+      745.0
+     ],
+     [
+      758.3333333333334,
+      1075.0
+     ],
+     [
+      420.0,
+      998.3333333333334
+     ]
+    ],
+    "tutup": [
+     [
+      0.13,
+      0.5,
+      0.84,
+      0.9
+     ]
+    ]
+   },
+   "belakang": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-10.webp",
+    "quad": [
+     [
+      763.3,
+      745.0
+     ],
+     [
+      417.0,
+      670.1
+     ],
+     [
+      768.9,
+      535.0
+     ],
+     [
+      1112.6,
+      601.0
+     ]
+    ],
+    "samakan": "depan"
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-12.webp",
+    "quad": [
+     [
+      586.0,
+      502.0
+     ],
+     [
+      914.7,
+      502.3
+     ],
+     [
+      914.2,
+      1086.7
+     ],
+     [
+      587.5,
+      1085.3
+     ]
+    ]
+   }
+  }
+ },
+ "rejuran-hb-plus": {
+  "produk": "Rejuran HB+",
+  "dim": [
+   2.853,
+   1,
+   0.354
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/rejuran-hb-plus/rejuran-hb-plus-1.webp",
+    "quad": [
+     [
+      266.3,
+      588.0
+     ],
+     [
+      1181.7,
+      674.3
+     ],
+     [
+      1177.9,
+      1033.8
+     ],
+     [
+      275.0,
+      924.2
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/rejuran-hb-plus/rejuran-hb-plus-1.webp",
+    "quad": [
+     [
+      1187,
+      681
+     ],
+     [
+      1235,
+      666
+     ],
+     [
+      1230.8,
+      1005.0
+     ],
+     [
+      1180.9,
+      1033.7
+     ]
+    ],
+    "samakan_tengah": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/rejuran-hb-plus/rejuran-hb-plus-1.webp",
+    "quad": [
+     [
+      327.4,
+      562.2
+     ],
+     [
+      1236.3,
+      645.1
+     ],
+     [
+      1177.7,
+      673.8
+     ],
+     [
+      267.3,
+      588.0
+     ]
+    ],
+    "samakan_tengah": "depan"
+   }
+  }
+ },
+ "rejuran-healer": {
+  "produk": "Rejuran Healer",
+  "dim": [
+   2.65,
+   1,
+   0.637
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/rejuran-healer/rejuran-healer-1.webp",
+    "quad": [
+     [
+      180.6,
+      560.6
+     ],
+     [
+      1232.1,
+      645.4
+     ],
+     [
+      1220.9,
+      1066.2
+     ],
+     [
+      184.4,
+      955.9
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/rejuran-healer/rejuran-healer-1.webp",
+    "quad": [
+     [
+      1233,
+      648
+     ],
+     [
+      1314,
+      612
+     ],
+     [
+      1306.6,
+      1007.9
+     ],
+     [
+      1220.9,
+      1065.5
+     ]
+    ],
+    "samakan_tengah": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/rejuran-healer/rejuran-healer-1.webp",
+    "quad": [
+     [
+      293.5,
+      509.5
+     ],
+     [
+      1314.8,
+      586.4
+     ],
+     [
+      1232.2,
+      641.4
+     ],
+     [
+      174.4,
+      560.1
+     ]
+    ],
+    "samakan_tengah": "depan"
+   }
+  }
+ },
+ "rejuran-i": {
+  "produk": "Rejuran i",
+  "dim": [
+   2.784,
+   1,
+   0.393
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/rejuran-i/rejuran-i-1.webp",
+    "quad": [
+     [
+      236.5,
+      591.5
+     ],
+     [
+      1184.0,
+      652.6
+     ],
+     [
+      1187.3,
+      1007.0
+     ],
+     [
+      244.7,
+      926.6
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/rejuran-i/rejuran-i-1.webp",
+    "quad": [
+     [
+      1182.8,
+      649.9
+     ],
+     [
+      1225.4,
+      621.3
+     ],
+     [
+      1220.9,
+      974.7
+     ],
+     [
+      1188.0,
+      1005.4
+     ]
+    ],
+    "tepi": [
+     0.02,
+     0.055,
+     0.02,
+     0.02
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/rejuran-i/rejuran-i-1.webp",
+    "quad": [
+     [
+      285.1,
+      561.9
+     ],
+     [
+      1225.1,
+      621.5
+     ],
+     [
+      1180.3,
+      651.6
+     ],
+     [
+      234.7,
+      588.1
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "kiri": [
+    227,
+    233,
+    233
+   ],
+   "belakang": [
+    227,
+    233,
+    233
+   ]
+  }
+ },
+ "rejuran-s": {
+  "produk": "Rejuran S",
+  "dim": [
+   2.797,
+   1,
+   0.359
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/rejuran-s/rejuran-s-4.webp",
+    "quad": [
+     [
+      250.9,
+      596.1
+     ],
+     [
+      1202.4,
+      665.4
+     ],
+     [
+      1198.6,
+      1023.4
+     ],
+     [
+      258.1,
+      934.3
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/rejuran-s/rejuran-s-4.webp",
+    "quad": [
+     [
+      1202.6,
+      663.0
+     ],
+     [
+      1238.8,
+      631.6
+     ],
+     [
+      1235.7,
+      992.8
+     ],
+     [
+      1198.4,
+      1022.0
+     ]
+    ],
+    "tepi": [
+     0.02,
+     0.055,
+     0.02,
+     0.02
+    ],
+    "samakan_tengah": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/rejuran-s/rejuran-s-4.webp",
+    "quad": [
+     [
+      303.7,
+      568.7
+     ],
+     [
+      1236.5,
+      633.6
+     ],
+     [
+      1200.9,
+      664.5
+     ],
+     [
+      251.6,
+      596.4
+     ]
+    ],
+    "samakan_tengah": "depan"
+   }
+  },
+  "polos": {
+   "kiri": [
+    38,
+    88,
+    156
+   ],
+   "belakang": [
+    38,
+    88,
+    156
+   ]
+  }
+ },
+ "super-v-line": {
+  "produk": "Super V Line",
+  "dim": [
+   0.473,
+   1,
+   0.175
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/super-v-line/super-v-line-1.webp",
+    "quad": [
+     [
+      609.1,
+      416.1
+     ],
+     [
+      915.0,
+      382.0
+     ],
+     [
+      903.4,
+      1128.1
+     ],
+     [
+      617.6,
+      1180.8
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/super-v-line/super-v-line-1.webp",
+    "quad": [
+     [
+      532.5,
+      398.4
+     ],
+     [
+      609.1,
+      417.8
+     ],
+     [
+      617.6,
+      1183.2
+     ],
+     [
+      534.4,
+      1152.4
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/super-v-line/super-v-line-1.webp",
+    "quad": [
+     [
+      541.1,
+      400.6
+     ],
+     [
+      855.0,
+      364.4
+     ],
+     [
+      910.7,
+      382.5
+     ],
+     [
+      604.4,
+      416.6
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "kanan": [
+    34,
+    34,
+    36
+   ],
+   "belakang": [
+    34,
+    34,
+    36
+   ]
+  }
+ },
+ "yellow-shot": {
+  "produk": "Yellow Shot",
+  "dim": [
+   0.558,
+   1,
+   0.312
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/yellow-shot/yellow-shot-4.webp",
+    "quad": [
+     [
+      174.2,
+      117.9
+     ],
+     [
+      335.0,
+      106.1
+     ],
+     [
+      334.5,
+      401.2
+     ],
+     [
+      176.8,
+      419.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/yellow-shot/yellow-shot-4.webp",
+    "quad": [
+     [
+      146.4,
+      100.2
+     ],
+     [
+      174.3,
+      118.0
+     ],
+     [
+      176.9,
+      418.1
+     ],
+     [
+      146.4,
+      391.3
+     ]
+    ],
+    "samakan_tengah": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/yellow-shot/yellow-shot-4.webp",
+    "quad": [
+     [
+      147.9,
+      101.1
+     ],
+     [
+      307.0,
+      91.1
+     ],
+     [
+      337.6,
+      109.4
+     ],
+     [
+      179.6,
+      121.4
+     ]
+    ]
+   }
+  },
+  "kecil": true
+ },
+ "kiara-reju": {
+  "produk": "Kiara Reju",
+  "dim": [
+   0.394,
+   1,
+   0.299
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/kiara-reju/kiara-reju-1.webp",
+    "quad": [
+     [
+      656.3,
+      347.4
+     ],
+     [
+      974.8,
+      329.1
+     ],
+     [
+      967.7,
+      1253.7
+     ],
+     [
+      656.5,
+      1292.5
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/kiara-reju/kiara-reju-1.webp",
+    "quad": [
+     [
+      509.3,
+      312.4
+     ],
+     [
+      656.3,
+      345.7
+     ],
+     [
+      656.5,
+      1290.8
+     ],
+     [
+      512.5,
+      1224.8
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/kiara-reju/kiara-reju-1.webp",
+    "quad": [
+     [
+      520.1,
+      314.9
+     ],
+     [
+      908.8,
+      295.1
+     ],
+     [
+      970.8,
+      329.1
+     ],
+     [
+      661.5,
+      346.8
+     ]
+    ],
+    "tutup": [
+     [
+      0,
+      0,
+      0.17,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "dermalax-oren": {
+  "produk": "Dermalax (oren)",
+  "dim": [
+   0.367,
+   1,
+   0.143
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/dermalax-oren/dermalax-oren-1.webp",
+    "quad": [
+     [
+      625.3,
+      367.0
+     ],
+     [
+      921.8,
+      342.1
+     ],
+     [
+      914.0,
+      1217.6
+     ],
+     [
+      625.3,
+      1259.9
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/dermalax-oren/dermalax-oren-1.webp",
+    "quad": [
+     [
+      561.9,
+      346.9
+     ],
+     [
+      625.6,
+      366.3
+     ],
+     [
+      625.1,
+      1257.9
+     ],
+     [
+      562.2,
+      1224.6
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/dermalax-oren/dermalax-oren-1.webp",
+    "quad": [
+     [
+      561.5,
+      346.8
+     ],
+     [
+      871.5,
+      319.8
+     ],
+     [
+      933.0,
+      341.4
+     ],
+     [
+      626.7,
+      366.6
+     ]
+    ],
+    "tutup": [
+     [
+      0,
+      0,
+      0.05,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "dermalax-ungu": {
+  "produk": "Dermalax (ungu)",
+  "dim": [
+   0.373,
+   1,
+   0.233
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/dermalax-ungu/dermalax-ungu-1.webp",
+    "quad": [
+     [
+      660.5,
+      370.9
+     ],
+     [
+      930.5,
+      343.9
+     ],
+     [
+      929.8,
+      1226.7
+     ],
+     [
+      660.5,
+      1269.7
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/dermalax-ungu/dermalax-ungu-1.webp",
+    "quad": [
+     [
+      529.3,
+      337.5
+     ],
+     [
+      660.5,
+      364.5
+     ],
+     [
+      660.5,
+      1264.4
+     ],
+     [
+      530.3,
+      1220.9
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/dermalax-ungu/dermalax-ungu-1.webp",
+    "quad": [
+     [
+      532.8,
+      341.8
+     ],
+     [
+      848.0,
+      314.0
+     ],
+     [
+      944.3,
+      342.5
+     ],
+     [
+      661.5,
+      369.3
+     ]
+    ],
+    "tutup": [
+     [
+      0,
+      0,
+      0.11,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "gouri": {
+  "produk": "Gouri",
+  "dim": [
+   0.358,
+   1,
+   0.145
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/gouri/gouri-1.webp",
+    "quad": [
+     [
+      506.8,
+      273.1
+     ],
+     [
+      727.1,
+      253.0
+     ],
+     [
+      725.0,
+      970.8
+     ],
+     [
+      506.5,
+      1006.5
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/gouri/gouri-1.webp",
+    "quad": [
+     [
+      443.1,
+      254.4
+     ],
+     [
+      506.5,
+      271.1
+     ],
+     [
+      506.2,
+      1005.2
+     ],
+     [
+      447.1,
+      981.9
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/gouri/gouri-1.webp",
+    "quad": [
+     [
+      442.6,
+      254.3
+     ],
+     [
+      678.5,
+      235.8
+     ],
+     [
+      738.1,
+      252.5
+     ],
+     [
+      512.0,
+      272.6
+     ]
+    ]
+   }
+  }
+ },
+ "linetox": {
+  "produk": "Linetox",
+  "dim": [
+   0.686,
+   1,
+   0.503
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/linetox/linetox-2.webp",
+    "quad": [
+     [
+      466.5,
+      446.7
+     ],
+     [
+      765.4,
+      424.6
+     ],
+     [
+      761.3,
+      867.5
+     ],
+     [
+      466.3,
+      907.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/linetox/linetox-2.webp",
+    "quad": [
+     [
+      379.0,
+      398.7
+     ],
+     [
+      466.5,
+      448.5
+     ],
+     [
+      466.3,
+      905.0
+     ],
+     [
+      379.8,
+      845.7
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/linetox/linetox-2.webp",
+    "quad": [
+     [
+      390,
+      392.6
+     ],
+     [
+      677,
+      355.9
+     ],
+     [
+      749.2,
+      410
+     ],
+     [
+      496.8,
+      443.2
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/linetox/linetox-6.jpeg",
+    "quad": [
+     [
+      364.7,
+      173.7
+     ],
+     [
+      414.7,
+      159.7
+     ],
+     [
+      414.2,
+      417.9
+     ],
+     [
+      365.2,
+      431.4
+     ]
+    ]
+   }
+  }
+ },
+ "guthione": {
+  "produk": "Guthione",
+  "dim": [
+   1.814,
+   1,
+   0.644
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-7.webp",
+    "quad": [
+     [
+      307.6,
+      441.0
+     ],
+     [
+      711.7,
+      410.5
+     ],
+     [
+      708.4,
+      638.3
+     ],
+     [
+      309.0,
+      670.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-7.webp",
+    "quad": [
+     [
+      253.3,
+      403.3
+     ],
+     [
+      307.6,
+      441.0
+     ],
+     [
+      309.0,
+      670.0
+     ],
+     [
+      256.0,
+      640.0
+     ]
+    ],
+    "tepi": [
+     0.004,
+     0.004,
+     0.06,
+     0.004
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-7.webp",
+    "quad": [
+     [
+      253.3,
+      403.3
+     ],
+     [
+      672.8,
+      384.7
+     ],
+     [
+      711.7,
+      410.5
+     ],
+     [
+      307.6,
+      441.0
+     ]
+    ],
+    "tutup": [
+     [
+      0.005,
+      0.01,
+      0.315,
+      0.3
+     ]
+    ]
+   }
+  },
+  "kecil": true
+ },
+ "vitamin-c": {
+  "produk": "Vitamin C Injection (Daehan Nupharm)",
+  "dim": [
+   2.258,
+   1,
+   0.858
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-10.webp",
+    "quad": [
+     [
+      221,
+      383.4
+     ],
+     [
+      637.7,
+      346.6
+     ],
+     [
+      635.0,
+      539.7
+     ],
+     [
+      221.8,
+      580
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-10.webp",
+    "quad": [
+     [
+      155,
+      351
+     ],
+     [
+      210,
+      381
+     ],
+     [
+      208,
+      573
+     ],
+     [
+      158,
+      541
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-10.webp",
+    "quad": [
+     [
+      153.9,
+      349.4
+     ],
+     [
+      582.7,
+      308.8
+     ],
+     [
+      630.2,
+      347.7
+     ],
+     [
+      218.4,
+      381.7
+     ]
+    ]
+   }
+  },
+  "kecil": true
+ },
+ "cindella": {
+  "produk": "Cindela Set",
+  "dim": [
+   2.304,
+   1,
+   0.246
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-4.webp",
+    "quad": [
+     [
+      204.7,
+      413.8
+     ],
+     [
+      790.0,
+      359.6
+     ],
+     [
+      786.0,
+      625.0
+     ],
+     [
+      210.1,
+      691.0
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/cindela-set/cindela-set-4.webp",
+    "quad": [
+     [
+      183.6,
+      405.8
+     ],
+     [
+      205.0,
+      414.4
+     ],
+     [
+      210.0,
+      689.3
+     ],
+     [
+      187.2,
+      668.4
+     ]
+    ],
+    "tepi": 0.004,
+    "tutup": [
+     [
+      0.58,
+      0,
+      1,
+      0.85,
+      "L"
+     ],
+     [
+      0.42,
+      0.85,
+      1,
+      1,
+      "A"
+     ]
+    ]
+   }
+  },
+  "kecil": true
+ },
+ "onetox": {
+  "produk": "OneTox",
+  "dim": [
+   0.681,
+   1,
+   0.5
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/onetox/onetox-3.jpeg",
+    "quad": [
+     [
+      309.5,
+      206.6
+     ],
+     [
+      542.5,
+      215.4
+     ],
+     [
+      547.5,
+      558.9
+     ],
+     [
+      317.1,
+      548.4
+     ]
+    ]
+   }
+  },
+  "polos": {
+   "atas": [
+    232,
+    234,
+    238
+   ],
+   "kiri": [
+    226,
+    228,
+    234
+   ],
+   "kanan": [
+    226,
+    228,
+    234
+   ],
+   "belakang": [
+    226,
+    228,
+    234
+   ]
+  },
+  "kecil": true,
+  "kira": [
+   "tebal"
+  ]
+ },
+ "lipstar": {
+  "produk": "Lipstar",
+  "dim": [
+   0.364,
+   1,
+   0.122
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/lipstar/lipstar-8.webp",
+    "quad": [
+     [
+      640.0,
+      376.5
+     ],
+     [
+      920.1,
+      352.7
+     ],
+     [
+      917.0,
+      1196.1
+     ],
+     [
+      641.9,
+      1232.2
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/lipstar/lipstar-8.webp",
+    "quad": [
+     [
+      592.3,
+      361.5
+     ],
+     [
+      640.5,
+      375.1
+     ],
+     [
+      641.4,
+      1230.6
+     ],
+     [
+      593.0,
+      1206.1
+     ]
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/lipstar/lipstar-8.webp",
+    "quad": [
+     [
+      597.8,
+      363.0
+     ],
+     [
+      876.4,
+      336.6
+     ],
+     [
+      931.5,
+      351.7
+     ],
+     [
+      644.0,
+      376.1
+     ]
+    ]
+   }
+  }
+ },
+ "yellow-shot-5": {
+  "produk": "Yellow Shot",
+  "dim": [
+   1.728,
+   1,
+   0.584
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/yellow-shot/yellow-shot-3.jpeg",
+    "quad": [
+     [
+      44.6,
+      139.0
+     ],
+     [
+      367.3,
+      100.4
+     ],
+     [
+      362.4,
+      326.8
+     ],
+     [
+      37.2,
+      346.4
+     ]
+    ]
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/yellow-shot/yellow-shot-3.jpeg",
+    "quad": [
+     [
+      367.4,
+      96.6
+     ],
+     [
+      429.2,
+      124.6
+     ],
+     [
+      426.3,
+      344.4
+     ],
+     [
+      362.4,
+      323.5
+     ]
+    ]
+   }
+  },
+  "kecil": true,
+  "polos": {
+   "kiri": [
+    238,
+    200,
+    28
+   ],
+   "belakang": [
+    238,
+    200,
+    28
+   ],
+   "atas": [
+    238,
+    200,
+    28
+   ],
+   "bawah": [
+    238,
+    200,
+    28
+   ]
+  }
+ },
+ "re-n-tox-100": {
+  "dim": [
+   0.666,
+   1,
+   0.56
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-9.webp",
+    "quad": [
+     [
+      632.5,
+      550
+     ],
+     [
+      1007.5,
+      502.5
+     ],
+     [
+      1004,
+      1095
+     ],
+     [
+      631,
+      1155
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-9.webp",
+    "quad": [
+     [
+      481.5,
+      474
+     ],
+     [
+      625.5,
+      559
+     ],
+     [
+      627.5,
+      1149
+     ],
+     [
+      478.5,
+      1058.5
+     ]
+    ],
+    "tepi": 0.012
+   },
+   "kanan": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-6.webp",
+    "quad": [
+     [
+      588,
+      491
+     ],
+     [
+      916,
+      488
+     ],
+     [
+      916.5,
+      1078
+     ],
+     [
+      588,
+      1079
+     ]
+    ]
+   },
+   "belakang": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-5.webp",
+    "quad": [
+     [
+      747,
+      757
+     ],
+     [
+      391.5,
+      671
+     ],
+     [
+      767.5,
+      506.5
+     ],
+     [
+      1112,
+      595.5
+     ]
+    ],
+    "samakan": "depan"
+   },
+   "atas": {
+    "foto": "aset/produk/asli/re-n-tox/re-n-tox-5.webp",
+    "quad": [
+     [
+      391,
+      671.5
+     ],
+     [
+      741,
+      763
+     ],
+     [
+      738,
+      1088
+     ],
+     [
+      391.5,
+      992
+     ]
+    ],
+    "tutup": [
+     [
+      0.13,
+      0.5,
+      0.84,
+      0.9
+     ]
+    ]
+   }
+  },
+  "produk": "Re N Tox"
+ },
+ "hyaron": {
+  "produk": "Hyaron",
+  "dim": [
+   1.72,
+   1,
+   0.161
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/hyaron/hyaron-1.webp",
+    "quad": [
+     [
+      204.5,
+      384.5
+     ],
+     [
+      1027.4,
+      359.5
+     ],
+     [
+      1032.8,
+      850.8
+     ],
+     [
+      213.4,
+      895.6
+     ]
+    ]
+   },
+   "bawah": {
+    "foto": "aset/produk/asli/hyaron/hyaron-2.webp",
+    "quad": [
+     [
+      382.1,
+      619.2
+     ],
+     [
+      1083.2,
+      383.3
+     ],
+     [
+      1078.7,
+      439.9
+     ],
+     [
+      383.0,
+      685.6
+     ]
+    ],
+    "tutup": [
+     [
+      0.745,
+      0.2,
+      0.965,
+      0.8
+     ]
+    ],
+    "tepi": [
+     0.004,
+     0.1,
+     0.004,
+     0.03
+    ]
+   }
+  }
+ },
+ "kabelline": {
+  "produk": "Kabelline",
+  "dim": [
+   2.068,
+   1,
+   0.26
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/kabelline/kabelline-1.webp",
+    "quad": [
+     [
+      292.0,
+      502.5
+     ],
+     [
+      922.0,
+      459.3
+     ],
+     [
+      921.6,
+      783.0
+     ],
+     [
+      296.7,
+      841.4
+     ]
+    ]
+   },
+   "kiri": {
+    "foto": "aset/produk/asli/kabelline/kabelline-1.webp",
+    "quad": [
+     [
+      255.3,
+      484.7
+     ],
+     [
+      291.7,
+      501.7
+     ],
+     [
+      296.9,
+      835.3
+     ],
+     [
+      259.7,
+      818.4
+     ]
+    ],
+    "tutup": [
+     [
+      0.2,
+      0.03,
+      0.85,
+      0.97
+     ]
+    ],
+    "tepi": [
+     0.004,
+     0.004,
+     0.08,
+     0.004
+    ]
+   },
+   "atas": {
+    "foto": "aset/produk/asli/kabelline/kabelline-1.webp",
+    "quad": [
+     [
+      259.3,
+      486.6
+     ],
+     [
+      883.4,
+      444.4
+     ],
+     [
+      928.6,
+      459.1
+     ],
+     [
+      292.9,
+      502.2
+     ]
+    ]
+   }
+  }
+ },
+ "lipovela": {
+  "produk": "Lipovela",
+  "dim": [
+   2.1,
+   1,
+   0.74
+  ],
+  "muka": {
+   "depan": {
+    "foto": "aset/produk/asli/lipovela/lipovela-2.jpeg",
+    "quad": [
+     [
+      107.5,
+      363
+     ],
+     [
+      756.5,
+      363
+     ],
+     [
+      756.5,
+      672
+     ],
+     [
+      107.5,
+      672
+     ]
+    ],
+    "tepi": 0.008
+   },
+   "atas": {
+    "foto": "aset/produk/asli/lipovela/lipovela-1.jpg",
+    "quad": [
+     [
+      355,
+      142
+     ],
+     [
+      1082,
+      461
+     ],
+     [
+      1037,
+      552
+     ],
+     [
+      258,
+      195
+     ]
+    ],
+    "tutup": [
+     [
+      0.9,
+      0,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  "kira": [
+   "tebal"
+  ]
+ }
+}

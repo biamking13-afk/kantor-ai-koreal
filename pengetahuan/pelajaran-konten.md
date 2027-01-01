@@ -123,3 +123,9 @@ Menggantikan angka Ads Manager di atas sebagai patokan terbaru.
 ## 1 Jan 2027: one pager untuk sales, kontak dan edukasi
 - Kata pemilik: "hanya whatsap saja instagram dan tokopedia gasusah, terus ada edukasinya", "jangan ada tag shopee dan tokped koreal dulu", "coba buat design buat 2 produk".
 - Tindakan: kontak di one pager hanya WhatsApp. Isinya dua produk besar di rak, lalu edukasi kandungan yang bisa dibandingkan baris per baris. Contoh: `hasil/2027-01-01-one-pager-dua-produk/susun.mjs`, menunggu tanggapan pemilik.
+
+## 1 Jan 2027: reel 7 Januari, botox dan rebahan
+- Kata pemilik: "woi lama bgt". Sebabnya: render menunggu klip Flow dari pemilik. Tindakan: bila klip belum datang, render dulu dengan wajah yang ada, lalu ganti wajahnya setelah klip masuk.
+- Adegan `akhir` yang diberi `ucap` membuat nama Koreal bertumpuk dengan teks terakhir. Tindakan: kalimat terakhir ditaruh di adegan sebelumnya, `akhir` tanpa `ucap`.
+- Klip `korea-1` bagian `utuh` hanya bersih sekitar satu detik pertama; sesudahnya ada efek kaca dan otot. Jangan dipakai dengan `"potong": [0, 3]`.
+- Adegan `serat` tidak dipakai di cerita botox: kolagen yang tumbuh bisa terbaca sebagai klaim hasil.

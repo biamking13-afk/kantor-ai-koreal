@@ -5,12 +5,12 @@
 //   node alat/plan.mjs --pasang           HANYA setelah pemilik bilang "ya": plan.md dan kalender dashboard ikut diperbarui
 import { readFileSync, writeFileSync, mkdtempSync, mkdirSync, rmSync, existsSync, realpathSync } from 'node:fs'; import { spawn } from 'node:child_process'; import { once } from 'node:events'; import { tmpdir } from 'node:os'; import { join, dirname, resolve } from 'node:path'; import { fileURLToPath, pathToFileURL } from 'node:url'
 import { periksa, periksaUmum } from './klaim.mjs'; import { baca, hitung, bagi } from './pilar.mjs'; import { CHROME } from './maskot/gerak.mjs'
-import { hurufCss } from './tata-letak.mjs'
+import { hurufCss } from './tata-letak.mjs'; import { cekNaskah, isiNaskah } from './utuh.mjs'
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..'), BERKAS_LOGO = join(AKAR, 'aset/logo/koreal.png'), LOGO = existsSync(BERKAS_LOGO) ? `<img src="data:image/png;base64,${readFileSync(BERKAS_LOGO).toString('base64')}" alt="koreal">` : 'koreal', IG = join(AKAR, 'pengetahuan/instagram'), isiJson = f => JSON.parse(readFileSync(f, 'utf8'))
 export const muat = (f = join(IG, 'plan.json')) => ({ plan: isiJson(f), pilar: isiJson(join(IG, 'pilar.json')), hook: isiJson(join(IG, 'hook.json')), data: baca(readFileSync(join(IG, 'data-konten.tsv'), 'utf8')) })
 const JENIS = { reel: 'Reel', carousel: 'Carousel', story: 'Story', gambar: 'Gambar' }, MASKOT = { dokter: 'Dokter Koreal', tetesan: 'Maskot tetesan', keduanya: 'Kedua maskot', tanpa: 'Tanpa maskot' }
 const STATUS = { tayang: ['Tayang', 'biru'], terjadwal: ['Terjadwal', 'biru'], siap: ['Siap dicek', 'biru'], cek: ['Cek dokter', 'merah'], bahan: ['Tunggu bahan', 'merah'], draf: ['Draf', ''], rencana: ['Rencana', ''] }, JADI = ['siap', 'terjadwal', 'tayang']
-const GAYA = { manusia: 'Manusia AI', animasi: 'Animasi' }, SUMBER = { instagram: 'Ide dari Instagram Koreal', tren: 'Ide dari tren', claude: 'Ide dari Claude' } // tidak wajib
+const GAYA = { utuh: 'Reel Utuh', manusia: 'Manusia AI', animasi: 'Animasi' }, SUMBER = { instagram: 'Ide dari Instagram Koreal', tren: 'Ide dari tren', claude: 'Ide dari Claude' } // tidak wajib
 const HARI = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'], BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
 const tgl = s => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s ?? ''), d = m && new Date(Date.UTC(+m[1], m[2] - 1, +m[3])); if (!d || d.toISOString().slice(0, 10) !== s) throw Error(`tanggal "${s}" salah, tulis seperti 2027-01-04`); return { hari: HARI[d.getUTCDay()], n: d.getUTCDate(), bulan: BULAN[d.getUTCMonth()], th: d.getUTCFullYear(), minggu: d.getUTCDay() === 0 } }
 const pendek = s => { const t = tgl(s); return `${t.n} ${t.bulan.slice(0, 3)}` }, rp = n => 'Rp' + String(n).replace(/\B(?=(\d{3})+$)/g, '.')
@@ -22,12 +22,12 @@ export function cekRencana({ plan, pilar, hook, data }) {
     const s = p => salah.push(`${k.tanggal} "${k.judul ?? ''}": ${p}`); try { tgl(k.tanggal) } catch (e) { salah.push(e.message); continue }
     if (k.tanggal < lalu) s('urutan tanggalnya terbalik'); lalu = k.tanggal; const kunci = k.tanggal + (k.jenis === 'story'); if (ada.has(kunci)) s('ada dua konten sejenis di tanggal ini'); ada.add(kunci)
     if (!JENIS[k.jenis]) s(`jenis "${k.jenis}" tidak ada (${Object.keys(JENIS)})`); if (!STATUS[k.status]) s(`status "${k.status}" tidak ada (${Object.keys(STATUS)})`); if (!P.has(k.pilar)) s(`pilar "${k.pilar}" tidak ada`); if (!H.has(k.hook)) s(`pola hook "${k.hook}" tidak ada`); if (!MASKOT[k.maskot]) s(`maskot "${k.maskot}" tidak ada`); if (!['umum', 'klinik'].includes(k.sasaran)) s('sasaran harus umum atau klinik')
-    if (k.gaya && !GAYA[k.gaya]) s(`gaya "${k.gaya}" tidak ada (${Object.keys(GAYA)})`); if (k.sumber && !SUMBER[k.sumber]) s(`sumber "${k.sumber}" tidak ada (${Object.keys(SUMBER)})`); if (k.gaya === 'manusia' && k.maskot !== 'tanpa') s('gaya manusia tidak memakai maskot')
+    if (k.gaya && !GAYA[k.gaya]) s(`gaya "${k.gaya}" tidak ada (${Object.keys(GAYA)})`); if (k.sumber && !SUMBER[k.sumber]) s(`sumber "${k.sumber}" tidak ada (${Object.keys(SUMBER)})`); if (k.gaya === 'manusia' && k.maskot !== 'tanpa') s('gaya manusia tidak memakai maskot'); const nk = cekNaskah(k); nk.salah.forEach(s); ingat.push(...nk.ingat.map(x => `${k.tanggal}: ${x}`))
     if (!k.judul || k.judul.length < 10 || k.judul.length > 62) s('judul harus 10 sampai 62 huruf'); if (!k.cta || k.cta.length > 24) s('cta harus terisi, paling banyak 24 huruf'); if (!k.isi) s('isi kosong')
     if (k.jenis !== 'story') { if (!k.deskripsi) s('deskripsi kosong'); if (!(k.tagar?.length >= 1 && k.tagar.length <= 5) || k.tagar.some(t => !/^[a-z0-9]+$/.test(t))) s('hashtag 1 sampai 5, huruf kecil tanpa spasi') }
     // yang dibaca umum diperiksa seketat iklan; kata "botox" biasa boleh untuk edukasi, tanpa merek dan tanpa jualan
-    const T = [k.judul, k.isi, k.deskripsi, k.cta, (k.tagar ?? []).join(' ')].join('\n'), c = k.sasaran === 'umum' ? periksaUmum(T) : periksa(T, { iklan: false }); if (!c.lolos) s('klaim: ' + c.tolak.join('; ')); if (c.peringatan.length) ingat.push(`${k.tanggal}: ${c.peringatan.join('; ')}`)
-    if (/(^|[^a-z])(lu|elu|gue|gw)([^a-z]|$)/i.test([k.judul, k.isi, k.deskripsi, k.cta].join(' '))) s('sapaannya "Anda", bukan "lu" atau "gue"'); if (k.status === 'siap' && !(k.berkas && existsSync(join(AKAR, k.berkas)))) s('status siap, tetapi berkasnya tidak ada')
+    const T = [k.judul, k.isi, k.deskripsi, k.cta, (k.tagar ?? []).join(' '), ...isiNaskah(k)].join('\n'), c = k.sasaran === 'umum' ? periksaUmum(T) : periksa(T, { iklan: false }); if (!c.lolos) s('klaim: ' + c.tolak.join('; ')); if (c.peringatan.length) ingat.push(`${k.tanggal}: ${c.peringatan.join('; ')}`)
+    if (/(^|[^a-z])(lu|elu|gue|gw)([^a-z]|$)/i.test([k.judul, k.isi, k.deskripsi, k.cta, ...isiNaskah(k)].join(' '))) s('sapaannya "Anda", bukan "lu" atau "gue"'); if (k.status === 'siap' && !(k.berkas && existsSync(join(AKAR, k.berkas)))) s('status siap, tetapi berkasnya tidak ada')
   }
   feed.forEach((k, i) => { if (i && feed[i - 1].pilar === k.pilar) salah.push(`${k.tanggal}: pilar ${k.pilar} berurutan dengan konten feed sebelumnya`) })
   const h = hitung(data, pilar), n = id => feed.filter(k => k.pilar === id).length; for (const b of bagi(h.hasil, feed.length)) if (Math.abs(n(b.id) - b.slot) > 1) ingat.push(`${b.nama}: ${n(b.id)} konten, saran dari data ${b.slot}`)
@@ -67,10 +67,19 @@ export function kalender({ plan, pilar }) {
   const kolom = [W.slice(0, potongan), W.slice(potongan)].filter(x => x.length); let i = 0
   return { lebar: dua ? 1600 : 1080, isi: `<section class="kal"><header><h1>Kalender ${B.bulan} ${B.th}</h1><p>${rentang(a, z)} · ${n} konten${plan.disetujui ? '' : ' · draf'}</p></header><main style="grid-template-columns:repeat(${kolom.length},1fr)">${kolom.map(x => `<div>${x.map(G => minggu(G, i++)).join('')}</div>`).join('')}</main><footer><span class="logo">${LOGO}</span><span>@koreal02</span></footer></section>` }
 }
-const rinci = (k, nama, bagian) => { const t = tgl(k.tanggal), R = [['Isi', k.isi, 1], ['Perlu disiapkan', k.bahan, 1, 'merah'], ['Deskripsi', k.deskripsi, 2], ['Hashtag', k.tagar?.map(x => '#' + x).join(' '), 2]].filter(r => r[1] && (!bagian || r[2] === bagian))
-  return { kecil: 1, judul: k.judul, sub: `${t.hari}, ${t.n} ${t.bulan}${bagian ? ` · halaman ${bagian} dari 2` : ''}`, isi: `<p class="meta">${JENIS[k.jenis]} · ${nama[k.pilar]} · ${k.gaya === 'manusia' ? GAYA.manusia : MASKOT[k.maskot]} · ${STATUS[k.status][0]}${k.sumber ? '<br>' + SUMBER[k.sumber] : ''}</p>${R.map(([l, x, , w]) => `<div class="bagian"><h3 class="${w ?? ''}">${l}</h3><p>${baris(x)}</p></div>`).join('')}` } }
+// Naskah tiap konten (diminta pemilik 1 Jan 2027): reel per detik, carousel per halaman, story per layar. Menggantikan "isi" lama di halaman detail
+const potongan = (waktu, kepala, L) => `<div class="babak"><b>${e(waktu)}</b><div><p class="ucap">${e(kepala)}</p>${L.filter(x => x[1]).map(([l, x]) => `<p>${l ? `<em>${l}</em> ` : ''}${e(x)}</p>`).join('')}</div></div>`
+const kotakNaskah = k => { const n = k.naskah; if (n.babak) return n.babak.map(b => potongan(b.detik.map(x => Math.round(x)).join('–'), b.suara, [['Terlihat', b.terlihat], ['Gerak', b.gerak], ['Teks', b.teks]])); if (n.halaman) return n.halaman.map((h, i) => potongan(i + 1, h.judul, [['', h.isi], ['Terlihat', h.terlihat]])); if (n.layar) return n.layar.map((h, i) => potongan(i + 1, h.judul, [['', h.isi], ['Terlihat', h.terlihat]])); return [potongan('1', n.judul, [['', n.isi], ['Terlihat', n.terlihat], ['Ajakan', n.ajakan]])] }
+const JUDUL_NASKAH = { babak: 'Storyboard', halaman: 'Isi per halaman', layar: 'Isi per layar' }, STATUS_NASKAH = { draf: 'naskah draf', disetujui: 'naskah disetujui', jadi: 'video sudah jadi' }
+// Isinya disusun sebagai potongan utuh, supaya pembagian halaman tidak memotong satu babak
+export function rincian(k, nama) {
+  const t = tgl(k.tanggal), n = k.naskah, B = (l, x, w = '') => x ? [`<div class="bagian" data-utuh><h3 class="${w}">${l}</h3><p>${baris(x)}</p></div>`] : [], nk = n.babak ? 'babak' : n.halaman ? 'halaman' : n.layar ? 'layar' : ''
+  const gaya = n.rekaman ? 'Rekaman asli' : n.status === 'jadi' ? MASKOT[k.maskot] : k.jenis === 'reel' ? GAYA[k.gaya ?? 'utuh'] : '', meta = `<p class="meta" data-utuh>${[JENIS[k.jenis], nama[k.pilar], gaya, k.status === 'draf' ? '' : STATUS[k.status][0], STATUS_NASKAH[n.status]].filter(Boolean).join(' · ')}${k.sumber ? '<br>' + SUMBER[k.sumber] : ''}</p>`
+  const P = [meta, ...B(n.cerita ? 'Ceritanya' : 'Inti', n.inti ?? n.cerita), ...kotakNaskah(k).map((x, i) => `<div class="naskah${i ? ' lanjut' : ''}" data-utuh>${i ? '' : `<h3>${JUDUL_NASKAH[nk] ?? 'Isi'}</h3>`}${x}</div>`), ...B('Arah', n.arah && `${n.arah.style}. ${n.arah.cahaya}. ${n.arah.kamera}.`), ...B('Menunggu', n.menunggu, 'merah'), ...B('Perlu disiapkan', k.bahan, 'merah'), ...B('Deskripsi', [k.deskripsi, k.tagar?.map(x => '#' + x).join(' ')].filter(Boolean).join('\n'))]
+  return { halaman: (a, b, no, dari) => ({ kecil: no ? 2 : 1, judul: k.judul, sub: `${t.hari}, ${t.n} ${t.bulan}${dari > 1 ? ` · halaman ${no + 1} dari ${dari}` : ''}`, isi: P.slice(a, b).join('') }) }
+}
 const lembar = (isi, gaya = '') => `<!doctype html><html lang="id"><meta charset="utf-8"><style>:root{${Object.entries(isiJson(join(AKAR, 'pengetahuan/palet.json')).feed).filter(([, v]) => /^#/.test(v)).map(([k, v]) => `--${k}:${v}`).join(';')}}${readFileSync(join(AKAR, 'template/plan.css'), 'utf8')}${hurufCss()}${gaya}</style><body>${isi}</body></html>`
-const dokumen = H => lembar(H.map((h, i) => `<section class="${h.kecil ? 'kecil' : ''}"><header><h1>${e(h.judul)}</h1><p>${e(h.sub)}</p></header><main>${h.isi}</main><footer><span class="logo">${LOGO}</span><span>${i + 1} dari ${H.length}</span></footer></section>`).join(''))
+const dokumen = H => lembar(H.map((h, i) => `<section class="${['', 'kecil', 'kecil sambung'][h.kecil ?? 0]}"><header><h1>${e(h.judul)}</h1><p>${e(h.sub)}</p></header><main>${h.isi}</main><footer><span class="logo">${LOGO}</span><span>${i + 1} dari ${H.length}</span></footer></section>`).join(''))
 
 // halaman -> PNG dan PDF lewat Chrome; yang tidak muat dianggap gagal (atau dipecah), bukan dibiarkan terpotong
 const LEBAR = 1080, TINGGI = 1350
@@ -86,7 +95,8 @@ async function denganChrome(kerja) {
     await kerja(async H => {
       const { nilai, sessionId } = await halaman(dokumen(H), LEBAR)
       const lebih = await nilai(`[...document.querySelectorAll('section')].flatMap((s,i)=>{const m=s.querySelector('main'),b=s.querySelector('footer').getBoundingClientRect().top;return [...m.querySelectorAll('*')].some(x=>x.getBoundingClientRect().bottom>b+2)||[...s.querySelectorAll('*')].some(x=>x.getBoundingClientRect().right>${LEBAR}-50)?[i]:[]})`)
-      return { lebih, simpan: async (K, awalan) => {
+      const muat = await nilai(`[...document.querySelectorAll('section')].map(s=>{const b=s.querySelector('footer').getBoundingClientRect().top;return [...s.querySelectorAll('[data-utuh]')].filter(x=>x.getBoundingClientRect().bottom<=b-6).length})`)
+      return { lebih, muat, simpan: async (K, awalan) => {
         for (let i = 0; i < H.length; i++) { const { data } = await k('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: TINGGI * i, width: LEBAR, height: TINGGI, scale: 1 }, captureBeyondViewport: true }, sessionId); writeFileSync(join(K, `${awalan}-${String(i + 1).padStart(2, '0')}.png`), Buffer.from(data, 'base64')) }
         const { data } = await k('Page.printToPDF', { preferCSSPageSize: true, printBackground: true }, sessionId); writeFileSync(join(K, awalan + '.pdf'), Buffer.from(data, 'base64'))
       } }
@@ -115,8 +125,9 @@ if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.me
     await denganChrome(async (buka, foto) => {
       await foto(kalender(D), join(K, 'kalender.png')); console.log('✓ kalender.png')
       const R = ringkasan(D), H = [...R.depan, ...jadwal(D), ...R.belakang], r = await buka(H); if (r.lebih.length) throw Error('tidak muat: ' + r.lebih.map(i => H[i].judul).join(' | ')); await r.simpan(K, 'rencana'); console.log(`✓ rencana.pdf, ${H.length} halaman`)
-      let I = plan.konten.map(k => [k, 0]), d = await buka(I.map(([k, b]) => rinci(k, nama, b))) // yang terlalu panjang jadi dua halaman, tulisannya tidak dikecilkan
-      if (d.lebih.length) { const L = new Set(d.lebih); I = I.flatMap(([k], i) => L.has(i) ? [[k, 1], [k, 2]] : [[k, 0]]); d = await buka(I.map(([k, b]) => rinci(k, nama, b))); if (d.lebih.length) throw Error('tidak muat: ' + d.lebih.map(i => I[i][0].judul).join(' | ')) }
+      const I = [], susun = plan.konten.map(k => rincian(k, nama)); let d // dipecah bagian demi bagian menurut tinggi sebenarnya; tulisannya tidak dikecilkan dan satu babak tidak terpotong
+      const bagi = susun.map(() => [0]); for (let ulang = 0; ; ulang++) { I.length = 0; susun.forEach((h, i) => bagi[i].forEach((a, j) => I.push([h.halaman(a, bagi[i][j + 1], j, bagi[i].length), i, a]))); d = await buka(I.map(x => x[0])); if (!d.lebih.length) break; if (ulang > 5) throw Error('tidak muat: ' + d.lebih.map(i => I[i][0].judul).join(' | '))
+        for (const n of d.lebih) { const [, i, a] = I[n], m = d.muat[n]; if (!m) throw Error(`tidak muat: ${I[n][0].judul}`); if (!bagi[i].includes(a + m)) bagi[i] = [...bagi[i].filter(x => x <= a), a + m] } }
       await d.simpan(K, 'detail'); console.log(`✓ detail.pdf, ${I.length} halaman`)
     })
   }

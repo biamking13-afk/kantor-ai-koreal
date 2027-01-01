@@ -242,7 +242,59 @@
     "koreal"
    ],
    "berkas": "skenario/maskot-mimpi.json",
-   "bahan": "Revisi naskah dari Anda"
+   "bahan": "Revisi naskah dari Anda",
+   "naskah": {
+    "status": "draf",
+    "inti": "Kulit terawat mulainya dari langkah sederhana tiap pagi, bukan dari mimpi.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3.5
+      ],
+      "terlihat": "Perempuan dewasa tidur di bantal putih, cahaya pagi jatuh di pipinya, lalu matanya terbuka",
+      "gerak": "Kamera mendekat pelan ke wajahnya",
+      "teks": "Mimpi punya kulit orang Korea?",
+      "suara": "Mimpi punya kulit orang Korea? Bangun dulu."
+     },
+     {
+      "detik": [
+       3.5,
+       7.25
+      ],
+      "terlihat": "Ia duduk di tepi kasur dan mengoles pelembap putih di pipi",
+      "gerak": "Kamera mengikuti tangannya, lalu mendekat ke permukaan pipi",
+      "teks": "Pelembapnya belum dipakai",
+      "suara": "Pelembapnya saja belum dipakai, sudah minta kinclong."
+     },
+     {
+      "detik": [
+       7.25,
+       10
+      ],
+      "terlihat": "Di dalam kulit, butir air bening tertahan di sela sel paling atas",
+      "gerak": "Kamera menembus permukaan kulit tanpa potongan",
+      "teks": "Pelembap menahan air",
+      "suara": "Pelembap membantu menahan air di kulit."
+     },
+     {
+      "detik": [
+       10,
+       15
+      ],
+      "terlihat": "Kembali ke pipinya, ia meratakan sunscreen di dekat jendela",
+      "gerak": "Kamera mundur pelan sampai wajahnya terlihat",
+      "teks": "Tag teman Anda",
+      "suara": "Lalu sunscreen tiap pagi. Kirim ke teman yang masih mimpi."
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-05",
@@ -258,7 +310,27 @@
    "isi": "Layar 1: polling pernah, pengen, atau masih takut.\nLayar 2: kotak pertanyaan, \"Apa yang bikin Anda penasaran soal botox, filler, atau skin booster?\"\nLayar 3: \"Pertanyaan terbanyak kami jadikan video.\"",
    "deskripsi": "",
    "tagar": [],
-   "bahan": "Pertanyaan terbanyak dipakai untuk reel 25 Januari"
+   "bahan": "Pertanyaan terbanyak dipakai untuk reel 25 Januari",
+   "naskah": {
+    "status": "draf",
+    "layar": [
+     {
+      "judul": "Perawatan wajah: pernah, pengen, atau masih takut?",
+      "isi": "Polling tiga pilihan: Pernah, Pengen, Masih takut",
+      "terlihat": "Pipi perempuan dewasa dari dekat, latar putih kebiruan"
+     },
+     {
+      "judul": "Apa yang bikin Anda penasaran?",
+      "isi": "Kotak pertanyaan soal botox, filler, atau skin booster",
+      "terlihat": "Latar biru muda polos, ruang lega untuk kotaknya"
+     },
+     {
+      "judul": "Pertanyaan terbanyak kami jadikan video",
+      "isi": "Tunggu jawabannya di reel 25 Januari",
+      "terlihat": "Permukaan putih dengan setetes air bening"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-06",
@@ -278,7 +350,69 @@
     "packingorder",
     "koreal"
    ],
-   "bahan": "Rekaman packing dari Anda, paling lambat 4 Januari. Merek produk jangan terlihat"
+   "bahan": "Rekaman packing dari Anda, paling lambat 4 Januari. Merek produk jangan terlihat",
+   "naskah": {
+    "status": "draf",
+    "rekaman": "pemilik",
+    "inti": "Produk di klinik sampai karena ada yang mengambil, mengecek, membungkus, dan mengirimnya.",
+    "arah": {
+     "style": "Rekaman asli, apa adanya dan rapi, meja bersih",
+     "cahaya": "Cahaya jendela dari samping, lampu kuning dimatikan",
+     "kamera": "Kamera diam atau bergerak pelan, tegak 9:16, tiap shot direkam 6 detik supaya ada sisa untuk dipotong"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       4
+      ],
+      "terlihat": "Tangan mengambil kotak polos dari rak, merek menghadap ke belakang",
+      "gerak": "Dari dekat, setinggi rak",
+      "teks": "Satu pesanan masuk",
+      "suara": "Sebelum sampai ke klinik langganan Anda, begini jalannya."
+     },
+     {
+      "detik": [
+       4,
+       8
+      ],
+      "terlihat": "Isi pesanan dicocokkan dengan catatan, nama dan alamat ditutup",
+      "gerak": "Dari atas meja",
+      "teks": "Dicek dulu",
+      "suara": "Pesanannya diambil, lalu dicocokkan dengan catatan."
+     },
+     {
+      "detik": [
+       8,
+       12
+      ],
+      "terlihat": "Kotak dibungkus plastik gelembung sampai rapat",
+      "gerak": "Dari samping, dekat",
+      "teks": "Dibungkus rapat",
+      "suara": "Dibungkus rapat supaya aman di jalan."
+     },
+     {
+      "detik": [
+       12,
+       16
+      ],
+      "terlihat": "Label ditempel di paket, tulisannya ditutup tangan",
+      "gerak": "Dari atas meja",
+      "teks": "Alamat dicek lagi",
+      "suara": "Alamatnya dicek sekali lagi."
+     },
+     {
+      "detik": [
+       16,
+       20
+      ],
+      "terlihat": "Paket diserahkan ke kurir, wajahnya tidak perlu terlihat",
+      "gerak": "Dari belakang bahu, diam",
+      "teks": "Ikuti @koreal02",
+      "suara": "Berangkat. Ikuti Koreal untuk melihat keseharian kami."
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-07",
@@ -298,7 +432,59 @@
     "perawatanwajah",
     "koreal"
    ],
-   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 5 Januari"
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 5 Januari",
+   "naskah": {
+    "status": "draf",
+    "inti": "Setelah botox, tetap tegak dulu beberapa jam dan jangan menggosok areanya.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3.25
+      ],
+      "terlihat": "Perempuan dewasa memeluk bantal di sofa putih, hampir merebahkan diri, lalu berhenti",
+      "gerak": "Kamera mendekat pelan dari depan",
+      "teks": "Boleh langsung rebahan?",
+      "suara": "Dok, habis botox boleh langsung rebahan ga?"
+     },
+     {
+      "detik": [
+       3.25,
+       7.25
+      ],
+      "terlihat": "Ia duduk tegak di sofa, bayangan jendela bergeser pelan di dinding",
+      "gerak": "Cahaya bergerak dari kiri ke kanan, tanda waktu berjalan",
+      "teks": "Tetap tegak 3 sampai 4 jam",
+      "suara": "Jangan dulu. Umumnya tetap tegak tiga sampai empat jam."
+     },
+     {
+      "detik": [
+       7.25,
+       10
+      ],
+      "terlihat": "Tangannya hampir menyentuh dahi, lalu turun. Serat otot di bawah kulit dahi terlihat tenang",
+      "gerak": "Kamera mendekat ke dahi, kulitnya menjadi bening",
+      "teks": "Jangan digosok",
+      "suara": "Areanya jangan digosok atau dipijat."
+     },
+     {
+      "detik": [
+       10,
+       15
+      ],
+      "terlihat": "Ia menaruh sepatu olahraga kembali ke lantai dan duduk santai",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Tulis pertanyaan Anda",
+      "suara": "Tunda olahraga berat. Ikuti arahan dokter Anda."
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-08",
@@ -319,7 +505,99 @@
     "koreal"
    ],
    "berkas": "skenario/maskot-kusam.json",
-   "bahan": "Revisi naskah dari Anda"
+   "bahan": "Revisi naskah dari Anda",
+   "naskah": {
+    "status": "draf",
+    "inti": "Kulit kusam sering berawal dari sel kulit mati yang menumpuk.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, masuk ke permukaan kulit lalu kembali ke pipi"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3
+      ],
+      "terlihat": "Perempuan dewasa di depan cermin, pipinya ke arah cahaya jendela",
+      "gerak": "Kamera mendekat pelan ke pipi",
+      "teks": "Kok masih kusam?",
+      "suara": "Udah rajin skincare, kok masih kusam?"
+     },
+     {
+      "detik": [
+       3,
+       6
+      ],
+      "terlihat": "Permukaan kulit dari sangat dekat, garis halus dan porinya jelas",
+      "gerak": "Kamera terus maju sampai kulit memenuhi layar",
+      "teks": "Berawal dari permukaan",
+      "suara": "Kusam sering berawal dari permukaan kulit."
+     },
+     {
+      "detik": [
+       6,
+       10
+      ],
+      "terlihat": "Sel kulit mati menumpuk sebagai sisik tipis bening di permukaan kulit, cahaya terpencar",
+      "gerak": "Kamera meluncur rendah di atas kulit tanpa potongan",
+      "teks": "Sel kulit mati menumpuk",
+      "suara": "Sel kulit mati menumpuk, jadi cahaya tidak memantul rata."
+     },
+     {
+      "detik": [
+       10,
+       13.5
+      ],
+      "terlihat": "Sebagian sisik terlepas sendiri dan melayang pelan, sebagian masih menempel",
+      "gerak": "Kamera mengikuti sisik yang melayang",
+      "teks": "Lepasnya tidak selalu merata",
+      "suara": "Kulit melepasnya sendiri, tapi tidak selalu merata."
+     },
+     {
+      "detik": [
+       13.5,
+       17
+      ],
+      "terlihat": "Sisik terakhir terangkat lembut, permukaan kulit jadi rata",
+      "gerak": "Cahaya menyapu permukaan dari kiri",
+      "teks": "1 sampai 2 kali seminggu",
+      "suara": "Eksfoliasi cukup satu sampai dua kali seminggu."
+     },
+     {
+      "detik": [
+       17,
+       20
+      ],
+      "terlihat": "Ujung jari meratakan gel bening dengan sangat lembut di pipi",
+      "gerak": "Kamera mundur sedikit mengikuti jarinya",
+      "teks": "Pelan, jangan digosok keras",
+      "suara": "Pelan saja, jangan digosok keras."
+     },
+     {
+      "detik": [
+       20,
+       22.75
+      ],
+      "terlihat": "Butir air bening tertahan di sela sel kulit, di bawah lapisan pelembap tipis",
+      "gerak": "Kamera menembus permukaan kulit dan melayang di antara butir air",
+      "teks": "Kembalikan airnya",
+      "suara": "Lalu kembalikan airnya dengan pelembap."
+     },
+     {
+      "detik": [
+       22.75,
+       28
+      ],
+      "terlihat": "Kembali ke pipinya, tangannya meratakan pelembap di dekat jendela",
+      "gerak": "Kamera mundur pelan sampai wajahnya terlihat",
+      "teks": "Simpan video ini",
+      "suara": "Kulit sensitif? Tanya dokter dulu. Simpan video ini."
+     }
+    ],
+    "durasi": "panjang"
+   }
   },
   {
    "tanggal": "2027-01-09",
@@ -339,7 +617,38 @@
     "klinikkecantikan",
     "koreal"
    ],
-   "bahan": "Anda mengecek alur pemesanan di gambar ke-4, paling lambat 8 Januari"
+   "bahan": "Anda mengecek alur pemesanan di gambar ke-4, paling lambat 8 Januari",
+   "naskah": {
+    "status": "draf",
+    "cerita": "Satu meja klinik dari pagi sampai siang: rak yang mulai kosong di sampul, terisi lagi di halaman ajakan.",
+    "halaman": [
+     {
+      "judul": "Dok, kalau besok pasien nanya skin booster, stoknya siap?",
+      "isi": "Tanpa isi tambahan, pertanyaannya sudah cukup",
+      "terlihat": "Rak klinik putih dengan satu kotak skin booster asli tersisa"
+     },
+     {
+      "judul": "Ecer, kalau kurang sedikit",
+      "isi": "Tambah satu atau dua kotak untuk stok yang menipis",
+      "terlihat": "Satu kotak asli ditaruh di meja yang sama"
+     },
+     {
+      "judul": "Grosir, untuk kebutuhan rutin",
+      "isi": "Pesan sekaligus untuk pemakaian sebulan",
+      "terlihat": "Beberapa kotak asli berjajar, berjarak, di meja yang sama"
+     },
+     {
+      "judul": "Cara pesan",
+      "isi": "Chat, sebut produk dan jumlahnya. Tim kami membalas dengan harga dan ongkir",
+      "terlihat": "Ponsel dengan layar polos di samping kotaknya"
+     },
+     {
+      "judul": "Stoknya kami siapkan",
+      "isi": "Chat WhatsApp 0821 8723 754",
+      "terlihat": "Rak yang sama, sekarang terisi rapi"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-11",
@@ -359,7 +668,99 @@
     "skinbooster",
     "koreal"
    ],
-   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 10 Januari. Tren dicek ulang 9 Januari"
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 10 Januari. Tren dicek ulang 9 Januari",
+   "naskah": {
+    "status": "draf",
+    "inti": "Skincare di rumah bekerja di permukaan, skin booster dikerjakan dokter di lapisan yang lebih dalam.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       2.75
+      ],
+      "terlihat": "Pipi perempuan dewasa dari dekat, porinya nyata, cahaya jendela menyapu kulitnya",
+      "gerak": "Kamera mendekat pelan ke pipi",
+      "teks": "Ga cuma soal skincare",
+      "suara": "Glass skin ternyata ga cuma soal skincare."
+     },
+     {
+      "detik": [
+       2.75,
+       6.75
+      ],
+      "terlihat": "Cahaya jendela memantul lembut di permukaan kulit yang lembap",
+      "gerak": "Kamera meluncur rendah mengikuti pantulannya",
+      "teks": "Permukaan rata, cukup air",
+      "suara": "Kulit tampak bening saat permukaannya rata dan cukup air."
+     },
+     {
+      "detik": [
+       6.75,
+       10
+      ],
+      "terlihat": "Lapisan tipis pelembap merata di permukaan kulit, dilihat dari samping",
+      "gerak": "Kamera turun sejajar permukaan kulit",
+      "teks": "Di rumah: permukaan kulit",
+      "suara": "Pelembap dan sunscreen bekerja di permukaan kulit."
+     },
+     {
+      "detik": [
+       10,
+       13.75
+      ],
+      "terlihat": "Butir air tertahan di bawah lapisan pelembap, sinar matahari tertahan di atasnya",
+      "gerak": "Kamera bergeser pelan di antara keduanya",
+      "teks": "Menahan air dan matahari",
+      "suara": "Yang satu menahan air, yang satu menahan sinar matahari."
+     },
+     {
+      "detik": [
+       13.75,
+       18
+      ],
+      "terlihat": "Lapisan dermis dengan serat kolagen, butir air halus tersebar di antaranya",
+      "gerak": "Kamera menembus lebih dalam tanpa potongan",
+      "teks": "Skin booster: lapisan dermis",
+      "suara": "Skin booster dikerjakan dokter, di lapisan yang lebih dalam."
+     },
+     {
+      "detik": [
+       18,
+       21
+      ],
+      "terlihat": "Butir air halus menyebar di sela serat kolagen",
+      "gerak": "Kamera melayang pelan di antara serat",
+      "teks": "Untuk kelembapan",
+      "suara": "Tujuannya kelembapan dan kualitas kulit."
+     },
+     {
+      "detik": [
+       21,
+       23.5
+      ],
+      "terlihat": "Dari dalam kulit, permukaannya terlihat lagi dengan cahaya jendela di atasnya",
+      "gerak": "Kamera naik pelan ke permukaan",
+      "teks": "Tidak semua orang butuh",
+      "suara": "Tidak semua orang membutuhkannya."
+     },
+     {
+      "detik": [
+       23.5,
+       29
+      ],
+      "terlihat": "Kembali ke pipinya, tangannya meratakan pelembap",
+      "gerak": "Kamera naik keluar, lalu mundur pelan",
+      "teks": "Kirim ke teman Anda",
+      "suara": "Yang di rumah tetap jalan. Sisanya, dokter yang menentukan."
+     }
+    ],
+    "durasi": "panjang"
+   }
   },
   {
    "tanggal": "2027-01-12",
@@ -374,7 +775,27 @@
    "cta": "Jawab polling",
    "isi": "Layar 1: polling \"Takut banget\" atau \"Biasa aja\".\nLayar 2: kuis, \"Perawatan suntik boleh dikerjakan siapa?\" Teman yang jago, salon, atau dokter. Kunci: dokter.\nLayar 3: \"Besok kita lihat cairannya pergi ke mana.\"",
    "deskripsi": "",
-   "tagar": []
+   "tagar": [],
+   "naskah": {
+    "status": "draf",
+    "layar": [
+     {
+      "judul": "Anda takut jarum, atau biasa aja? Jujur",
+      "isi": "Polling: Takut banget, Biasa aja",
+      "terlihat": "Tangan perempuan dewasa menggenggam ujung baju putih"
+     },
+     {
+      "judul": "Perawatan suntik boleh dikerjakan siapa?",
+      "isi": "Kuis: Teman yang jago, Salon, Dokter. Kunci: Dokter",
+      "terlihat": "Meja klinik putih yang rapi, tanpa alat suntik"
+     },
+     {
+      "judul": "Besok kita lihat cairannya pergi ke mana",
+      "isi": "Ajakan menonton reel 13 Januari",
+      "terlihat": "Setetes cairan bening di permukaan putih"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-13",
@@ -395,7 +816,78 @@
     "koreal"
    ],
    "bahan": "Satu dokter melihat videonya, paling lambat 10 Januari",
-   "berkas": "hasil/2027-01-13-injeksi-maskot/injeksi-maskot.mp4"
+   "berkas": "hasil/2027-01-13-injeksi-maskot/injeksi-maskot.mp4",
+   "naskah": {
+    "status": "jadi",
+    "inti": "Injeksi intradermal menaruh cairan di lapisan dermis, dan hanya oleh tenaga medis terlatih.",
+    "arah": {
+     "style": "Animasi 3D medis dengan dua maskot, sudah disetujui pemilik 31 Des 2026",
+     "cahaya": "Seperti di videonya",
+     "kamera": "Masuk dari pipi sampai ke dermis, lalu kembali ke wajah"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       10
+      ],
+      "terlihat": "Model 3D, lalu pipinya dari dekat, bersama Dokter Koreal",
+      "gerak": "Kamera mendekat ke pipi",
+      "teks": "",
+      "suara": "Apa yang terjadi di dalam kulit saat disuntik? Injeksi intradermal adalah suntikan ke lapisan dermis, tepat di bawah permukaan kulit."
+     },
+     {
+      "detik": [
+       10,
+       18
+      ],
+      "terlihat": "Jarum tipis hampir sejajar dengan kulit, lalu melewati epidermis",
+      "gerak": "Kamera mengikuti ujung jarum",
+      "teks": "Epidermis",
+      "suara": "Jarum tipis masuk sekitar lima sampai lima belas derajat. Ujungnya melewati epidermis, lalu berhenti di dermis."
+     },
+     {
+      "detik": [
+       18,
+       23
+      ],
+      "terlihat": "Cairan bening mengisi sela jaringan",
+      "gerak": "Kamera mendekat ke cairannya",
+      "teks": "",
+      "suara": "Di sini cairan dilepaskan perlahan dan mengisi sela jaringan."
+     },
+     {
+      "detik": [
+       23,
+       36
+      ],
+      "terlihat": "Maskot tetesan muncul di antara serat kolagen dan menahan air",
+      "gerak": "Kamera tenang di depan tetesan",
+      "teks": "Serat kolagen, Air",
+      "suara": "Di sini aku menyebar di antara serat kolagen, lalu menarik dan menahan air di sekitarku."
+     },
+     {
+      "detik": [
+       36,
+       43
+      ],
+      "terlihat": "Jarum sudah dilepas, benjolan kecil di kulit mengempis",
+      "gerak": "Kamera mundur ke permukaan kulit",
+      "teks": "Benjolan kecil",
+      "suara": "Setelah jarum dilepas, cairan menyebar dan benjolan kecil di kulit perlahan mengempis."
+     },
+     {
+      "detik": [
+       43,
+       48
+      ],
+      "terlihat": "Wajah modelnya lagi, kedua maskot pamit",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Koreal",
+      "suara": "Ingat, tindakan ini hanya boleh dilakukan oleh tenaga medis terlatih."
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-14",
@@ -414,7 +906,59 @@
     "garisekspresi",
     "perawatanwajah",
     "koreal"
-   ]
+   ],
+   "naskah": {
+    "status": "draf",
+    "inti": "Garis ekspresi muncul karena otot dahi bergerak berulang, dan itu wajar.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       4.25
+      ],
+      "terlihat": "Dahi perempuan dewasa dari dekat, alisnya naik lalu berkerut",
+      "gerak": "Kamera mendekat pelan ke dahi",
+      "teks": "Kalau dahi bisa ngomong",
+      "suara": "Kalau dahi Anda bisa ngomong, dia bakal minta istirahat."
+     },
+     {
+      "detik": [
+       4.25,
+       8
+      ],
+      "terlihat": "Ia memegang ponsel yang layarnya tidak terlihat, dahinya berkerut lagi",
+      "gerak": "Kamera bergeser dari tangan ke dahi",
+      "teks": "Dari pagi diajak mikir",
+      "suara": "Dari pagi diajak mikir, malamnya baca chat mantan."
+     },
+     {
+      "detik": [
+       8,
+       11
+      ],
+      "terlihat": "Kulit dahi menjadi bening, serat ototnya menarik kulit berulang kali",
+      "gerak": "Kamera masuk ke bawah kulit tanpa potongan",
+      "teks": "Otot dahi menarik kulit",
+      "suara": "Kulitnya ditarik terus, lalu ada garisnya."
+     },
+     {
+      "detik": [
+       11,
+       15
+      ],
+      "terlihat": "Ia menaruh ponselnya, menutup mata, dan dahinya santai",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Kirim ke teman Anda",
+      "suara": "Ini garis ekspresi. Kirim ke teman Anda."
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-15",
@@ -434,7 +978,15 @@
     "supplierklinik",
     "koreal"
    ],
-   "bahan": "Pilih satu dari tujuh gambar ulasan asli di folder FEED Drive, paling lambat 13 Januari"
+   "bahan": "Pilih satu dari tujuh gambar ulasan asli di folder FEED Drive, paling lambat 13 Januari",
+   "naskah": {
+    "status": "draf",
+    "judul": "Bukan kata kami. Ini kata pembeli",
+    "isi": "Satu ulasan asli dicetak besar, kalimatnya tidak diubah, nama pembeli disamarkan",
+    "terlihat": "Kertas putih tebal di meja batu terang, ruang lega untuk kutipannya",
+    "ajakan": "Chat WhatsApp 0821 8723 754",
+    "menunggu": "Ulasan asli pilihan pemilik. Kutipannya belum ditulis"
+   }
   },
   {
    "tanggal": "2027-01-16",
@@ -453,7 +1005,38 @@
     "perawatanwajah",
     "klinikkecantikan",
     "koreal"
-   ]
+   ],
+   "naskah": {
+    "status": "draf",
+    "cerita": "Satu ruang konsultasi: perempuan dewasa masuk membawa catatan, bertanya, lalu tinggal satu baris kosong untuk penonton.",
+    "halaman": [
+     {
+      "judul": "3 pertanyaan sebelum Anda perawatan suntik",
+      "isi": "Simpan, bawa waktu konsultasi",
+      "terlihat": "Perempuan dewasa duduk di ruang konsultasi terang, memegang buku catatan"
+     },
+     {
+      "judul": "Siapa yang menyuntik?",
+      "isi": "Pastikan dokter, bukan teman, bukan salon",
+      "terlihat": "Kursi dokter dan jas putih yang tergantung"
+     },
+     {
+      "judul": "Produknya apa?",
+      "isi": "Minta lihat kemasannya dan cek izinnya",
+      "terlihat": "Tangan menunjuk ke kotak polos tanpa merek di meja"
+     },
+     {
+      "judul": "Risikonya apa?",
+      "isi": "Kalau ada keluhan, hubungi siapa?",
+      "terlihat": "Kartu nama polos dan ponsel di meja yang sama"
+     },
+     {
+      "judul": "Menurut Anda, yang ke-4 apa?",
+      "isi": "Tulis di komentar",
+      "terlihat": "Buku catatan yang sama, satu baris masih kosong"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-18",
@@ -472,7 +1055,59 @@
     "sunscreen",
     "kulitkorea",
     "koreal"
-   ]
+   ],
+   "naskah": {
+    "status": "draf",
+    "inti": "Sunscreen tiap pagi lebih penting daripada menunggu ada yang naksir.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       4
+      ],
+      "terlihat": "Perempuan dewasa membuka pintu teras, matahari pagi jatuh di pipinya",
+      "gerak": "Kamera mendekat pelan dari samping",
+      "teks": "Rajin lakuin ini",
+      "suara": "Orang Korea bisa naksir kalau Anda rajin lakuin ini."
+     },
+     {
+      "detik": [
+       4,
+       7.75
+      ],
+      "terlihat": "Ujung jarinya meratakan krim putih tipis di pipi",
+      "gerak": "Kamera mengikuti jarinya dari dekat",
+      "teks": "Pakai sunscreen",
+      "suara": "Pakai sunscreen. Bahasa Koreanya, urus sendiri."
+     },
+     {
+      "detik": [
+       7.75,
+       10.75
+      ],
+      "terlihat": "Sinar matahari jatuh ke kulit, sebagian tertahan di lapisan krim, sel pigmen di bawahnya tenang",
+      "gerak": "Kamera turun menembus permukaan kulit",
+      "teks": "Menahan sebagian sinar matahari",
+      "suara": "Krimnya menahan sebagian sinar matahari."
+     },
+     {
+      "detik": [
+       10.75,
+       14
+      ],
+      "terlihat": "Di teras, ia mengoles ulang krimnya sambil menoleh ke cahaya",
+      "gerak": "Kamera naik keluar, lalu mundur pelan",
+      "teks": "Tag teman yang suka lupa",
+      "suara": "Ulangi tiap dua jam, ya."
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-19",
@@ -488,7 +1123,32 @@
    "isi": "Layar 1: \"Yang melemaskan otot sementara?\" Botox.\nLayar 2: \"Yang mengisi volume?\" Filler.\nLayar 3: \"Yang untuk kelembapan dan kualitas kulit?\" Skin booster.\nLayar 4: \"Bedanya kita bahas Jumat.\"",
    "deskripsi": "",
    "tagar": [],
-   "bahan": "Dicek dokter bersama reel 22 Januari"
+   "bahan": "Dicek dokter bersama reel 22 Januari",
+   "naskah": {
+    "status": "draf",
+    "layar": [
+     {
+      "judul": "Yang melemaskan otot sementara?",
+      "isi": "Kuis: Botox, Filler, Skin booster. Kunci: Botox",
+      "terlihat": "Dahi perempuan dewasa dari dekat"
+     },
+     {
+      "judul": "Yang mengisi volume?",
+      "isi": "Kuis: Botox, Filler, Skin booster. Kunci: Filler",
+      "terlihat": "Gel bening di permukaan kaca"
+     },
+     {
+      "judul": "Yang untuk kelembapan dan kualitas kulit?",
+      "isi": "Kuis: Botox, Filler, Skin booster. Kunci: Skin booster",
+      "terlihat": "Butir air halus di permukaan kulit"
+     },
+     {
+      "judul": "Bedanya kita bahas Jumat",
+      "isi": "Ajakan menonton reel 22 Januari",
+      "terlihat": "Tiga tetes cairan bening berjajar di latar putih"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-20",
@@ -509,7 +1169,99 @@
     "koreal"
    ],
    "berkas": "skenario/maskot-kolagen.json",
-   "bahan": "Revisi naskah dari Anda"
+   "bahan": "Revisi naskah dari Anda",
+   "naskah": {
+    "status": "draf",
+    "inti": "Kenyal itu urusan kolagen, dan matahari mempercepat berkurangnya.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3
+      ],
+      "terlihat": "Ujung jari menekan lembut pipi perempuan dewasa, lalu kulitnya kembali",
+      "gerak": "Kamera mendekat pelan ke titik yang disentuh",
+      "teks": "Kenapa kenyalnya hilang?",
+      "suara": "Kenapa kulit bisa kehilangan kenyalnya?"
+     },
+     {
+      "detik": [
+       3,
+       6
+      ],
+      "terlihat": "Permukaan kulit dari sangat dekat, lalu lapisan tipis di bawahnya mulai terlihat",
+      "gerak": "Kamera menembus kulit tanpa potongan",
+      "teks": "Ada di bawah permukaan",
+      "suara": "Jawabannya ada di bawah permukaan kulit."
+     },
+     {
+      "detik": [
+       6,
+       10
+      ],
+      "terlihat": "Di lapisan dermis, serat kolagen tebal teranyam dan menopang lapisan di atasnya",
+      "gerak": "Kamera turun lalu meluncur di sepanjang serat",
+      "teks": "Kolagen menopang kulit",
+      "suara": "Di lapisan dermis, serat kolagen menopang kulit Anda."
+     },
+     {
+      "detik": [
+       10,
+       13.25
+      ],
+      "terlihat": "Sel fibroblas bening berbentuk bintang, serat halus tumbuh dari ujungnya",
+      "gerak": "Kamera mengitari selnya pelan",
+      "teks": "Dibuat sel fibroblas",
+      "suara": "Serat ini dibuat sel yang namanya fibroblas."
+     },
+     {
+      "detik": [
+       13.25,
+       16.75
+      ],
+      "terlihat": "Sebagian serat menipis pelan, jaraknya makin renggang",
+      "gerak": "Kamera terus bergeser di sepanjang serat",
+      "teks": "Berkurang seiring usia",
+      "suara": "Jumlahnya berkurang pelan-pelan seiring usia."
+     },
+     {
+      "detik": [
+       16.75,
+       20
+      ],
+      "terlihat": "Cahaya matahari hangat masuk dari atas dan mengenai serat yang menipis",
+      "gerak": "Kamera mendongak pelan ke arah cahayanya",
+      "teks": "Matahari mempercepatnya",
+      "suara": "Paparan matahari membuatnya berkurang lebih cepat."
+     },
+     {
+      "detik": [
+       20,
+       24
+      ],
+      "terlihat": "Lapisan krim tipis di permukaan kulit, sebagian cahaya tertahan di atasnya",
+      "gerak": "Kamera naik menembus permukaan",
+      "teks": "Sunscreen menahan sebagian",
+      "suara": "Sunscreen menahan sebagian sinarnya sebelum masuk ke kulit."
+     },
+     {
+      "detik": [
+       24,
+       29
+      ],
+      "terlihat": "Kembali ke pipinya, tangannya meratakan sunscreen di dekat jendela",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Simpan video ini",
+      "suara": "Jadi, sunscreen jangan sampai lewat. Simpan video ini."
+     }
+    ],
+    "durasi": "panjang"
+   }
   },
   {
    "tanggal": "2027-01-21",
@@ -529,7 +1281,69 @@
     "skinbooster",
     "koreal"
    ],
-   "bahan": "Dicek dokter bersama reel 22 Januari"
+   "bahan": "Dicek dokter bersama reel 22 Januari",
+   "naskah": {
+    "status": "draf",
+    "inti": "Mengajak penonton menebak lapisan tempat skin booster ditaruh. Kunci: B, dermis.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, turun pelan melewati tiga lapisan kulit"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3.5
+      ],
+      "terlihat": "Setetes cairan bening melayang di atas pipi perempuan dewasa",
+      "gerak": "Kamera mendekat ke tetesnya",
+      "teks": "Tebak, masuk ke mana?",
+      "suara": "Tebak, skin booster masuk ke lapisan mana?"
+     },
+     {
+      "detik": [
+       3.5,
+       6
+      ],
+      "terlihat": "Potongan kulit dari samping, lapisan paling atas menyala lembut",
+      "gerak": "Kamera turun ke lapisan pertama",
+      "teks": "A. Epidermis",
+      "suara": "A, epidermis, paling atas."
+     },
+     {
+      "detik": [
+       6,
+       9
+      ],
+      "terlihat": "Lapisan tengah berisi serat kolagen menyala lembut",
+      "gerak": "Kamera turun ke lapisan kedua",
+      "teks": "B. Dermis",
+      "suara": "B, dermis. Tempat serat kolagen."
+     },
+     {
+      "detik": [
+       9,
+       11
+      ],
+      "terlihat": "Gumpalan lemak bening keemasan di lapisan bawah menyala lembut",
+      "gerak": "Kamera turun ke lapisan ketiga",
+      "teks": "C. Lemak bawah kulit",
+      "suara": "C, lemak di bawah kulit."
+     },
+     {
+      "detik": [
+       11,
+       15
+      ],
+      "terlihat": "Ketiga lapisan terlihat utuh, tetesnya masih melayang di atas",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Tulis A, B, atau C",
+      "suara": "Tulis jawaban Anda di komentar."
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-22",
@@ -550,7 +1364,99 @@
     "skinbooster",
     "koreal"
    ],
-   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 18 Januari"
+   "bahan": "Satu dokter mengecek kalimatnya, paling lambat 18 Januari",
+   "naskah": {
+    "status": "draf",
+    "inti": "Botox untuk otot, filler untuk volume, skin booster untuk kualitas kulit. Dokter yang menentukan.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, berpindah antar lapisan kulit tanpa potongan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3.5
+      ],
+      "terlihat": "Tiga tetes cairan bening berjajar di permukaan putih dan bergulir pelan",
+      "gerak": "Kamera mendekat ke ketiganya",
+      "teks": "Jangan ketuker",
+      "suara": "Botox, filler, skin booster? Jangan ketuker."
+     },
+     {
+      "detik": [
+       3.5,
+       7
+      ],
+      "terlihat": "Ketiga tetes melayang di atas potongan kulit yang bening, lapisannya terlihat dari samping",
+      "gerak": "Kamera turun pelan ke arah kulit",
+      "teks": "Tugasnya beda",
+      "suara": "Sama-sama dikerjakan dokter, tapi tugasnya beda."
+     },
+     {
+      "detik": [
+       7,
+       10
+      ],
+      "terlihat": "Kulit dahi bening, serat otot yang tegang menjadi lemas",
+      "gerak": "Kamera masuk ke bawah kulit dahi",
+      "teks": "Botox: otot",
+      "suara": "Botox melemaskan otot untuk sementara."
+     },
+     {
+      "detik": [
+       10,
+       13.75
+      ],
+      "terlihat": "Serat otot dari sangat dekat, tenang dan berjajar rapi di bawah kulit",
+      "gerak": "Kamera meluncur di sepanjang serat otot",
+      "teks": "Bekerja di otot",
+      "suara": "Jadi yang bekerja ototnya, bukan isi kulitnya."
+     },
+     {
+      "detik": [
+       13.75,
+       16.75
+      ],
+      "terlihat": "Gel bening mengisi lapisan dalam pipi, lapisan di atasnya terangkat lembut",
+      "gerak": "Kamera bergeser ke lapisan dalam pipi",
+      "teks": "Filler: volume",
+      "suara": "Filler mengisi volume di area tertentu."
+     },
+     {
+      "detik": [
+       16.75,
+       20
+      ],
+      "terlihat": "Gel bening yang kenyal dari dekat, menyatu dengan jaringan di sekitarnya",
+      "gerak": "Kamera mengitari gelnya pelan",
+      "teks": "Bentuknya gel",
+      "suara": "Bentuknya gel, letaknya dokter yang memilih."
+     },
+     {
+      "detik": [
+       20,
+       23.5
+      ],
+      "terlihat": "Butir air halus menyebar rata di lapisan dermis",
+      "gerak": "Kamera naik ke lapisan dermis",
+      "teks": "Skin booster: kelembapan",
+      "suara": "Skin booster untuk kelembapan dan kualitas kulit."
+     },
+     {
+      "detik": [
+       23.5,
+       29
+      ],
+      "terlihat": "Wajah perempuan dewasa menoleh pelan ke cahaya jendela",
+      "gerak": "Kamera naik keluar dari kulit, lalu mundur",
+      "teks": "Simpan video ini",
+      "suara": "Yang cocok yang mana, dokter yang menentukan. Simpan video ini."
+     }
+    ],
+    "durasi": "panjang"
+   }
   },
   {
    "tanggal": "2027-01-23",
@@ -570,7 +1476,38 @@
     "pdrn",
     "koreal"
    ],
-   "bahan": "Anda memastikan izin edar tiap kategori, paling lambat 20 Januari"
+   "bahan": "Anda memastikan izin edar tiap kategori, paling lambat 20 Januari",
+   "naskah": {
+    "status": "draf",
+    "cerita": "Satu nampan klinik: kosong di sampul, lalu terisi satu kategori di tiap halaman sampai lengkap.",
+    "halaman": [
+     {
+      "judul": "Pasien nanya yang lagi ramai. Klinik Anda punya?",
+      "isi": "Tanpa isi tambahan, pertanyaannya sudah cukup",
+      "terlihat": "Nampan klinik putih yang masih kosong"
+     },
+     {
+      "judul": "PDRN",
+      "isi": "Sering ditanyakan, minta katalognya",
+      "terlihat": "Setetes cairan bening di nampan yang sama"
+     },
+     {
+      "judul": "Exosome",
+      "isi": "Sering ditanyakan, minta katalognya",
+      "terlihat": "Butir halus di cawan kaca, nampan yang sama"
+     },
+     {
+      "judul": "Skin booster",
+      "isi": "Sering ditanyakan, minta katalognya",
+      "terlihat": "Gel bening di cawan kaca, nampan yang sama"
+     },
+     {
+      "judul": "Minta katalog untuk klinik",
+      "isi": "WhatsApp 0821 8723 754. Khusus dokter dan klinik kecantikan",
+      "terlihat": "Nampan yang sama, ketiganya lengkap dan rapi"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-25",
@@ -590,7 +1527,99 @@
     "kbeauty",
     "koreal"
    ],
-   "bahan": "Tren dicek ulang 23 Januari"
+   "bahan": "Tren dicek ulang 23 Januari",
+   "naskah": {
+    "status": "draf",
+    "inti": "PDRN adalah potongan DNA, umumnya dari salmon. Jangan coba suntik sendiri.",
+    "arah": {
+     "style": "Nyata seperti film pendek, minimalis, putih murni dan biru debu dengan sedikit mawar",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, masuk ke tetes serum lalu keluar ke pipi"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       3.25
+      ],
+      "terlihat": "Setetes serum bening jatuh pelan ke permukaan putih, di dalamnya ada rantai berpilin",
+      "gerak": "Kamera mendekat mengikuti tetesnya",
+      "teks": "PDRN itu apa, sih?",
+      "suara": "PDRN lagi ramai di Korea. Itu apa, sih?"
+     },
+     {
+      "detik": [
+       3.25,
+       7.75
+      ],
+      "terlihat": "Rantai DNA berpilin terurai menjadi potongan pendek",
+      "gerak": "Kamera masuk ke dalam tetes tanpa potongan",
+      "teks": "Potongan DNA dari salmon",
+      "suara": "PDRN itu potongan DNA, umumnya berasal dari salmon."
+     },
+     {
+      "detik": [
+       7.75,
+       11
+      ],
+      "terlihat": "Potongan rantai bening melayang di air jernih, sisa butir keruh menjauh",
+      "gerak": "Kamera melayang di antara potongan rantai",
+      "teks": "Hanya DNA yang dimurnikan",
+      "suara": "Bukan ikannya, hanya DNA yang sudah dimurnikan."
+     },
+     {
+      "detik": [
+       11,
+       14.5
+      ],
+      "terlihat": "Dari dalam tetes, tangan perempuan dewasa terlihat menampung serumnya di ujung jari",
+      "gerak": "Kamera keluar dari tetes",
+      "teks": "Ada di serum",
+      "suara": "Namanya sering muncul di serum dan perawatan klinik."
+     },
+     {
+      "detik": [
+       14.5,
+       17.25
+      ],
+      "terlihat": "Ujung jari meratakan serum bening di pipi, lapisannya tipis dan mengilap",
+      "gerak": "Kamera mengikuti jarinya dari dekat",
+      "teks": "Ada yang dioles",
+      "suara": "Ada yang dioles di permukaan kulit."
+     },
+     {
+      "detik": [
+       17.25,
+       21
+      ],
+      "terlihat": "Lapisan dermis dengan serat kolagen, potongan rantai bening melayang di antaranya",
+      "gerak": "Kamera menembus kulit lebih dalam",
+      "teks": "Ada yang dikerjakan dokter",
+      "suara": "Ada juga yang dikerjakan dokter, di lapisan lebih dalam."
+     },
+     {
+      "detik": [
+       21,
+       25.5
+      ],
+      "terlihat": "Serat kolagen dan butir air di lapisan dermis, cahaya lembut dari atas",
+      "gerak": "Kamera naik pelan ke permukaan",
+      "teks": "Tiap orang berbeda",
+      "suara": "Cocok atau tidaknya, tiap orang berbeda, jadi tanya dulu."
+     },
+     {
+      "detik": [
+       25.5,
+       31
+      ],
+      "terlihat": "Ia menurunkan tangannya dan menoleh ke cahaya jendela, pipinya basah oleh serum",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Kirim ke teman Anda",
+      "suara": "Jangan coba suntik sendiri. Kirim ke teman yang penasaran."
+     }
+    ],
+    "durasi": "panjang"
+   }
   },
   {
    "tanggal": "2027-01-26",
@@ -606,7 +1635,27 @@
    "isi": "Layar 1: \"Filler itu botox versi lain.\" Mitos. Filler mengisi volume, botox melemaskan otot.\nLayar 2: \"Sekali botox, hasilnya selamanya.\" Mitos. Umumnya 3 sampai 4 bulan.\nLayar 3: \"Asal produknya asli, boleh suntik sendiri.\" Mitos, dan berbahaya. Hanya oleh dokter.",
    "deskripsi": "",
    "tagar": [],
-   "bahan": "Dicek dokter bersama reel 22 Januari"
+   "bahan": "Dicek dokter bersama reel 22 Januari",
+   "naskah": {
+    "status": "draf",
+    "layar": [
+     {
+      "judul": "Filler itu botox versi lain",
+      "isi": "Kuis: Mitos, Fakta. Kunci: Mitos. Filler mengisi volume, botox melemaskan otot",
+      "terlihat": "Dua tetes cairan bening yang berbeda kentalnya"
+     },
+     {
+      "judul": "Sekali botox, hasilnya selamanya",
+      "isi": "Kuis: Mitos, Fakta. Kunci: Mitos. Umumnya 3 sampai 4 bulan",
+      "terlihat": "Bayangan jendela yang bergeser di dinding putih"
+     },
+     {
+      "judul": "Asal produknya asli, boleh suntik sendiri",
+      "isi": "Kuis: Mitos, Fakta. Kunci: Mitos, dan berbahaya. Hanya oleh dokter",
+      "terlihat": "Meja klinik putih yang rapi, tanpa alat suntik"
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-27",
@@ -626,7 +1675,69 @@
     "dibaliklayar",
     "koreal"
    ],
-   "bahan": "Rekaman tim dari Anda, paling lambat 24 Januari"
+   "bahan": "Rekaman tim dari Anda, paling lambat 24 Januari",
+   "naskah": {
+    "status": "draf",
+    "rekaman": "pemilik",
+    "inti": "Ada tim yang menyiapkan produk sebelum sampai ke klinik.",
+    "arah": {
+     "style": "Rekaman asli, hangat dan rapi, wajah boleh tidak terlihat",
+     "cahaya": "Cahaya jendela dari samping, lampu kuning dimatikan",
+     "kamera": "Kamera diam atau bergerak pelan, tegak 9:16, tiap shot direkam 6 detik supaya ada sisa untuk dipotong"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       4
+      ],
+      "terlihat": "Tangan mengetik balasan chat, layarnya tidak terlihat",
+      "gerak": "Dari samping, dekat",
+      "teks": "Siapa yang nyiapin?",
+      "suara": "Siapa yang nyiapin produk di klinik langganan Anda?"
+     },
+     {
+      "detik": [
+       4,
+       8
+      ],
+      "terlihat": "Jari menghitung kotak di rak, merek menghadap ke belakang",
+      "gerak": "Bergeser pelan di sepanjang rak",
+      "teks": "Stok dicek",
+      "suara": "Tim kami. Chat dibalas, lalu stoknya dicek."
+     },
+     {
+      "detik": [
+       8,
+       12
+      ],
+      "terlihat": "Kotak dirapikan berjajar di rak",
+      "gerak": "Diam, dari depan rak",
+      "teks": "Rak ditata",
+      "suara": "Raknya ditata supaya cepat dicari."
+     },
+     {
+      "detik": [
+       12,
+       16
+      ],
+      "terlihat": "Pesanan disusun satu per satu di meja",
+      "gerak": "Dari atas meja",
+      "teks": "Pesanan disiapkan",
+      "suara": "Pesanan disiapkan satu per satu."
+     },
+     {
+      "detik": [
+       16,
+       20
+      ],
+      "terlihat": "Paket jadi berjajar, satu tangan melambai ke kamera",
+      "gerak": "Mundur pelan",
+      "teks": "Ikuti @koreal02",
+      "suara": "Ini kami, dari balik layar. Ikuti Koreal, ya."
+     }
+    ]
+   }
   },
   {
    "tanggal": "2027-01-28",
@@ -646,7 +1757,59 @@
     "adminklinik",
     "koreal"
    ],
-   "berkas": "hasil/2027-01-04-minggu-1/naskah.md"
+   "berkas": "hasil/2027-01-04-minggu-1/naskah.md",
+   "naskah": {
+    "status": "draf",
+    "inti": "Stok klinik dicek dan dipesan sebelum habis.",
+    "arah": {
+     "style": "Nyata seperti film pendek, lucu tetapi rapi, klinik putih murni dan biru debu",
+     "cahaya": "Cahaya siang lembut dari kiri",
+     "kamera": "Satu pengambilan menyambung, kamera tenang, bergerak maju dan mundur pelan"
+    },
+    "babak": [
+     {
+      "detik": [
+       0,
+       4
+      ],
+      "terlihat": "Dokter perempuan dewasa membuka lemari klinik putih, raknya kosong",
+      "gerak": "Kamera mendekat pelan dari belakang bahunya",
+      "teks": "Sabtu, 16.55",
+      "suara": "Sabtu sore, sebentar lagi tutup. Stok klinik habis."
+     },
+     {
+      "detik": [
+       4,
+       8
+      ],
+      "terlihat": "Ia membuka laci kosong, lalu mengintip ke dalam vas bunga",
+      "gerak": "Kamera mengikuti gerakannya ke samping",
+      "teks": "Vas bunga juga sudah",
+      "suara": "Lemari sudah dicek. Laci sudah. Vas bunga juga sudah."
+     },
+     {
+      "detik": [
+       8,
+       10.5
+      ],
+      "terlihat": "Ia duduk, menghela napas, dan membuka buku catatan kosong",
+      "gerak": "Kamera turun ke buku catatannya",
+      "teks": "Pesan sebelum habis",
+      "suara": "Lain kali, pesan sebelum habis."
+     },
+     {
+      "detik": [
+       10.5,
+       14
+      ],
+      "terlihat": "Ia menempel kertas catatan kosong di pintu lemari",
+      "gerak": "Kamera mundur pelan",
+      "teks": "Kirim ke admin klinik",
+      "suara": "Siapa yang tugasnya cek stok?"
+     }
+    ],
+    "durasi": "singkat"
+   }
   },
   {
    "tanggal": "2027-01-29",
@@ -666,7 +1829,15 @@
     "supplierklinik",
     "koreal"
    ],
-   "bahan": "Pilih satu ulasan soal pengiriman di folder FEED Drive, paling lambat 27 Januari"
+   "bahan": "Pilih satu ulasan soal pengiriman di folder FEED Drive, paling lambat 27 Januari",
+   "naskah": {
+    "status": "draf",
+    "judul": "Paketnya sampai. Ini komentar pembelinya",
+    "isi": "Satu ulasan asli soal pengiriman atau kemasan, nama pembeli disamarkan",
+    "terlihat": "Paket cokelat polos yang rapi di depan pintu klinik terang",
+    "ajakan": "Chat WhatsApp 0821 8723 754",
+    "menunggu": "Ulasan asli pilihan pemilik. Kutipannya belum ditulis"
+   }
   },
   {
    "tanggal": "2027-01-30",
@@ -685,7 +1856,38 @@
     "skincarerutin",
     "perawatanwajah",
     "koreal"
-   ]
+   ],
+   "naskah": {
+    "status": "draf",
+    "cerita": "Satu hari seorang perempuan dewasa: pagi di kamar mandi rumah, siang di klinik, malam kembali ke rumah.",
+    "halaman": [
+     {
+      "judul": "Tim skincare di rumah atau tim perawatan di klinik?",
+      "isi": "Tanpa isi tambahan, pertanyaannya sudah cukup",
+      "terlihat": "Perempuan dewasa di depan cermin, separuh cahaya rumah, separuh cahaya klinik"
+     },
+     {
+      "judul": "Tim Rumah",
+      "isi": "Rak kamar mandinya sudah penuh botol",
+      "terlihat": "Rak kamar mandi dengan banyak botol polos"
+     },
+     {
+      "judul": "Tim Klinik",
+      "isi": "Sudah hafal nama resepsionisnya",
+      "terlihat": "Meja resepsionis klinik yang terang"
+     },
+     {
+      "judul": "Faktanya, dua-duanya jalan bareng",
+      "isi": "Pelembap dan sunscreen tetap dipakai sesuai arahan dokter",
+      "terlihat": "Perempuan yang sama mengoles pelembap di dekat jendela"
+     },
+     {
+      "judul": "Anda tim mana?",
+      "isi": "Tulis di komentar",
+      "terlihat": "Cermin yang sama, malam hari, cahayanya hangat"
+     }
+    ]
+   }
   }
  ]
 }
