@@ -7,8 +7,8 @@
 - **Nada:** profesional, tenang, edukatif. Kalimat pendek. Tidak menakut-nakuti soal penampilan.
 
 ## Visual
-- Logo: wordmark serif "koreal", gradasi biru ke merah. **File logo terpisah belum ada di Drive** (yang ada logo Super Klinik). Logonya terlihat di semua desain folder FEED, tetapi menyatu dengan gambar. Template memakai pengganti teks sampai pemilik mengirim PNG transparan.
-- Judul serif dengan satu kata miring; isi sans-serif.
+- Logo: wordmark serif "koreal", gradasi biru ke merah. **Berkas aslinya: `aset/logo/koreal.png`**, latar bening, diambil dari desain folder FEED di Drive. Selalu pakai berkas itu, jangan pernah diganti tulisan atau digambar ulang. Folder Logo di Drive berisi logo Super Klinik, bukan Koreal.
+- Huruf: Poppins untuk semua tulisan (pemilik, 1 Jan 2027: "font family ganti jadi yang lain, misal Poppins yang lebih bagus untuk koreal"). Ketebalannya mengikuti peran, tidak selalu tebal ("poppins ga always bold kayak sekarang, jadi kamu harus tau bagusnya design nya gimana"); tabelnya di `gaya-desain.md`. Kata penekanannya Playfair Display Bold Italic biru `#3f6fb5` ("combine di teks yang miring atau yg kamu butuhkan pake playfair display and poppins"). Bodoni tidak dipakai lagi.
 - Latar pastel per kategori: ungu (exosome), hijau (PDRN), krem (slimming), biru (umum), merah muda/marun (Rejuran).
 - Produk di podium, cahaya lembut, ornamen molekul seperlunya.
 - Teks penting dan harga dipasang lewat template, tidak dibuat oleh AI gambar, supaya tidak salah eja.

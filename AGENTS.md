@@ -7,5 +7,5 @@ Salinan di `.agents/` dan `.codex/agents/` adalah versi lama. Bila berbeda, yang
 Yang tidak boleh dilanggar:
 - Koreal menjual produk ke dokter dan klinik. Koreal bukan klinik.
 - Sapaan "Anda". Tidak mengarang izin edar, harga, testimoni, atau hasil.
-- Kemasan produk tidak digambar AI; pakai foto asli di `aset/produk`.
+- Kemasan produk di desain harus sama dengan foto asli di `aset/produk`; fotonya selalu dikirim ke ChatGPT.
 - Tidak membaca atau mengirim `.env` dan token. Tidak menayangkan iklan atau postingan tanpa "ya" dari pemilik.

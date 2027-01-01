@@ -40,7 +40,7 @@ Cari jenis permintaannya, siapkan isinya tanpa disuruh, dan tanyakan hanya yang 
 - **Tanya:** gaya, lalu maskot bila animasi. Sama seperti video.
 - **Siapkan:** teks yang sudah lolos `alat/klaim.mjs`, warna latar sesuai kategori di `brand.md`, satu ajakan ke WhatsApp. Maskot dipasang lewat isian `maskot` dan `sikap` di JSON gambar.
 - **Alat:** `alat/desain.mjs` untuk carousel dan feed (1080x1350), gayanya di `gaya-desain.md`. `alat/render.mjs` hanya untuk gambar iklan.
-- **Batas:** logo masih pengganti teks sampai pemilik mengirim PNG transparan.
+- **Logo:** berkas aslinya `aset/logo/koreal.png`, dipasang alat di semua desain dan video. Jangan ditulis dengan huruf.
 
 ## Naskah atau caption
 - **Siapkan:** satu ide untuk satu caption. Pastikan pembacanya: umum atau klinik (`instagram/hook.json`). Cek `pustaka-naskah.md` dan caption lama supaya tidak berulang.

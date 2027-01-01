@@ -1,9 +1,11 @@
 {
   "asal": "Diminta pemilik 1 Jan 2027: logo dan WhatsApp di titik yang sama di setiap konten, tidak sempit, pas untuk Instagram dan TikTok. Semua alat membaca berkas ini. Ubah di sini, jangan di alatnya",
-  "logo": { "teks": "koreal", "akun": "@koreal02", "berkas": "aset/logo/koreal.png" },
+  "logo": { "teks": "koreal", "akun": "@koreal02", "berkas": "aset/logo/koreal.png", "ukuran": "Tinggi u dibuat kecil, lebarnya sekitar 12% gambar (pemilik, 1 Jan 2027: logonya gede bgt, buat jadi fit di setiap gambar)" },
   "kontak": { "wa": "0821 8723 754", "untuk": "Untuk dokter dan klinik" },
-  "feed": { "ukuran": [1080, 1350], "tepi": 84, "logo": { "y": 68, "u": 54 }, "judul": { "y": 150 }, "kontak": { "y": 1218, "u": 40 },
+  "feed": { "ukuran": [1080, 1350], "tepi": 84, "logo": { "y": 72, "u": 36 }, "judul": { "y": 150 }, "kontak": { "y": 1218, "u": 40 },
     "alasan": "Kotak profil Instagram memotong sekitar 34 piksel di kiri dan kanan. Tepi 84 aman dan tidak terasa sempit" },
-  "tegak": { "ukuran": [1080, 1920], "tepi": 84, "kanan": 120, "logo": { "y": 218, "u": 60 }, "judul": { "y": 316 }, "kontak": { "y": 1530, "u": 40 }, "suara": { "y": 1574, "kiriMaskot": 560 }, "aman": { "atas": 210, "bawah": 1600, "kiri": 60, "kanan": 960 },
-    "alasan": "Tombol dan keterangan TikTok serta Reels menutupi sekitar 210 piksel di atas, 320 di bawah, dan 120 di kanan (panduan pihak ketiga yang paling ketat, 2026)" }
+  "tegak": { "ukuran": [1080, 1920], "tepi": 84, "kanan": 120, "logo": { "y": 222, "u": 38 }, "judul": { "y": 316 }, "kontak": { "y": 1530, "u": 40 }, "suara": { "y": 1574, "kiriMaskot": 560 }, "aman": { "atas": 210, "bawah": 1600, "kiri": 60, "kanan": 960 },
+    "alasan": "Tombol dan keterangan TikTok serta Reels menutupi sekitar 210 piksel di atas, 320 di bawah, dan 120 di kanan (panduan pihak ketiga yang paling ketat, 2026)" },
+  "a4": { "ukuran": [1240, 1754], "tepi": 96, "logo": { "y": 90, "u": 42 }, "judul": { "y": 186 }, "kontak": { "y": 1628, "u": 46 },
+    "alasan": "One pager untuk tim sales: dikirim lewat WhatsApp sebagai gambar dan PDF, dan bisa dicetak A4 dengan tepi aman 16 mm" }
 }

@@ -15,7 +15,7 @@ Dibaca 31 Des 2026: 254 gambar dan 1 dokumen sudah dilihat. Lokasi foldernya di 
 - **Folder FEED:** tujuh gambar ulasan asli dari toko, untuk pilar Bukti. Samarkan nama pembelinya.
 - **Folder produk:** produk dipegang tangan di depan rak gudang. Ini gaya yang paling asli.
 - **Rekaman asli:** kotak Rejuran satu kardus, Lipstar dengan rak, Neuramis di nampan.
-- **Logo:** yang ada hanya logo Super Klinik. Logo Koreal berlatar bening belum ada.
+- **Logo:** folder Logo berisi logo Super Klinik. Logo Koreal ada di desain folder FEED (3375x4219); sudah dipisahkan dari latarnya ke `aset/logo/koreal.png`.
 
 ## Video di Drive (17)
 Google menolak memutar videonya (galat 429), jadi yang terlihat hanya gambar sampulnya.

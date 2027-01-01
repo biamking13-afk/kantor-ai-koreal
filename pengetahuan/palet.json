@@ -2,7 +2,7 @@
   "asal": "Diukur dari 9 postingan teratas @koreal02, 31 Des 2026",
   "aturan": "Hanya warna di berkas ini yang dipakai di desain. Warna tambahan harus pucat dan senada; warna pekat atau neon ditolak oleh alat/desain.mjs.",
   "utama": { "biru tua": "#1e2c4c", "biru": "#3a507e", "biru pucat": "#dfe4f0", "krem": "#f3ebe2", "krem tua": "#e9dfd5", "emas tua": "#7d5e33", "emas": "#b38b4a", "emas pucat": "#d7bb91", "mawar": "#e1c4bd", "marun": "#943437", "putih hangat": "#fcf9f7" },
-  "feed": { "murni": "#ffffff", "putih": "#f9fbfe", "birumuda": "#dfe8f3", "biru": "#b4c3dc", "birutua": "#3a507e", "navy": "#1e2c4c", "mawar": "#ecd3cc" },
+  "feed": { "murni": "#ffffff", "putih": "#f9fbfe", "birumuda": "#dfe8f3", "biru": "#b4c3dc", "birutua": "#3a507e", "navy": "#1e2c4c", "aksen": "#3f6fb5", "mawar": "#ecd3cc" },
   "tema": {
     "biru":  { "latar": "#ecf0f9", "kartu": "#dfe4f0", "tinta": "#1e2c4c", "redup": "#4c5874", "aksen": "#3a507e", "dari": "Instagram", "untuk": "hidrasi, skin booster, filler, dan Koreal secara umum" },
     "krem":  { "latar": "#faf5ef", "kartu": "#efe5da", "tinta": "#1e2c4c", "redup": "#5e565c", "aksen": "#7d5e33", "dari": "Instagram", "untuk": "topik wajah umum dan edukasi" },

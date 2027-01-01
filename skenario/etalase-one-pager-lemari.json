@@ -1,0 +1,74 @@
+{
+ "ukuran": "a4",
+ "latar": "latar-lemari",
+ "produk": [
+  [
+   "rejuran-healer-kotak",
+   112,
+   964,
+   254
+  ],
+  [
+   "juvelook-kotak",
+   300,
+   1402,
+   388
+  ]
+ ],
+ "teks": [
+  {
+   "isi": "Rejuran atau *Juvelook?*",
+   "gaya": "judul",
+   "u": 90
+  },
+  {
+   "isi": "Dua skin booster, beda kandungannya.",
+   "gaya": "ket",
+   "x": 96,
+   "y": 328
+  },
+  {
+   "isi": "PN",
+   "gaya": "nama",
+   "x": 828,
+   "y": 676
+  },
+  {
+   "isi": "Polynucleotide, rantai\nDNA murni dari\nsalmon atau trout.",
+   "gaya": "isi",
+   "x": 828,
+   "y": 752
+  },
+  {
+   "isi": "2 mL x 2 syringe",
+   "gaya": "kecil",
+   "x": 828,
+   "y": 902
+  },
+  {
+   "isi": "PLA dan HA",
+   "gaya": "nama",
+   "x": 828,
+   "y": 1076
+  },
+  {
+   "isi": "PLA, polimer yang\nterurai perlahan. HA,\nmolekul pengikat air.",
+   "gaya": "isi",
+   "x": 828,
+   "y": 1152
+  },
+  {
+   "isi": "50 mg per vial",
+   "gaya": "kecil",
+   "x": 828,
+   "y": 1302
+  },
+  {
+   "isi": "Sebut produk dan jumlahnya, kami balas harganya.",
+   "gaya": "ket",
+   "x": 96,
+   "y": 1536,
+   "u": 33
+  }
+ ]
+}

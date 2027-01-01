@@ -1,8 +1,9 @@
-// Dijalankan Claude Code sebelum setiap perintah Bash dan alat MCP. Menahan iklan yang melanggar batas.
+// Dijalankan Claude Code sebelum setiap perintah Bash dan alat MCP. Menahan iklan yang melanggar batas, dan desain yang dikirim ke Telegram tanpa acuan Pinterest.
 import { realpathSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join, resolve } from 'node:path'
 import { periksa } from '../../alat/klaim.mjs'
+import { cekKirim } from '../../alat/acuan.mjs'
 import { catat } from './status.mjs'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -48,9 +49,11 @@ export function putuskan(cmd, batas, cwd = ROOT) {
 const BACA = /^ads_(get_\w+|insights_\w+|library_search|account_get_activity_logs|experiment_(list_tests|check_eligibility|(abtest|lift)_get_test)|catalog_(list|get)_\w+|catalog_event_source_get\w*|pixel_(event|parameter)_read)$/
 const TULIS = ['ads_create_campaign', 'ads_create_ad_set', 'ads_create_ad', 'ads_create_creative', 'ads_creative_update', 'ads_creative_upload_media', 'ads_update_entity', 'ads_activate_entity', 'ads_boost_ig_post']
 const UANG = /budget|spend_?cap|spend_?limit/i
-export function putuskanMcp(nama, masukan, batas) {
+export function putuskanMcp(nama, masukan, batas, desain = cekKirim) {
   const tolak = r => ({ keputusan: 'deny', alasan: r })
   const [, server = '', alat = ''] = nama.match(/^mcp__(.+?)__(.+)$/) ?? []
+  // Pemilik, 1 Jan 2027: desain di Telegram jelek karena dibuat tanpa acuan
+  if (/telegram/i.test(server)) { const r = alat === 'reply' && masukan?.files?.length ? desain([].concat(masukan.files).map(String)) : null; return r ? { ...tolak(r), tim: 'visual' } : null }
   if (!/^ads_/.test(alat) && !/meta|facebook/i.test(server)) return null
   if (BACA.test(alat)) return null
   if (!TULIS.includes(alat)) return tolak(`Alat ${alat} belum dibuka untuk kantor ini.`)
@@ -89,7 +92,7 @@ if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.me
     h = /^mcp__/.test(masuk.tool_name ?? '') ? putuskanMcp(masuk.tool_name, masuk.tool_input, batas) : putuskan(masuk.tool_input?.command ?? '', batas, masuk.cwd)
   } catch (e) { h = { keputusan: 'deny', alasan: 'Penjaga gagal memeriksa: ' + e.message } } // gagal = tertutup
   if (h) {
-    catat('sosmed-ads', h.keputusan === 'ask' ? 'izin' : 'tolak', h.alasan)
+    catat(h.tim ?? 'sosmed-ads', h.keputusan === 'ask' ? 'izin' : 'tolak', h.alasan)
     console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: 'PreToolUse', permissionDecision: h.keputusan, permissionDecisionReason: h.alasan } }))
   }
 }

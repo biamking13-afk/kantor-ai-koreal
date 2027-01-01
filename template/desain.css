@@ -1,17 +1,21 @@
-/* Gaya feed Koreal, disetujui pemilik 31 Des 2026 (guideline draf 3). Foto nyata, putih kebiruan, judul Bodoni besar rata kiri.
+/* Gaya feed Koreal, disetujui pemilik 31 Des 2026 (guideline draf 3). Foto nyata, putih kebiruan, judul Poppins besar rata kiri.
    Warna diisi alat/desain.mjs dari "feed" di pengetahuan/palet.json: --putih --birumuda --biru --birutua --navy --mawar. Jangan menulis warna baru di sini. */
-@font-face { font-family: Jakarta; src: url(HURUF/jakarta.woff2) format("woff2"); font-weight: 200 800 }
+/* huruf Koreal (Poppins) dan KorealMiring (Playfair Display miring, kata penekanan) datang dari hurufCss di alat/tata-letak.mjs */
 * { box-sizing: border-box; margin: 0; padding: 0 }
-body { width: 1080px; color: var(--navy); font: 500 38px/1.35 Jakarta, "Plus Jakarta Sans", sans-serif; --serif: "Bodoni 72", "Bodoni Moda", "Libre Bodoni", Didot, serif }
+body { width: 1080px; color: var(--navy); font: 400 38px/1.35 Koreal, sans-serif}
 section { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--putih) }
 section::after { content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: .16; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E") }
 /* logo, WhatsApp, dan jarak tepi: titiknya dari pengetahuan/tata-letak.json lewat alat/tata-letak.mjs */
 .k-logo, .k-no, .k-kontak { color: inherit !important }
 .kepala { position: absolute; z-index: 3; left: 78px; right: 78px; top: 150px } .bawah .kepala { top: auto; bottom: 84px } .kontak.bawah .kepala, .kontak.angka .kepala { bottom: 170px }
-h1 { font: 400 168px/.92 var(--serif); letter-spacing: -.04em; white-space: pre-line; text-wrap: balance; padding-bottom: .08em } h1.satu { letter-spacing: -.05em } h1 em, h2 em { font-style: italic }
-.sub, .ajakan { margin: 26px 6px 0; max-width: 860px } .ajakan { font-weight: 700; font-size: 52px; letter-spacing: -.02em; line-height: 1.15 }
+h1 { font: 600 124px/1.1 Koreal; letter-spacing: -.03em; word-spacing: .06em; white-space: pre-line; text-wrap: balance; padding-bottom: .08em } h1.satu { letter-spacing: -.035em } h1 em, h2 em { font: italic 700 1.08em/1 KorealMiring; letter-spacing: -.01em; color: var(--aksen) } .putih h1 em { color: inherit }
+.sub, .ajakan { margin: 26px 6px 0; max-width: 860px } .ajakan { font-weight: 500; font-size: 52px; letter-spacing: -.02em; line-height: 1.15 }
 .putih { color: #fff } .penuh, .tirai { position: absolute; inset: 0; background-size: cover; background-position: center }
 .putih .tirai { background: linear-gradient(#3a261e66, #3a261e00 18%, #3a261e00 48%, #3a261e8c) } .putih:not(.bawah) .tirai { background: linear-gradient(#3a261e99, #3a261e00 55%) }
+
+/* bidang polos di belakang tulisan, dipasang alat/desain.mjs hanya bila fotonya belang di sana */
+.polos-atas .tirai::before, .polos-bawah .tirai::after { content: ""; position: absolute; inset: 0; background: linear-gradient(95deg, var(--putih), color-mix(in srgb, var(--putih) 50%, var(--birumuda))) }
+.polos-atas .tirai::before { -webkit-mask-image: linear-gradient(#000 calc(var(--a) + 14px), transparent calc(var(--a) + 240px)) } .polos-bawah .tirai::after { -webkit-mask-image: linear-gradient(transparent calc(var(--b) - 200px), #000 calc(var(--b) - 14px)) }
 
 /* foto produk asli: latarnya sudah disamakan dengan --putih, tepinya melebur, bayangan aslinya tetap */
 .tempat { position: absolute; top: 0; bottom: 0; overflow: hidden } .benda { position: absolute; background-size: 100% 100% } .potongan { position: absolute; filter: drop-shadow(3px 6px 5px #1e2c4c4d) drop-shadow(26px 14px 24px #1e2c4c38) }
@@ -19,14 +23,14 @@ h1 { font: 400 168px/.92 var(--serif); letter-spacing: -.04em; white-space: pre-
 
 /* daftar bergaris tipis */
 ol, ul { list-style: none; position: absolute; z-index: 3; left: 84px; right: 84px; bottom: 84px } .kontak ol, .kontak ul { bottom: 160px } li { position: relative; border-top: 2px solid currentColor; padding: 30px 0 34px } li b { display: block; font-weight: 500; font-size: 46px; line-height: 1.2; letter-spacing: -.01em } li span { display: block; margin-top: 8px; font-size: 34px }
-ol { counter-reset: a } ol li { counter-increment: a; padding-left: 120px } ol li::before { content: counter(a); position: absolute; left: 0; top: 14px; font: italic 400 84px/1 var(--serif) }
-.produk ul { right: auto; width: 430px } .produk ul b { font-size: 40px; font-weight: 700 } .produk ul span { font-size: 32px } .produk ul.lebar { right: 84px; width: auto; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px }
+ol { counter-reset: a } ol li { counter-increment: a; padding-left: 120px } ol li::before { content: counter(a); position: absolute; left: 0; top: 14px; font: 400 62px/1.1 Koreal }
+.produk ul { right: auto; width: 430px } .produk ul b { font-size: 40px; font-weight: 500 } .produk ul span { font-size: 32px } .produk ul.lebar { right: 84px; width: auto; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px }
 
 /* dua pilihan: dua foto berdampingan, keterangan di bawahnya */
 .dua { position: absolute; left: 0; right: 0; top: 470px; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px } .dua > div { position: relative } .dua .foto { position: absolute; left: 0; right: 0; top: 0; height: 440px; background-size: cover; background-position: center }
-.dua .isi { position: absolute; left: 80px; right: 24px; top: 474px } .dua > div + div .isi { left: 24px; right: 80px } h2 { font: 400 76px/1 var(--serif); letter-spacing: -.035em; margin-bottom: 18px } .dua p { font-size: 34px; line-height: 1.3; border-top: 2px solid currentColor; padding: 16px 0 } .banding .tempat { top: 470px; bottom: auto; height: 440px }
+.dua .isi { position: absolute; left: 80px; right: 24px; top: 474px } .dua > div + div .isi { left: 24px; right: 80px } h2 { font: 500 56px/1.1 Koreal; letter-spacing: -.035em; margin-bottom: 18px } .dua p { font-size: 34px; line-height: 1.3; border-top: 2px solid currentColor; padding: 16px 0 } .banding .tempat { top: 470px; bottom: auto; height: 440px }
 
-.angka .besar { position: absolute; z-index: 3; left: 52px; top: 150px; font: 400 460px/.9 var(--serif); letter-spacing: -.06em; white-space: nowrap } .angka .kepala { top: auto; bottom: 84px }
+.angka .besar { position: absolute; z-index: 3; left: 52px; top: 150px; font: 600 340px/1.1 Koreal; letter-spacing: -.06em; white-space: nowrap } .angka .kepala { top: auto; bottom: 84px }
 .kutipan h1 { line-height: 1 }
 .foto svg, .penuh svg { position: absolute; inset: 0 } .tanda { position: absolute; font-style: normal; font-size: 34px; line-height: 1; padding: 16px 24px; color: var(--navy); background: var(--putih); white-space: nowrap }
 .maskot { position: absolute; object-fit: contain; object-position: bottom; filter: drop-shadow(18px 16px 26px #1e2c4c30) }

@@ -14,8 +14,8 @@ Tim konten dan iklan untuk [@koreal02](https://www.instagram.com/koreal02/), dip
 | Naskah dan caption | Judul, isi, deskripsi, hashtag, dan ajakan |
 | Video 3D kulit | Dengan suara AI, teks berjalan, dan maskot |
 | Video manusia AI | Klip wajah dari Google Flow digabung dengan adegan 3D dan foto produk |
-| Desain feed dan carousel | Foto produk asli, foto bahan dari ChatGPT, judul Bodoni, putih kebiruan |
-| Gambar dari ChatGPT | Panggung, wajah, latar, dan tekstur, diperintah langsung oleh Claude. Kemasan selalu foto asli |
+| Desain feed dan carousel | Foto produk asli, foto bahan dari ChatGPT, huruf Poppins yang tebal-tipisnya mengikuti peran, Playfair Display tebal miring untuk penekanan, putih kebiruan (aturannya di `pengetahuan/gaya-desain.md`) |
+| Gambar dari ChatGPT | Desain feed, carousel, dan one pager sampai jadi, juga wajah dan tekstur. Claude memberi arahan, acuan, dan foto produk asli, lalu memeriksa |
 | Analisis dari ChatGPT | Pendapat kedua dan riset web, disimpan di `studio/aset-analisis` |
 | Meta Ads | Membaca hasil iklan dan menyiapkan draf iklan berstatus jeda |
 
@@ -190,6 +190,10 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 | Lihat beberapa detik dulu | `node alat/video3d.mjs skenario/NAMA.json hasil/draf/cek.jpg 1,5,9` |
 | Buat desain | `node alat/desain.mjs skenario/NAMA.json hasil/draf/NAMA` |
 | Buat etalase produk, satu gambar atau carousel | `node alat/etalase.mjs skenario/NAMA.json hasil/draf/NAMA` |
+| Buat latar baru dengan ChatGPT | `node alat/studio.mjs latar NAMA "suasana"` |
+| Lihat latar yang belum terpakai | `node alat/etalase.mjs latar` |
+| Desain jadi dari ChatGPT | `node alat/studio.mjs halaman NAMA "arahan" --acuan PIN --produk NAMA-FOTO`, tambah `--a4` untuk one pager. Pasang dengan `node alat/acuan.mjs jadi` |
+| Lihat langkah desain yang belum lengkap | `node alat/acuan.mjs cek hasil/FOLDER`. Desain tanpa acuan Pinterest dan hasil ChatGPT yang tercatat tidak bisa terkirim ke Telegram |
 | Lihat titik tetap logo dan WhatsApp | `node alat/tata-letak.mjs` |
 | Cari foto produk | `node alat/produk.mjs KATA` |
 | Tambah foto produk | `node alat/produk.mjs tambah FOTO nama-foto "Nama Produk"` |
@@ -208,7 +212,9 @@ Tidak wajib dihafal, karena bot menjalankannya sendiri.
 - **Logo** selalu di kiri atas, **WhatsApp** di kiri bawah. Di carousel, WhatsApp hanya di halaman ajakan terakhir.
 - Ukurannya feed 1080x1350 dan TikTok atau Reels 1080x1920, dengan jarak dari tepi dan dari tombol aplikasi.
 - Semua angkanya ada di satu berkas, `pengetahuan/tata-letak.json`. Ubah di sana, semua desain dan video ikut berubah.
-- Logo asli: simpan sebagai `aset/logo/koreal.png` dengan latar bening. Sebelum ada, logonya ditulis dengan huruf.
+- Logo asli ada di `aset/logo/koreal.png` (latar bening) dan dipasang otomatis, kecil, di semua desain. Ukurannya diatur di `pengetahuan/tata-letak.json`.
+- **Latar** selalu baru di tiap konten; yang sudah dipakai ditolak alat. Di belakang logo dan judul selalu polos.
+- **Bayangan** produk dipasang otomatis dari bentuk produknya, dengan cahaya dari kiri.
 - Penempatan dan ilustrasi untuk tiap jenis konten ada di [gaya-desain.md](pengetahuan/gaya-desain.md).
 
 ## Kalau ada masalah

@@ -15,7 +15,7 @@ function takarir(t){const k=KATA.find(k=>t>=k.a-.05&&t<k.c);if(!k)return;const c
 // cap merek di titik tetap kiri atas (pengetahuan/tata-letak.json). Warnanya mengikuti terang gambar di belakangnya, jadi selalu terbaca
 function terang(x,y,l,h){const D=g.getImageData(x,y,l,h).data;let s=0;for(let i=0;i<D.length;i+=64)s+=.3*D[i]+.59*D[i+1]+.11*D[i+2];return H(158,170,s/(D.length/64))}
 function tetap(k,B){for(const[w,m,o]of[['#fff','rgba(40,8,24,.8)',1-k],['#1e2c4c','rgba(255,255,255,.8)',k]])if(o>0){g.save();g.globalAlpha=.94*o;g.fillStyle=w;g.shadowColor=m;g.shadowBlur=12;g.textAlign='left';g.textBaseline='top';for(const[s,x,y,h]of B){g.font=h;g.fillText(s,x,y)}g.restore()}}
-async function cap([a,b,file],{x,y,u}){if(file){const m=await muat(file,'png');g.save();g.shadowColor='rgba(255,255,255,.7)';g.shadowBlur=14;g.drawImage(m,x,y,m.width*u/m.height,u);g.restore();a=''}tetap(terang(x,y,230,u+44),[[a,x,y,`400 ${u}px "Bodoni 72",Didot,serif`],[b,x+2,y+u+8,`600 26px ${F}`]])}
+async function cap([a,b,file],{x,y,u}){if(file){const m=await muat(file,'png');g.save();g.shadowColor='rgba(255,255,255,.7)';g.shadowBlur=14;g.drawImage(m,x,y,m.width*u/m.height,u);g.restore();a=''}tetap(terang(x,y,230,u+52),[[a,x,y,`400 ${u}px "Bodoni 72",Didot,serif`],[b,x+2,y+u+16,`600 26px ${F}`]])}
 // keterangan suara AI: kecil di kiri bawah, di atas keterangan TikTok dan Reels (pemilik, 1 Jan 2027). Lisensi suaranya mewajibkan keterangan ini
 function ketSuara(s,x,y){tetap(terang(x,y,130,28),[[s,x,y,`600 25px ${F}`]])}
 function tulisan(q,Z){const t=q.t,D=q.data,A=160;if(Z&&!q.judul&&q.pakai!=='penutup')D.judul='';if(q.pakai==='orang'){

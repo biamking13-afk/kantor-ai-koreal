@@ -21,7 +21,7 @@ Baca sebelum membuat konten apa pun. Kalau berkas lain berbeda soal gaya, durasi
 - Blender untuk manusia, kulit, dan gerakan mengoleskan. Three.js untuk proses produk: cairan, molekul, kamera.
 
 ## Desain gambar
-Gaya feed disetujui 31 Des 2026: foto nyata seperti majalah kecantikan, putih kebiruan, produk asli, judul Bodoni besar. Tidak suka tampilan "AI slop", podium dengan gapura dan bola, serta gaya yang berganti-ganti. Bahasanya sopan, memakai "Anda". Aturannya di `gaya-desain.md`.
+Gaya feed disetujui 31 Des 2026: foto nyata seperti majalah kecantikan, putih kebiruan, produk asli, judul Poppins tebal dengan satu bagian Playfair Display miring (menggantikan Bodoni, pemilik 1 Jan 2027). Tidak suka tampilan "AI slop", podium dengan gapura dan bola, serta gaya yang berganti-ganti. Bahasanya sopan, memakai "Anda". Aturannya di `gaya-desain.md`.
 
 ## Dua gaya video
 | | Manusia AI | Animasi |
@@ -57,7 +57,7 @@ Lebih ke perawatan wajah. Kata pemilik 31 Des 2026: "kontennya itu lebih ke pera
 ## Judul dan hook
 Pemilik mau judul yang menarik orang yang ingin perawatan. Topiknya semua hal soal kulit wajah dan kecantikan, tidak harus kulit Korea. Contoh pemilik, polanya, dan kata penggantinya ada di `instagram/hook.json`.
 - Janji kulit jadi putih, kata yang merendahkan, dan "harus suntik" tidak dipakai. Gantinya sudah tersedia.
-- Tampilan rencana konten: minimalis, mudah dibaca, gaya Koreal. Latar putih, judul serif biru, merah hanya untuk yang menunggu pemilik, satu minggu satu halaman. Kalender penuh warna ditolak: foto contoh dari pemilik "cuman bayangan aja".
+- Tampilan rencana konten: minimalis, mudah dibaca, gaya Koreal. Latar putih, judul Poppins navy, merah hanya untuk yang menunggu pemilik, satu minggu satu halaman. Kalender penuh warna ditolak: foto contoh dari pemilik "cuman bayangan aja".
 
 ## Maskot
 Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
@@ -77,6 +77,7 @@ Aktif sejak 31 Des 2026, disetujui pemilik lewat video injeksi.
 |---|---|---|
 | Video pixel dengan panel teks | "kurang ada visualisasi, malah ke desc doang" | Gambar yang bercerita, teks minimal |
 | Langsung masuk ke kulit | "ada orangnya dulu terus baru zoom in" | Selalu dibuka dengan orangnya |
+| Desain hanya produk | "kamu kalo mau memasukan muka manusia juga boleh" | Muka manusia boleh, bila cocok dengan isinya |
 | Wajah chindo | "muka korea cewek" | Tokoh Korea |
 | Three.js terlihat pucat | "belum implementasi" color grading, pantulan, detail bentuk, cahaya ruangan | Cek keempatnya sebelum mengirim contoh |
 | Injeksi di bantalan silikon | "buatkan versi kulit wajah" | Selalu kulit wajah |

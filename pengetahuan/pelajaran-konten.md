@@ -109,3 +109,17 @@ Menggantikan angka Ads Manager di atas sebagai patokan terbaru.
 - Kata pemilik: "design nya ga sesuai guidliness".
 - Yang salah: latar krem, gelembung marun, foto kekuningan, dan judul 88 px. Semuanya terbawa dari acuan Pinterest.
 - Tindakan: versi 3 berlatar putih, teks navy, gelembung biru muda, judul 146 px ke atas, dan foto dinetralkan. Acuan Pinterest hanya untuk susunan, bukan warna dan huruf.
+
+## 1 Jan 2027: carousel 16 Januari versi 4 terasa aneh
+- Kata pemilik: "aneh gw rasanya", lalu memilih "terlalu kosong dan dingin, kurang ada orangnya" dan "benda dan pesannya tidak nyambung (buku kosong, ponsel)".
+- Yang salah: meja dari atas yang serba putih kebiruan, tanpa manusia, dan buku kosong di empat dari lima halaman.
+- Tindakan: versi 5 memperlihatkan pasien dan tangan dokter di satu meja, cahaya lebih hangat, dan bukunya terisi satu pertanyaan per halaman.
+
+## 1 Jan 2027: one pager skin booster versi 1
+- Kata pemilik: "jangan cuman siuet, misalnya masukkin ke kotak, atau diri di standing".
+- Yang salah: kotak produk dipotong dari fotonya lalu ditaruh di latar polos, jadi terlihat seperti tempelan.
+- Tindakan: versi 2 menaruh tiap produk di kotak rak pajangan sungguhan, berdiri di lantainya, dengan bayangan ke lantai dan dinding. Foto raknya `aset/latar/latar-rak-kotak.png`, caranya di `hasil/2027-01-01-one-pager-skin-booster-v2/susun.mjs`.
+
+## 1 Jan 2027: one pager untuk sales, kontak dan edukasi
+- Kata pemilik: "hanya whatsap saja instagram dan tokopedia gasusah, terus ada edukasinya", "jangan ada tag shopee dan tokped koreal dulu", "coba buat design buat 2 produk".
+- Tindakan: kontak di one pager hanya WhatsApp. Isinya dua produk besar di rak, lalu edukasi kandungan yang bisa dibandingkan baris per baris. Contoh: `hasil/2027-01-01-one-pager-dua-produk/susun.mjs`, menunggu tanggapan pemilik.

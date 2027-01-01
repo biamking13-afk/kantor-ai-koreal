@@ -18,3 +18,5 @@ studio/catatan.json
 aset/feed/
 # foto mentah di folder hasil bisa memperlihatkan nomor lot
 hasil/*/foto/
+# gambar pin Pinterest milik orang lain, hanya untuk dilihat
+hasil/*/acuan/
